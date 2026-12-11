@@ -1,0 +1,1141 @@
+season,utcDate,home,away,h_g,a_g
+2023,2023-04-15 19:00:00+00:00,SE Palmeiras,Cuiabá EC,2,1
+2023,2023-04-15 19:00:00+00:00,América FC,Fluminense FC,0,3
+2023,2023-04-15 21:30:00+00:00,Fortaleza EC,SC Internacional,1,1
+2023,2023-04-15 21:30:00+00:00,CA Paranaense,Goiás EC,2,0
+2023,2023-04-15 21:30:00+00:00,RB Bragantino,EC Bahia,2,1
+2023,2023-04-15 21:30:00+00:00,Botafogo FR,São Paulo FC,2,1
+2023,2023-04-16 00:00:00+00:00,CA Mineiro,CR Vasco da Gama,1,2
+2023,2023-04-16 19:00:00+00:00,SC Corinthians Paulista,Cruzeiro EC,2,1
+2023,2023-04-16 19:00:00+00:00,CR Flamengo,Coritiba FBC,3,0
+2023,2023-04-16 21:30:00+00:00,Grêmio FBPA,Santos FC,1,0
+2023,2023-04-22 19:00:00+00:00,Fluminense FC,CA Paranaense,2,0
+2023,2023-04-22 21:30:00+00:00,Cuiabá EC,RB Bragantino,1,1
+2023,2023-04-22 21:30:00+00:00,São Paulo FC,América FC,3,0
+2023,2023-04-23 00:00:00+00:00,Cruzeiro EC,Grêmio FBPA,1,0
+2023,2023-04-23 14:00:00+00:00,SC Internacional,CR Flamengo,2,1
+2023,2023-04-23 19:00:00+00:00,CR Vasco da Gama,SE Palmeiras,2,2
+2023,2023-04-23 19:00:00+00:00,Santos FC,CA Mineiro,0,0
+2023,2023-04-23 21:30:00+00:00,Coritiba FBC,Fortaleza EC,0,3
+2023,2023-04-23 22:00:00+00:00,Goiás EC,SC Corinthians Paulista,3,1
+2023,2023-04-24 23:00:00+00:00,EC Bahia,Botafogo FR,1,2
+2023,2023-04-29 19:30:00+00:00,Coritiba FBC,São Paulo FC,1,1
+2023,2023-04-29 19:30:00+00:00,Fortaleza EC,Fluminense FC,4,2
+2023,2023-04-29 21:30:00+00:00,SE Palmeiras,SC Corinthians Paulista,2,1
+2023,2023-04-29 21:30:00+00:00,RB Bragantino,Cruzeiro EC,0,3
+2023,2023-04-29 21:30:00+00:00,Santos FC,América FC,3,2
+2023,2023-04-30 00:00:00+00:00,CA Mineiro,CA Paranaense,2,1
+2023,2023-04-30 19:00:00+00:00,CR Flamengo,Botafogo FR,2,3
+2023,2023-04-30 21:30:00+00:00,SC Internacional,Goiás EC,1,0
+2023,2023-04-30 21:30:00+00:00,Cuiabá EC,Grêmio FBPA,1,2
+2023,2023-05-01 23:00:00+00:00,CR Vasco da Gama,EC Bahia,0,1
+2023,2023-05-06 19:00:00+00:00,Cruzeiro EC,Santos FC,2,1
+2023,2023-05-07 00:00:00+00:00,Fluminense FC,CR Vasco da Gama,1,1
+2023,2023-05-07 14:00:00+00:00,América FC,Cuiabá EC,1,2
+2023,2023-05-07 19:00:00+00:00,EC Bahia,Coritiba FBC,3,1
+2023,2023-05-07 19:00:00+00:00,São Paulo FC,SC Internacional,2,0
+2023,2023-05-07 19:00:00+00:00,CA Paranaense,CR Flamengo,2,1
+2023,2023-05-07 21:30:00+00:00,Grêmio FBPA,RB Bragantino,3,3
+2023,2023-05-07 21:30:00+00:00,Goiás EC,SE Palmeiras,0,5
+2023,2023-05-07 21:30:00+00:00,Botafogo FR,CA Mineiro,2,0
+2023,2023-05-08 23:00:00+00:00,SC Corinthians Paulista,Fortaleza EC,1,1
+2023,2023-05-10 22:00:00+00:00,Santos FC,EC Bahia,3,0
+2023,2023-05-10 22:00:00+00:00,RB Bragantino,América FC,2,2
+2023,2023-05-10 22:00:00+00:00,SC Internacional,CA Paranaense,0,2
+2023,2023-05-10 23:00:00+00:00,Cuiabá EC,CA Mineiro,0,4
+2023,2023-05-10 23:00:00+00:00,CR Flamengo,Goiás EC,2,0
+2023,2023-05-11 00:30:00+00:00,SE Palmeiras,Grêmio FBPA,4,1
+2023,2023-05-11 00:30:00+00:00,Cruzeiro EC,Fluminense FC,0,2
+2023,2023-05-11 22:00:00+00:00,Coritiba FBC,CR Vasco da Gama,1,1
+2023,2023-05-11 22:30:00+00:00,Botafogo FR,SC Corinthians Paulista,3,0
+2023,2023-05-11 23:00:00+00:00,Fortaleza EC,São Paulo FC,0,0
+2023,2023-05-13 19:00:00+00:00,EC Bahia,CR Flamengo,2,3
+2023,2023-05-13 21:30:00+00:00,SE Palmeiras,RB Bragantino,1,1
+2023,2023-05-13 21:30:00+00:00,Fluminense FC,Cuiabá EC,2,0
+2023,2023-05-14 00:00:00+00:00,CA Mineiro,SC Internacional,2,0
+2023,2023-05-14 19:00:00+00:00,Grêmio FBPA,Fortaleza EC,0,0
+2023,2023-05-14 19:00:00+00:00,CR Vasco da Gama,Santos FC,0,1
+2023,2023-05-14 19:00:00+00:00,SC Corinthians Paulista,São Paulo FC,1,1
+2023,2023-05-14 21:30:00+00:00,América FC,Cruzeiro EC,0,4
+2023,2023-05-14 21:30:00+00:00,CA Paranaense,Coritiba FBC,3,2
+2023,2023-05-14 21:30:00+00:00,Goiás EC,Botafogo FR,2,1
+2023,2023-05-20 19:00:00+00:00,EC Bahia,Goiás EC,1,1
+2023,2023-05-20 21:30:00+00:00,RB Bragantino,CA Paranaense,2,0
+2023,2023-05-20 21:30:00+00:00,América FC,Fortaleza EC,2,1
+2023,2023-05-20 21:30:00+00:00,Coritiba FBC,CA Mineiro,1,2
+2023,2023-05-20 21:30:00+00:00,Botafogo FR,Fluminense FC,1,0
+2023,2023-05-20 21:30:00+00:00,São Paulo FC,CR Vasco da Gama,4,2
+2023,2023-05-21 00:00:00+00:00,Santos FC,SE Palmeiras,0,0
+2023,2023-05-21 19:00:00+00:00,CR Flamengo,SC Corinthians Paulista,1,0
+2023,2023-05-21 21:30:00+00:00,Grêmio FBPA,SC Internacional,3,1
+2023,2023-05-22 23:00:00+00:00,Cruzeiro EC,Cuiabá EC,0,1
+2023,2023-05-27 19:00:00+00:00,CA Paranaense,Grêmio FBPA,1,2
+2023,2023-05-27 19:00:00+00:00,Fortaleza EC,CR Vasco da Gama,2,0
+2023,2023-05-27 21:30:00+00:00,Cuiabá EC,Coritiba FBC,1,1
+2023,2023-05-27 21:30:00+00:00,CR Flamengo,Cruzeiro EC,1,1
+2023,2023-05-28 00:00:00+00:00,São Paulo FC,Goiás EC,2,1
+2023,2023-05-28 19:00:00+00:00,SC Internacional,EC Bahia,2,0
+2023,2023-05-28 19:00:00+00:00,SC Corinthians Paulista,Fluminense FC,2,0
+2023,2023-05-28 21:30:00+00:00,CA Mineiro,SE Palmeiras,1,1
+2023,2023-05-28 21:30:00+00:00,RB Bragantino,Santos FC,2,0
+2023,2023-05-28 22:00:00+00:00,Botafogo FR,América FC,2,0
+2023,2023-06-03 19:00:00+00:00,Fortaleza EC,EC Bahia,0,0
+2023,2023-06-03 21:30:00+00:00,Cruzeiro EC,CA Mineiro,0,1
+2023,2023-06-03 21:30:00+00:00,América FC,SC Corinthians Paulista,2,0
+2023,2023-06-03 21:30:00+00:00,CA Paranaense,Botafogo FR,1,0
+2023,2023-06-04 00:00:00+00:00,Santos FC,SC Internacional,1,1
+2023,2023-06-04 19:00:00+00:00,Fluminense FC,RB Bragantino,2,1
+2023,2023-06-04 19:00:00+00:00,Grêmio FBPA,São Paulo FC,2,1
+2023,2023-06-04 21:30:00+00:00,SE Palmeiras,Coritiba FBC,3,1
+2023,2023-06-04 21:30:00+00:00,Goiás EC,Cuiabá EC,0,1
+2023,2023-06-05 23:00:00+00:00,CR Vasco da Gama,CR Flamengo,1,4
+2023,2023-06-10 19:00:00+00:00,Coritiba FBC,Santos FC,0,0
+2023,2023-06-10 21:30:00+00:00,EC Bahia,Cruzeiro EC,2,2
+2023,2023-06-10 21:30:00+00:00,CA Mineiro,RB Bragantino,1,1
+2023,2023-06-10 21:30:00+00:00,SC Corinthians Paulista,Cuiabá EC,1,1
+2023,2023-06-11 00:00:00+00:00,Botafogo FR,Fortaleza EC,2,0
+2023,2023-06-11 14:00:00+00:00,América FC,CA Paranaense,2,2
+2023,2023-06-11 19:00:00+00:00,SC Internacional,CR Vasco da Gama,2,1
+2023,2023-06-11 19:00:00+00:00,São Paulo FC,SE Palmeiras,0,2
+2023,2023-06-11 21:30:00+00:00,CR Flamengo,Grêmio FBPA,3,0
+2023,2023-06-11 21:30:00+00:00,Goiás EC,Fluminense FC,2,2
+2023,2023-06-21 22:00:00+00:00,Cruzeiro EC,Fortaleza EC,0,1
+2023,2023-06-21 22:00:00+00:00,São Paulo FC,CA Paranaense,2,1
+2023,2023-06-21 23:00:00+00:00,Santos FC,SC Corinthians Paulista,0,2
+2023,2023-06-22 00:30:00+00:00,EC Bahia,SE Palmeiras,1,0
+2023,2023-06-22 00:30:00+00:00,Fluminense FC,CA Mineiro,1,1
+2023,2023-06-22 22:00:00+00:00,Grêmio FBPA,América FC,3,1
+2023,2023-06-22 23:00:00+00:00,CR Vasco da Gama,Goiás EC,0,1
+2023,2023-06-22 23:00:00+00:00,Cuiabá EC,Botafogo FR,0,1
+2023,2023-06-22 23:00:00+00:00,Coritiba FBC,SC Internacional,0,1
+2023,2023-06-23 00:30:00+00:00,RB Bragantino,CR Flamengo,4,0
+2023,2023-06-24 19:00:00+00:00,CA Paranaense,SC Corinthians Paulista,1,0
+2023,2023-06-24 21:30:00+00:00,Fortaleza EC,CA Mineiro,2,1
+2023,2023-06-24 21:30:00+00:00,Fluminense FC,EC Bahia,2,1
+2023,2023-06-25 00:00:00+00:00,Cruzeiro EC,São Paulo FC,1,0
+2023,2023-06-25 19:00:00+00:00,Grêmio FBPA,Coritiba FBC,5,1
+2023,2023-06-25 19:00:00+00:00,SE Palmeiras,Botafogo FR,0,1
+2023,2023-06-25 21:30:00+00:00,América FC,SC Internacional,1,2
+2023,2023-06-25 21:30:00+00:00,RB Bragantino,Goiás EC,2,0
+2023,2023-06-25 21:30:00+00:00,Santos FC,CR Flamengo,2,3
+2023,2023-06-27 00:00:00+00:00,CR Vasco da Gama,Cuiabá EC,1,0
+2023,2023-07-01 19:00:00+00:00,São Paulo FC,Fluminense FC,1,0
+2023,2023-07-01 21:30:00+00:00,EC Bahia,Grêmio FBPA,1,2
+2023,2023-07-01 21:30:00+00:00,CR Flamengo,Fortaleza EC,2,0
+2023,2023-07-02 00:00:00+00:00,SC Internacional,Cruzeiro EC,0,0
+2023,2023-07-02 14:00:00+00:00,SC Corinthians Paulista,RB Bragantino,0,1
+2023,2023-07-02 19:00:00+00:00,Botafogo FR,CR Vasco da Gama,2,0
+2023,2023-07-02 19:00:00+00:00,CA Paranaense,SE Palmeiras,2,2
+2023,2023-07-02 19:00:00+00:00,CA Mineiro,América FC,2,2
+2023,2023-07-02 21:30:00+00:00,Cuiabá EC,Santos FC,3,0
+2023,2023-07-03 23:00:00+00:00,Goiás EC,Coritiba FBC,1,2
+2023,2023-07-08 19:00:00+00:00,Cuiabá EC,EC Bahia,1,1
+2023,2023-07-08 19:00:00+00:00,CR Vasco da Gama,Cruzeiro EC,0,1
+2023,2023-07-08 21:30:00+00:00,CA Mineiro,SC Corinthians Paulista,0,1
+2023,2023-07-08 21:30:00+00:00,Coritiba FBC,América FC,3,1
+2023,2023-07-09 00:00:00+00:00,SE Palmeiras,CR Flamengo,1,1
+2023,2023-07-09 14:00:00+00:00,Santos FC,Goiás EC,4,3
+2023,2023-07-09 19:00:00+00:00,RB Bragantino,São Paulo FC,0,0
+2023,2023-07-09 19:00:00+00:00,Fluminense FC,SC Internacional,2,0
+2023,2023-07-09 21:30:00+00:00,Fortaleza EC,CA Paranaense,1,0
+2023,2023-07-09 21:30:00+00:00,Grêmio FBPA,Botafogo FR,0,2
+2023,2023-07-16 00:00:00+00:00,Botafogo FR,RB Bragantino,2,0
+2023,2023-07-16 14:00:00+00:00,Cruzeiro EC,Coritiba FBC,0,0
+2023,2023-07-16 19:00:00+00:00,Fortaleza EC,Cuiabá EC,0,1
+2023,2023-07-16 19:00:00+00:00,São Paulo FC,Santos FC,4,1
+2023,2023-07-16 19:00:00+00:00,Fluminense FC,CR Flamengo,0,0
+2023,2023-07-16 21:30:00+00:00,CA Paranaense,EC Bahia,2,0
+2023,2023-07-16 21:30:00+00:00,SC Internacional,SE Palmeiras,0,0
+2023,2023-07-17 23:00:00+00:00,Goiás EC,CA Mineiro,0,0
+2023,2023-07-22 19:00:00+00:00,SE Palmeiras,Fortaleza EC,3,1
+2023,2023-07-22 19:00:00+00:00,CR Flamengo,América FC,1,1
+2023,2023-07-22 21:30:00+00:00,Cuiabá EC,São Paulo FC,2,1
+2023,2023-07-22 21:30:00+00:00,EC Bahia,SC Corinthians Paulista,0,0
+2023,2023-07-23 00:00:00+00:00,Grêmio FBPA,CA Mineiro,1,0
+2023,2023-07-23 19:00:00+00:00,Cruzeiro EC,Goiás EC,0,1
+2023,2023-07-23 19:00:00+00:00,Santos FC,Botafogo FR,2,2
+2023,2023-07-23 19:00:00+00:00,RB Bragantino,SC Internacional,0,0
+2023,2023-07-23 21:30:00+00:00,CR Vasco da Gama,CA Paranaense,0,2
+2023,2023-07-24 22:00:00+00:00,Coritiba FBC,Fluminense FC,2,0
+2023,2023-07-29 19:00:00+00:00,Fluminense FC,Santos FC,1,0
+2023,2023-07-29 19:00:00+00:00,SC Internacional,Cuiabá EC,1,2
+2023,2023-07-29 19:00:00+00:00,CA Paranaense,Cruzeiro EC,3,3
+2023,2023-07-29 21:30:00+00:00,Fortaleza EC,RB Bragantino,0,3
+2023,2023-07-29 21:30:00+00:00,SC Corinthians Paulista,CR Vasco da Gama,3,1
+2023,2023-07-30 00:00:00+00:00,CA Mineiro,CR Flamengo,1,2
+2023,2023-07-30 14:00:00+00:00,São Paulo FC,EC Bahia,0,0
+2023,2023-07-30 19:00:00+00:00,América FC,SE Palmeiras,1,4
+2023,2023-07-30 19:00:00+00:00,Botafogo FR,Coritiba FBC,4,1
+2023,2023-07-30 21:30:00+00:00,Goiás EC,Grêmio FBPA,1,1
+2023,2023-08-05 19:00:00+00:00,Santos FC,CA Paranaense,1,1
+2023,2023-08-05 21:30:00+00:00,SC Internacional,SC Corinthians Paulista,2,2
+2023,2023-08-05 21:30:00+00:00,Goiás EC,Fortaleza EC,1,0
+2023,2023-08-06 00:00:00+00:00,Fluminense FC,SE Palmeiras,2,1
+2023,2023-08-06 19:00:00+00:00,São Paulo FC,CA Mineiro,0,2
+2023,2023-08-06 19:00:00+00:00,CR Vasco da Gama,Grêmio FBPA,1,0
+2023,2023-08-06 21:30:00+00:00,EC Bahia,América FC,3,1
+2023,2023-08-06 21:30:00+00:00,Coritiba FBC,RB Bragantino,0,1
+2023,2023-08-06 21:30:00+00:00,Cruzeiro EC,Botafogo FR,0,0
+2023,2023-08-06 23:00:00+00:00,Cuiabá EC,CR Flamengo,3,0
+2023,2023-08-13 00:00:00+00:00,Botafogo FR,SC Internacional,3,1
+2023,2023-08-13 14:00:00+00:00,CA Mineiro,EC Bahia,1,0
+2023,2023-08-13 19:00:00+00:00,SC Corinthians Paulista,Coritiba FBC,3,1
+2023,2023-08-13 19:00:00+00:00,Grêmio FBPA,Fluminense FC,2,1
+2023,2023-08-13 19:00:00+00:00,América FC,Goiás EC,0,1
+2023,2023-08-13 21:30:00+00:00,CR Flamengo,São Paulo FC,1,1
+2023,2023-08-13 21:30:00+00:00,Fortaleza EC,Santos FC,4,0
+2023,2023-08-14 22:00:00+00:00,SE Palmeiras,Cruzeiro EC,1,0
+2023,2023-08-15 00:00:00+00:00,RB Bragantino,CR Vasco da Gama,1,1
+2023,2023-08-15 23:00:00+00:00,CA Paranaense,Cuiabá EC,2,0
+2023,2023-08-19 19:00:00+00:00,SC Internacional,Fortaleza EC,0,1
+2023,2023-08-19 19:00:00+00:00,São Paulo FC,Botafogo FR,0,0
+2023,2023-08-19 21:30:00+00:00,Cuiabá EC,SE Palmeiras,0,2
+2023,2023-08-19 21:30:00+00:00,Fluminense FC,América FC,3,1
+2023,2023-08-20 00:00:00+00:00,Cruzeiro EC,SC Corinthians Paulista,1,1
+2023,2023-08-20 14:00:00+00:00,CR Vasco da Gama,CA Mineiro,1,0
+2023,2023-08-20 19:00:00+00:00,Santos FC,Grêmio FBPA,2,1
+2023,2023-08-20 19:00:00+00:00,Coritiba FBC,CR Flamengo,2,3
+2023,2023-08-20 19:00:00+00:00,EC Bahia,RB Bragantino,4,0
+2023,2023-08-21 23:00:00+00:00,Goiás EC,CA Paranaense,1,1
+2023,2023-08-26 21:30:00+00:00,CR Flamengo,SC Internacional,0,0
+2023,2023-08-27 00:00:00+00:00,SC Corinthians Paulista,Goiás EC,1,1
+2023,2023-08-27 14:00:00+00:00,RB Bragantino,Cuiabá EC,2,0
+2023,2023-08-27 19:00:00+00:00,América FC,São Paulo FC,2,1
+2023,2023-08-27 19:00:00+00:00,CA Mineiro,Santos FC,2,0
+2023,2023-08-27 19:00:00+00:00,Botafogo FR,EC Bahia,3,0
+2023,2023-08-27 21:30:00+00:00,SE Palmeiras,CR Vasco da Gama,1,0
+2023,2023-08-27 21:30:00+00:00,Fortaleza EC,Coritiba FBC,3,1
+2023,2023-08-27 21:30:00+00:00,CA Paranaense,Fluminense FC,2,2
+2023,2023-08-27 22:00:00+00:00,Grêmio FBPA,Cruzeiro EC,3,0
+2023,2023-09-02 19:00:00+00:00,Goiás EC,SC Internacional,0,0
+2023,2023-09-02 19:00:00+00:00,CA Paranaense,CA Mineiro,1,1
+2023,2023-09-03 00:00:00+00:00,Botafogo FR,CR Flamengo,1,2
+2023,2023-09-03 14:00:00+00:00,Grêmio FBPA,Cuiabá EC,2,0
+2023,2023-09-03 19:00:00+00:00,SC Corinthians Paulista,SE Palmeiras,0,0
+2023,2023-09-03 19:00:00+00:00,Fluminense FC,Fortaleza EC,1,0
+2023,2023-09-03 21:30:00+00:00,Cruzeiro EC,RB Bragantino,0,0
+2023,2023-09-03 21:30:00+00:00,EC Bahia,CR Vasco da Gama,1,1
+2023,2023-09-03 21:30:00+00:00,América FC,Santos FC,2,0
+2023,2023-09-14 00:30:00+00:00,SC Internacional,São Paulo FC,2,1
+2023,2023-09-14 00:30:00+00:00,CR Flamengo,CA Paranaense,0,3
+2023,2023-09-14 22:00:00+00:00,Fortaleza EC,SC Corinthians Paulista,2,1
+2023,2023-09-14 22:00:00+00:00,Santos FC,Cruzeiro EC,0,3
+2023,2023-09-14 23:00:00+00:00,Coritiba FBC,EC Bahia,2,4
+2023,2023-09-15 00:30:00+00:00,RB Bragantino,Grêmio FBPA,2,0
+2023,2023-09-15 23:00:00+00:00,Cuiabá EC,América FC,2,2
+2023,2023-09-16 00:30:00+00:00,SE Palmeiras,Goiás EC,1,0
+2023,2023-09-16 19:00:00+00:00,CR Vasco da Gama,Fluminense FC,4,2
+2023,2023-09-17 00:00:00+00:00,CA Mineiro,Botafogo FR,1,0
+2023,2023-09-18 23:00:00+00:00,EC Bahia,Santos FC,1,2
+2023,2023-09-19 00:00:00+00:00,SC Corinthians Paulista,Grêmio FBPA,4,4
+2023,2023-09-20 00:30:00+00:00,América FC,RB Bragantino,0,2
+2023,2023-09-20 22:00:00+00:00,Goiás EC,CR Flamengo,0,0
+2023,2023-09-21 00:30:00+00:00,São Paulo FC,Fortaleza EC,1,2
+2023,2023-09-21 00:30:00+00:00,Fluminense FC,Cruzeiro EC,1,0
+2023,2023-09-21 22:00:00+00:00,CR Vasco da Gama,Coritiba FBC,5,1
+2023,2023-09-21 22:30:00+00:00,CA Paranaense,SC Internacional,2,1
+2023,2023-09-22 00:30:00+00:00,Grêmio FBPA,SE Palmeiras,1,0
+2023,2023-09-22 23:00:00+00:00,SC Corinthians Paulista,Botafogo FR,1,0
+2023,2023-09-24 00:00:00+00:00,CA Mineiro,Cuiabá EC,1,0
+2023,2023-09-25 23:00:00+00:00,América FC,CR Vasco da Gama,0,1
+2023,2023-09-27 22:00:00+00:00,São Paulo FC,Coritiba FBC,2,1
+2023,2023-09-30 19:00:00+00:00,Fortaleza EC,Grêmio FBPA,1,1
+2023,2023-09-30 19:00:00+00:00,CR Flamengo,EC Bahia,1,0
+2023,2023-09-30 21:30:00+00:00,Cuiabá EC,Fluminense FC,3,0
+2023,2023-09-30 21:30:00+00:00,São Paulo FC,SC Corinthians Paulista,2,1
+2023,2023-10-01 00:00:00+00:00,SC Internacional,CA Mineiro,0,2
+2023,2023-10-01 19:00:00+00:00,Coritiba FBC,CA Paranaense,2,0
+2023,2023-10-01 19:00:00+00:00,Cruzeiro EC,América FC,1,1
+2023,2023-10-01 19:00:00+00:00,Santos FC,CR Vasco da Gama,4,1
+2023,2023-10-01 21:30:00+00:00,RB Bragantino,SE Palmeiras,2,1
+2023,2023-10-02 23:00:00+00:00,Botafogo FR,Goiás EC,1,1
+2023,2023-10-07 19:00:00+00:00,Goiás EC,EC Bahia,4,6
+2023,2023-10-07 21:30:00+00:00,CR Vasco da Gama,São Paulo FC,0,0
+2023,2023-10-08 00:00:00+00:00,SC Corinthians Paulista,CR Flamengo,1,1
+2023,2023-10-08 19:00:00+00:00,SE Palmeiras,Santos FC,1,2
+2023,2023-10-08 19:00:00+00:00,Fluminense FC,Botafogo FR,0,2
+2023,2023-10-08 19:00:00+00:00,SC Internacional,Grêmio FBPA,3,2
+2023,2023-10-08 21:30:00+00:00,CA Mineiro,Coritiba FBC,1,2
+2023,2023-10-08 21:30:00+00:00,Fortaleza EC,América FC,3,2
+2023,2023-10-08 21:30:00+00:00,CA Paranaense,RB Bragantino,1,1
+2023,2023-10-15 00:00:00+00:00,Cuiabá EC,Cruzeiro EC,0,0
+2023,2023-10-18 22:00:00+00:00,Grêmio FBPA,CA Paranaense,1,2
+2023,2023-10-18 23:00:00+00:00,América FC,Botafogo FR,1,2
+2023,2023-10-18 23:00:00+00:00,Coritiba FBC,Cuiabá EC,0,3
+2023,2023-10-19 00:30:00+00:00,Goiás EC,São Paulo FC,2,0
+2023,2023-10-19 00:30:00+00:00,CR Vasco da Gama,Fortaleza EC,1,0
+2023,2023-10-19 00:30:00+00:00,EC Bahia,SC Internacional,1,0
+2023,2023-10-19 22:00:00+00:00,Cruzeiro EC,CR Flamengo,0,2
+2023,2023-10-19 22:00:00+00:00,SE Palmeiras,CA Mineiro,0,2
+2023,2023-10-19 23:00:00+00:00,Santos FC,RB Bragantino,1,3
+2023,2023-10-20 00:30:00+00:00,Fluminense FC,SC Corinthians Paulista,3,3
+2023,2023-10-21 21:30:00+00:00,São Paulo FC,Grêmio FBPA,3,0
+2023,2023-10-21 21:30:00+00:00,Cuiabá EC,Goiás EC,1,1
+2023,2023-10-21 21:30:00+00:00,EC Bahia,Fortaleza EC,2,0
+2023,2023-10-22 00:00:00+00:00,Botafogo FR,CA Paranaense,1,1
+2023,2023-10-22 19:00:00+00:00,CR Flamengo,CR Vasco da Gama,1,0
+2023,2023-10-22 19:00:00+00:00,CA Mineiro,Cruzeiro EC,0,1
+2023,2023-10-22 19:00:00+00:00,SC Internacional,Santos FC,7,1
+2023,2023-10-22 21:30:00+00:00,RB Bragantino,Fluminense FC,1,0
+2023,2023-10-22 21:30:00+00:00,SC Corinthians Paulista,América FC,1,1
+2023,2023-10-22 21:30:00+00:00,Coritiba FBC,SE Palmeiras,0,2
+2023,2023-10-25 22:00:00+00:00,RB Bragantino,CA Mineiro,1,2
+2023,2023-10-25 22:00:00+00:00,CA Paranaense,América FC,3,2
+2023,2023-10-25 22:00:00+00:00,Fluminense FC,Goiás EC,5,3
+2023,2023-10-25 23:00:00+00:00,SE Palmeiras,São Paulo FC,5,0
+2023,2023-10-25 23:00:00+00:00,Cruzeiro EC,EC Bahia,3,0
+2023,2023-10-26 00:30:00+00:00,Cuiabá EC,SC Corinthians Paulista,0,1
+2023,2023-10-26 00:30:00+00:00,Grêmio FBPA,CR Flamengo,3,2
+2023,2023-10-26 22:00:00+00:00,CR Vasco da Gama,SC Internacional,1,2
+2023,2023-10-27 00:30:00+00:00,Santos FC,Coritiba FBC,2,1
+2023,2023-10-28 22:00:00+00:00,SE Palmeiras,EC Bahia,1,0
+2023,2023-10-28 22:00:00+00:00,América FC,Grêmio FBPA,3,4
+2023,2023-10-29 01:00:00+00:00,CA Mineiro,Fluminense FC,2,0
+2023,2023-10-29 19:00:00+00:00,CA Paranaense,São Paulo FC,1,1
+2023,2023-10-29 19:00:00+00:00,Goiás EC,CR Vasco da Gama,1,1
+2023,2023-10-29 21:30:00+00:00,SC Corinthians Paulista,Santos FC,1,1
+2023,2023-10-29 21:30:00+00:00,SC Internacional,Coritiba FBC,3,4
+2023,2023-10-29 23:00:00+00:00,Botafogo FR,Cuiabá EC,0,1
+2023,2023-10-31 22:00:00+00:00,EC Bahia,Fluminense FC,1,0
+2023,2023-11-01 22:00:00+00:00,SC Corinthians Paulista,CA Paranaense,1,0
+2023,2023-11-01 22:00:00+00:00,SC Internacional,América FC,1,1
+2023,2023-11-01 23:00:00+00:00,CR Flamengo,Santos FC,1,2
+2023,2023-11-01 23:00:00+00:00,Coritiba FBC,Grêmio FBPA,1,2
+2023,2023-11-02 00:30:00+00:00,CA Mineiro,Fortaleza EC,3,1
+2023,2023-11-02 00:30:00+00:00,Botafogo FR,SE Palmeiras,3,4
+2023,2023-11-02 20:00:00+00:00,Cuiabá EC,CR Vasco da Gama,0,2
+2023,2023-11-02 21:00:00+00:00,Goiás EC,RB Bragantino,0,2
+2023,2023-11-02 23:00:00+00:00,São Paulo FC,Cruzeiro EC,1,0
+2023,2023-11-04 22:30:00+00:00,Grêmio FBPA,EC Bahia,1,0
+2023,2023-11-04 22:30:00+00:00,América FC,CA Mineiro,1,1
+2023,2023-11-05 00:30:00+00:00,SE Palmeiras,CA Paranaense,1,0
+2023,2023-11-05 19:00:00+00:00,RB Bragantino,SC Corinthians Paulista,1,0
+2023,2023-11-05 19:00:00+00:00,Cruzeiro EC,SC Internacional,1,2
+2023,2023-11-05 19:00:00+00:00,Fortaleza EC,CR Flamengo,0,2
+2023,2023-11-05 21:30:00+00:00,Coritiba FBC,Goiás EC,0,1
+2023,2023-11-06 22:00:00+00:00,CR Vasco da Gama,Botafogo FR,1,0
+2023,2023-11-07 00:00:00+00:00,Santos FC,Cuiabá EC,0,0
+2023,2023-11-08 22:00:00+00:00,SC Internacional,Fluminense FC,0,0
+2023,2023-11-08 22:00:00+00:00,América FC,Coritiba FBC,0,3
+2023,2023-11-08 23:00:00+00:00,CA Paranaense,Fortaleza EC,1,1
+2023,2023-11-08 23:00:00+00:00,São Paulo FC,RB Bragantino,1,0
+2023,2023-11-09 00:30:00+00:00,CR Flamengo,SE Palmeiras,3,0
+2023,2023-11-09 22:00:00+00:00,SC Corinthians Paulista,CA Mineiro,1,1
+2023,2023-11-09 22:00:00+00:00,Goiás EC,Santos FC,0,1
+2023,2023-11-09 23:00:00+00:00,EC Bahia,Cuiabá EC,0,3
+2023,2023-11-09 23:00:00+00:00,Botafogo FR,Grêmio FBPA,3,4
+2023,2023-11-11 19:00:00+00:00,Coritiba FBC,Cruzeiro EC,1,0
+2023,2023-11-11 21:30:00+00:00,CR Flamengo,Fluminense FC,1,1
+2023,2023-11-12 00:00:00+00:00,SE Palmeiras,SC Internacional,3,0
+2023,2023-11-12 19:00:00+00:00,Grêmio FBPA,SC Corinthians Paulista,0,1
+2023,2023-11-12 19:00:00+00:00,RB Bragantino,Botafogo FR,2,2
+2023,2023-11-12 21:30:00+00:00,Cuiabá EC,Fortaleza EC,2,1
+2023,2023-11-12 21:30:00+00:00,EC Bahia,CA Paranaense,1,1
+2023,2023-11-12 21:30:00+00:00,CA Mineiro,Goiás EC,2,1
+2023,2023-11-12 21:30:00+00:00,Santos FC,São Paulo FC,0,0
+2023,2023-11-12 21:30:00+00:00,CR Vasco da Gama,América FC,2,1
+2023,2023-11-18 21:30:00+00:00,Fortaleza EC,Cruzeiro EC,0,1
+2023,2023-11-22 22:00:00+00:00,Cruzeiro EC,CR Vasco da Gama,2,2
+2023,2023-11-23 00:30:00+00:00,Fluminense FC,São Paulo FC,1,0
+2023,2023-11-23 22:00:00+00:00,Fortaleza EC,Botafogo FR,2,2
+2023,2023-11-24 00:30:00+00:00,CR Flamengo,RB Bragantino,1,0
+2023,2023-11-25 00:00:00+00:00,SC Corinthians Paulista,EC Bahia,1,5
+2023,2023-11-25 22:30:00+00:00,CA Paranaense,CR Vasco da Gama,0,0
+2023,2023-11-26 00:00:00+00:00,Fluminense FC,Coritiba FBC,2,1
+2023,2023-11-26 19:00:00+00:00,Botafogo FR,Santos FC,1,1
+2023,2023-11-26 19:00:00+00:00,CA Mineiro,Grêmio FBPA,3,0
+2023,2023-11-26 21:30:00+00:00,São Paulo FC,Cuiabá EC,0,0
+2023,2023-11-26 21:30:00+00:00,América FC,CR Flamengo,0,3
+2023,2023-11-26 21:30:00+00:00,Fortaleza EC,SE Palmeiras,2,2
+2023,2023-11-26 21:30:00+00:00,SC Internacional,RB Bragantino,1,0
+2023,2023-11-28 00:00:00+00:00,Goiás EC,Cruzeiro EC,0,1
+2023,2023-11-29 00:30:00+00:00,CR Vasco da Gama,SC Corinthians Paulista,2,4
+2023,2023-11-29 22:00:00+00:00,Santos FC,Fluminense FC,0,3
+2023,2023-11-29 22:30:00+00:00,CR Flamengo,CA Mineiro,0,3
+2023,2023-11-29 23:00:00+00:00,Cuiabá EC,SC Internacional,0,2
+2023,2023-11-29 23:00:00+00:00,EC Bahia,São Paulo FC,0,1
+2023,2023-11-30 00:30:00+00:00,SE Palmeiras,América FC,4,0
+2023,2023-11-30 00:30:00+00:00,Coritiba FBC,Botafogo FR,1,1
+2023,2023-11-30 22:00:00+00:00,Grêmio FBPA,Goiás EC,2,1
+2023,2023-11-30 23:00:00+00:00,Cruzeiro EC,CA Paranaense,1,1
+2023,2023-11-30 23:30:00+00:00,RB Bragantino,Fortaleza EC,1,2
+2023,2023-12-02 21:00:00+00:00,SC Corinthians Paulista,SC Internacional,1,2
+2023,2023-12-03 00:00:00+00:00,CA Mineiro,São Paulo FC,2,1
+2023,2023-12-03 19:00:00+00:00,CR Flamengo,Cuiabá EC,2,1
+2023,2023-12-03 19:00:00+00:00,SE Palmeiras,Fluminense FC,1,0
+2023,2023-12-03 21:30:00+00:00,América FC,EC Bahia,3,2
+2023,2023-12-03 21:30:00+00:00,Fortaleza EC,Goiás EC,1,0
+2023,2023-12-03 21:30:00+00:00,CA Paranaense,Santos FC,3,0
+2023,2023-12-03 21:30:00+00:00,RB Bragantino,Coritiba FBC,1,0
+2023,2023-12-03 21:30:00+00:00,Botafogo FR,Cruzeiro EC,0,0
+2023,2023-12-03 21:30:00+00:00,Grêmio FBPA,CR Vasco da Gama,1,0
+2023,2023-12-06 22:00:00+00:00,Goiás EC,América FC,1,0
+2023,2023-12-07 00:30:00+00:00,CR Vasco da Gama,RB Bragantino,2,1
+2023,2023-12-07 00:30:00+00:00,Santos FC,Fortaleza EC,1,2
+2023,2023-12-07 00:30:00+00:00,São Paulo FC,CR Flamengo,1,0
+2023,2023-12-07 00:30:00+00:00,Fluminense FC,Grêmio FBPA,2,3
+2023,2023-12-07 00:30:00+00:00,SC Internacional,Botafogo FR,3,1
+2023,2023-12-07 00:30:00+00:00,Coritiba FBC,SC Corinthians Paulista,0,2
+2023,2023-12-07 00:30:00+00:00,EC Bahia,CA Mineiro,4,1
+2023,2023-12-07 00:30:00+00:00,Cuiabá EC,CA Paranaense,3,0
+2023,2023-12-07 00:30:00+00:00,Cruzeiro EC,SE Palmeiras,1,1
+2024,2024-04-13 21:30:00+00:00,SC Internacional,EC Bahia,2,1
+2024,2024-04-13 21:30:00+00:00,Criciúma EC,EC Juventude,1,1
+2024,2024-04-14 00:00:00+00:00,Fluminense FC,RB Bragantino,2,2
+2024,2024-04-14 00:00:00+00:00,São Paulo FC,Fortaleza EC,1,2
+2024,2024-04-14 19:00:00+00:00,CR Vasco da Gama,Grêmio FBPA,2,1
+2024,2024-04-14 19:00:00+00:00,SC Corinthians Paulista,CA Mineiro,0,0
+2024,2024-04-14 19:00:00+00:00,CA Paranaense,Cuiabá EC,4,0
+2024,2024-04-14 19:00:00+00:00,AC Goianiense,CR Flamengo,1,2
+2024,2024-04-14 20:00:00+00:00,Cruzeiro EC,Botafogo FR,3,2
+2024,2024-04-14 21:30:00+00:00,EC Vitória,SE Palmeiras,0,1
+2024,2024-04-17 00:30:00+00:00,EC Bahia,Fluminense FC,2,1
+2024,2024-04-17 22:00:00+00:00,Grêmio FBPA,CA Paranaense,2,0
+2024,2024-04-17 22:00:00+00:00,RB Bragantino,CR Vasco da Gama,2,1
+2024,2024-04-17 23:00:00+00:00,CA Mineiro,Criciúma EC,1,1
+2024,2024-04-17 23:00:00+00:00,Fortaleza EC,Cruzeiro EC,1,1
+2024,2024-04-17 23:00:00+00:00,EC Juventude,SC Corinthians Paulista,2,0
+2024,2024-04-17 23:00:00+00:00,SE Palmeiras,SC Internacional,0,1
+2024,2024-04-18 00:30:00+00:00,CR Flamengo,São Paulo FC,2,1
+2024,2024-04-19 00:30:00+00:00,Botafogo FR,AC Goianiense,1,0
+2024,2024-04-20 19:00:00+00:00,Fluminense FC,CR Vasco da Gama,2,1
+2024,2024-04-20 21:30:00+00:00,RB Bragantino,SC Corinthians Paulista,1,0
+2024,2024-04-20 21:30:00+00:00,Grêmio FBPA,Cuiabá EC,1,0
+2024,2024-04-21 00:00:00+00:00,CA Mineiro,Cruzeiro EC,3,0
+2024,2024-04-21 19:00:00+00:00,CA Paranaense,SC Internacional,1,0
+2024,2024-04-21 19:00:00+00:00,SE Palmeiras,CR Flamengo,0,0
+2024,2024-04-21 19:00:00+00:00,EC Vitória,EC Bahia,2,2
+2024,2024-04-21 21:30:00+00:00,AC Goianiense,São Paulo FC,0,3
+2024,2024-04-21 21:30:00+00:00,Botafogo FR,EC Juventude,5,1
+2024,2024-04-27 19:00:00+00:00,CR Vasco da Gama,Criciúma EC,0,4
+2024,2024-04-27 21:30:00+00:00,Cuiabá EC,CA Mineiro,0,3
+2024,2024-04-28 00:00:00+00:00,EC Bahia,Grêmio FBPA,1,0
+2024,2024-04-28 14:00:00+00:00,CR Flamengo,Botafogo FR,0,2
+2024,2024-04-28 19:00:00+00:00,SC Corinthians Paulista,Fluminense FC,3,0
+2024,2024-04-28 19:00:00+00:00,Cruzeiro EC,EC Vitória,3,1
+2024,2024-04-28 21:30:00+00:00,Fortaleza EC,RB Bragantino,1,1
+2024,2024-04-28 21:30:00+00:00,EC Juventude,CA Paranaense,1,1
+2024,2024-04-28 23:00:00+00:00,SC Internacional,AC Goianiense,1,1
+2024,2024-04-29 23:00:00+00:00,São Paulo FC,SE Palmeiras,0,0
+2024,2024-05-04 19:00:00+00:00,Fluminense FC,CA Mineiro,2,2
+2024,2024-05-04 21:30:00+00:00,RB Bragantino,CR Flamengo,1,1
+2024,2024-05-05 00:00:00+00:00,SC Corinthians Paulista,Fortaleza EC,0,0
+2024,2024-05-05 19:00:00+00:00,CA Paranaense,CR Vasco da Gama,1,0
+2024,2024-05-05 19:00:00+00:00,EC Vitória,São Paulo FC,1,3
+2024,2024-05-05 21:30:00+00:00,Botafogo FR,EC Bahia,1,2
+2024,2024-05-05 21:30:00+00:00,Cuiabá EC,SE Palmeiras,0,2
+2024,2024-05-11 19:00:00+00:00,CR Flamengo,SC Corinthians Paulista,2,0
+2024,2024-05-12 19:00:00+00:00,SE Palmeiras,CA Paranaense,0,2
+2024,2024-05-12 19:00:00+00:00,AC Goianiense,Cruzeiro EC,0,1
+2024,2024-05-12 19:00:00+00:00,Fortaleza EC,Botafogo FR,1,1
+2024,2024-05-12 21:30:00+00:00,EC Bahia,RB Bragantino,1,0
+2024,2024-05-12 21:30:00+00:00,CR Vasco da Gama,EC Vitória,2,1
+2024,2024-05-13 23:00:00+00:00,São Paulo FC,Fluminense FC,2,1
+2024,2024-06-01 19:00:00+00:00,Grêmio FBPA,RB Bragantino,0,2
+2024,2024-06-01 19:00:00+00:00,EC Vitória,AC Goianiense,0,2
+2024,2024-06-01 21:30:00+00:00,Cuiabá EC,SC Internacional,0,1
+2024,2024-06-01 21:30:00+00:00,Fluminense FC,EC Juventude,1,1
+2024,2024-06-02 00:00:00+00:00,SC Corinthians Paulista,Botafogo FR,0,1
+2024,2024-06-02 19:00:00+00:00,CA Mineiro,EC Bahia,1,1
+2024,2024-06-02 19:00:00+00:00,Criciúma EC,SE Palmeiras,1,2
+2024,2024-06-02 19:00:00+00:00,CR Vasco da Gama,CR Flamengo,1,6
+2024,2024-06-02 21:30:00+00:00,Fortaleza EC,CA Paranaense,1,0
+2024,2024-06-02 21:30:00+00:00,São Paulo FC,Cruzeiro EC,2,0
+2024,2024-06-05 22:00:00+00:00,EC Juventude,AC Goianiense,1,0
+2024,2024-06-05 23:00:00+00:00,Cuiabá EC,EC Vitória,0,0
+2024,2024-06-09 19:00:00+00:00,Criciúma EC,Cuiabá EC,2,5
+2024,2024-06-11 22:00:00+00:00,AC Goianiense,SC Corinthians Paulista,2,2
+2024,2024-06-11 22:00:00+00:00,EC Juventude,EC Vitória,1,1
+2024,2024-06-11 23:00:00+00:00,Botafogo FR,Fluminense FC,1,0
+2024,2024-06-12 00:30:00+00:00,RB Bragantino,CA Mineiro,1,2
+2024,2024-06-13 22:00:00+00:00,Cruzeiro EC,Cuiabá EC,2,1
+2024,2024-06-13 23:00:00+00:00,CR Flamengo,Grêmio FBPA,2,1
+2024,2024-06-13 23:00:00+00:00,SC Internacional,São Paulo FC,0,0
+2024,2024-06-13 23:00:00+00:00,CA Paranaense,Criciúma EC,3,1
+2024,2024-06-14 00:30:00+00:00,SE Palmeiras,CR Vasco da Gama,2,0
+2024,2024-06-14 00:30:00+00:00,EC Bahia,Fortaleza EC,1,0
+2024,2024-06-15 21:30:00+00:00,RB Bragantino,EC Juventude,2,1
+2024,2024-06-16 00:00:00+00:00,Fluminense FC,AC Goianiense,1,2
+2024,2024-06-16 19:00:00+00:00,CA Paranaense,CR Flamengo,1,1
+2024,2024-06-16 19:00:00+00:00,SC Corinthians Paulista,São Paulo FC,2,2
+2024,2024-06-16 19:00:00+00:00,EC Vitória,SC Internacional,2,1
+2024,2024-06-16 21:30:00+00:00,CR Vasco da Gama,Cruzeiro EC,0,0
+2024,2024-06-16 21:30:00+00:00,Grêmio FBPA,Botafogo FR,1,2
+2024,2024-06-16 21:30:00+00:00,Cuiabá EC,Fortaleza EC,5,0
+2024,2024-06-16 21:30:00+00:00,Criciúma EC,EC Bahia,2,2
+2024,2024-06-17 23:30:00+00:00,CA Mineiro,SE Palmeiras,0,4
+2024,2024-06-19 22:00:00+00:00,AC Goianiense,Criciúma EC,1,2
+2024,2024-06-19 22:00:00+00:00,Botafogo FR,CA Paranaense,1,1
+2024,2024-06-19 23:00:00+00:00,Fortaleza EC,Grêmio FBPA,1,0
+2024,2024-06-19 23:00:00+00:00,EC Juventude,CR Vasco da Gama,2,0
+2024,2024-06-19 23:00:00+00:00,São Paulo FC,Cuiabá EC,0,1
+2024,2024-06-20 00:30:00+00:00,SC Internacional,SC Corinthians Paulista,1,0
+2024,2024-06-20 00:30:00+00:00,Cruzeiro EC,Fluminense FC,2,0
+2024,2024-06-20 21:30:00+00:00,EC Vitória,CA Mineiro,4,2
+2024,2024-06-20 23:00:00+00:00,CR Flamengo,EC Bahia,2,1
+2024,2024-06-21 00:30:00+00:00,SE Palmeiras,RB Bragantino,2,1
+2024,2024-06-22 19:00:00+00:00,Criciúma EC,Botafogo FR,2,1
+2024,2024-06-22 20:30:00+00:00,Grêmio FBPA,SC Internacional,0,1
+2024,2024-06-22 21:30:00+00:00,Cuiabá EC,AC Goianiense,0,0
+2024,2024-06-23 00:30:00+00:00,CR Vasco da Gama,São Paulo FC,4,1
+2024,2024-06-23 19:00:00+00:00,Fluminense FC,CR Flamengo,0,1
+2024,2024-06-23 19:00:00+00:00,CA Paranaense,SC Corinthians Paulista,1,1
+2024,2024-06-23 19:00:00+00:00,EC Bahia,Cruzeiro EC,4,1
+2024,2024-06-23 21:30:00+00:00,CA Mineiro,Fortaleza EC,1,1
+2024,2024-06-23 21:30:00+00:00,RB Bragantino,EC Vitória,2,1
+2024,2024-06-23 21:30:00+00:00,SE Palmeiras,EC Juventude,3,1
+2024,2024-06-26 22:00:00+00:00,Botafogo FR,RB Bragantino,2,1
+2024,2024-06-26 22:00:00+00:00,Cruzeiro EC,CA Paranaense,2,0
+2024,2024-06-26 23:00:00+00:00,AC Goianiense,Grêmio FBPA,1,1
+2024,2024-06-26 23:00:00+00:00,SC Corinthians Paulista,Cuiabá EC,1,1
+2024,2024-06-26 23:00:00+00:00,EC Juventude,CR Flamengo,2,1
+2024,2024-06-27 00:30:00+00:00,EC Bahia,CR Vasco da Gama,2,1
+2024,2024-06-27 00:30:00+00:00,Fortaleza EC,SE Palmeiras,3,0
+2024,2024-06-27 00:30:00+00:00,SC Internacional,CA Mineiro,1,2
+2024,2024-06-27 22:00:00+00:00,Fluminense FC,EC Vitória,0,1
+2024,2024-06-27 23:00:00+00:00,São Paulo FC,Criciúma EC,2,1
+2024,2024-06-29 21:30:00+00:00,CR Vasco da Gama,Botafogo FR,1,1
+2024,2024-06-29 21:30:00+00:00,Cuiabá EC,RB Bragantino,1,1
+2024,2024-06-30 14:00:00+00:00,CA Mineiro,AC Goianiense,1,1
+2024,2024-06-30 19:00:00+00:00,Fortaleza EC,EC Juventude,2,1
+2024,2024-06-30 19:00:00+00:00,Grêmio FBPA,Fluminense FC,1,0
+2024,2024-06-30 19:00:00+00:00,São Paulo FC,EC Bahia,3,1
+2024,2024-06-30 21:30:00+00:00,Criciúma EC,SC Internacional,1,1
+2024,2024-06-30 21:30:00+00:00,CR Flamengo,Cruzeiro EC,2,1
+2024,2024-06-30 21:30:00+00:00,EC Vitória,CA Paranaense,0,1
+2024,2024-07-01 23:00:00+00:00,SE Palmeiras,SC Corinthians Paulista,2,0
+2024,2024-07-03 22:00:00+00:00,Cuiabá EC,Botafogo FR,1,2
+2024,2024-07-03 23:00:00+00:00,Criciúma EC,Cruzeiro EC,1,0
+2024,2024-07-03 23:00:00+00:00,CR Vasco da Gama,Fortaleza EC,2,0
+2024,2024-07-04 00:30:00+00:00,CA Paranaense,São Paulo FC,1,2
+2024,2024-07-04 00:30:00+00:00,CA Mineiro,CR Flamengo,2,4
+2024,2024-07-04 00:30:00+00:00,RB Bragantino,AC Goianiense,3,1
+2024,2024-07-04 22:00:00+00:00,Grêmio FBPA,SE Palmeiras,2,2
+2024,2024-07-04 22:00:00+00:00,EC Bahia,EC Juventude,2,0
+2024,2024-07-04 23:00:00+00:00,SC Corinthians Paulista,EC Vitória,3,2
+2024,2024-07-04 23:00:00+00:00,Fluminense FC,SC Internacional,1,1
+2024,2024-07-06 23:00:00+00:00,CR Flamengo,Cuiabá EC,1,1
+2024,2024-07-06 23:00:00+00:00,São Paulo FC,RB Bragantino,2,0
+2024,2024-07-07 19:00:00+00:00,Cruzeiro EC,SC Corinthians Paulista,3,0
+2024,2024-07-07 19:00:00+00:00,Fortaleza EC,Fluminense FC,1,0
+2024,2024-07-07 19:00:00+00:00,EC Juventude,Grêmio FBPA,3,0
+2024,2024-07-07 21:00:00+00:00,SC Internacional,CR Vasco da Gama,1,2
+2024,2024-07-07 21:30:00+00:00,AC Goianiense,CA Paranaense,1,2
+2024,2024-07-07 21:30:00+00:00,SE Palmeiras,EC Bahia,2,0
+2024,2024-07-07 21:30:00+00:00,EC Vitória,Criciúma EC,2,1
+2024,2024-07-07 23:30:00+00:00,Botafogo FR,CA Mineiro,3,0
+2024,2024-07-10 21:30:00+00:00,Grêmio FBPA,Cruzeiro EC,0,2
+2024,2024-07-10 22:00:00+00:00,CR Vasco da Gama,SC Corinthians Paulista,2,0
+2024,2024-07-10 22:00:00+00:00,CA Paranaense,EC Bahia,1,3
+2024,2024-07-11 22:30:00+00:00,SE Palmeiras,AC Goianiense,3,1
+2024,2024-07-11 23:00:00+00:00,CR Flamengo,Fortaleza EC,1,2
+2024,2024-07-11 23:00:00+00:00,Criciúma EC,Fluminense FC,1,1
+2024,2024-07-12 00:30:00+00:00,CA Mineiro,São Paulo FC,2,1
+2024,2024-07-12 00:30:00+00:00,EC Vitória,Botafogo FR,0,1
+2024,2024-07-13 19:00:00+00:00,EC Bahia,Cuiabá EC,1,2
+2024,2024-07-13 19:00:00+00:00,Cruzeiro EC,RB Bragantino,2,1
+2024,2024-07-16 22:00:00+00:00,EC Juventude,CA Mineiro,1,1
+2024,2024-07-17 00:00:00+00:00,SC Corinthians Paulista,Criciúma EC,2,1
+2024,2024-07-17 22:00:00+00:00,AC Goianiense,CR Vasco da Gama,0,1
+2024,2024-07-17 23:00:00+00:00,São Paulo FC,Grêmio FBPA,1,0
+2024,2024-07-18 00:30:00+00:00,Botafogo FR,SE Palmeiras,1,0
+2024,2024-07-18 00:30:00+00:00,Fortaleza EC,EC Vitória,3,1
+2024,2024-07-20 19:00:00+00:00,CR Flamengo,Criciúma EC,2,1
+2024,2024-07-20 21:30:00+00:00,Botafogo FR,SC Internacional,1,0
+2024,2024-07-21 00:00:00+00:00,SE Palmeiras,Cruzeiro EC,2,0
+2024,2024-07-21 14:00:00+00:00,Grêmio FBPA,EC Vitória,2,0
+2024,2024-07-21 19:00:00+00:00,EC Bahia,SC Corinthians Paulista,0,1
+2024,2024-07-21 19:00:00+00:00,CA Mineiro,CR Vasco da Gama,2,0
+2024,2024-07-21 21:30:00+00:00,RB Bragantino,CA Paranaense,1,0
+2024,2024-07-21 21:30:00+00:00,Fortaleza EC,AC Goianiense,3,1
+2024,2024-07-21 21:30:00+00:00,EC Juventude,São Paulo FC,0,0
+2024,2024-07-21 23:00:00+00:00,Cuiabá EC,Fluminense FC,0,1
+2024,2024-07-24 22:00:00+00:00,Cruzeiro EC,EC Juventude,2,0
+2024,2024-07-24 22:00:00+00:00,Criciúma EC,Fortaleza EC,1,1
+2024,2024-07-24 22:30:00+00:00,São Paulo FC,Botafogo FR,2,2
+2024,2024-07-24 23:00:00+00:00,EC Vitória,CR Flamengo,1,2
+2024,2024-07-25 00:30:00+00:00,AC Goianiense,EC Bahia,1,1
+2024,2024-07-25 00:30:00+00:00,Fluminense FC,SE Palmeiras,1,0
+2024,2024-07-25 23:00:00+00:00,SC Corinthians Paulista,Grêmio FBPA,2,2
+2024,2024-07-27 22:00:00+00:00,EC Juventude,Criciúma EC,1,2
+2024,2024-07-27 22:00:00+00:00,SE Palmeiras,EC Vitória,0,2
+2024,2024-07-27 23:00:00+00:00,EC Bahia,SC Internacional,1,1
+2024,2024-07-28 00:30:00+00:00,Fortaleza EC,São Paulo FC,1,0
+2024,2024-07-28 00:30:00+00:00,Botafogo FR,Cruzeiro EC,0,3
+2024,2024-07-28 14:00:00+00:00,RB Bragantino,Fluminense FC,0,1
+2024,2024-07-28 19:00:00+00:00,CR Flamengo,AC Goianiense,2,0
+2024,2024-07-28 22:00:00+00:00,Cuiabá EC,CA Paranaense,1,2
+2024,2024-07-28 22:00:00+00:00,Grêmio FBPA,CR Vasco da Gama,1,0
+2024,2024-07-28 22:00:00+00:00,CA Mineiro,SC Corinthians Paulista,2,1
+2024,2024-08-03 19:00:00+00:00,EC Vitória,Cuiabá EC,1,0
+2024,2024-08-03 22:00:00+00:00,CR Vasco da Gama,RB Bragantino,2,2
+2024,2024-08-03 23:00:00+00:00,AC Goianiense,Botafogo FR,1,4
+2024,2024-08-03 23:00:00+00:00,Criciúma EC,CA Mineiro,2,1
+2024,2024-08-04 00:30:00+00:00,São Paulo FC,CR Flamengo,1,0
+2024,2024-08-04 19:00:00+00:00,CA Paranaense,Grêmio FBPA,0,2
+2024,2024-08-04 19:00:00+00:00,SC Corinthians Paulista,EC Juventude,1,1
+2024,2024-08-04 19:00:00+00:00,Fluminense FC,EC Bahia,1,0
+2024,2024-08-04 20:00:00+00:00,SC Internacional,SE Palmeiras,1,1
+2024,2024-08-06 00:00:00+00:00,Cruzeiro EC,Fortaleza EC,1,2
+2024,2024-08-10 19:00:00+00:00,Fortaleza EC,Criciúma EC,1,0
+2024,2024-08-10 22:00:00+00:00,Cuiabá EC,Grêmio FBPA,1,3
+2024,2024-08-11 00:30:00+00:00,SC Corinthians Paulista,RB Bragantino,1,1
+2024,2024-08-11 00:30:00+00:00,Cruzeiro EC,CA Mineiro,0,0
+2024,2024-08-11 00:30:00+00:00,CR Vasco da Gama,Fluminense FC,2,0
+2024,2024-08-11 14:00:00+00:00,EC Juventude,Botafogo FR,3,2
+2024,2024-08-11 19:00:00+00:00,CR Flamengo,SE Palmeiras,1,1
+2024,2024-08-11 19:00:00+00:00,São Paulo FC,AC Goianiense,1,0
+2024,2024-08-11 19:00:00+00:00,EC Bahia,EC Vitória,2,0
+2024,2024-08-11 22:00:00+00:00,SC Internacional,CA Paranaense,2,2
+2024,2024-08-14 22:30:00+00:00,SC Internacional,EC Juventude,2,1
+2024,2024-08-17 19:00:00+00:00,CA Mineiro,Cuiabá EC,1,1
+2024,2024-08-17 19:00:00+00:00,Grêmio FBPA,EC Bahia,0,2
+2024,2024-08-17 21:30:00+00:00,RB Bragantino,Fortaleza EC,1,2
+2024,2024-08-18 00:00:00+00:00,Fluminense FC,SC Corinthians Paulista,0,0
+2024,2024-08-18 19:00:00+00:00,Criciúma EC,CR Vasco da Gama,2,2
+2024,2024-08-18 19:00:00+00:00,AC Goianiense,SC Internacional,1,0
+2024,2024-08-18 19:00:00+00:00,SE Palmeiras,São Paulo FC,2,1
+2024,2024-08-18 21:30:00+00:00,CA Paranaense,EC Juventude,1,2
+2024,2024-08-18 21:30:00+00:00,Botafogo FR,CR Flamengo,4,1
+2024,2024-08-19 23:00:00+00:00,EC Vitória,Cruzeiro EC,2,2
+2024,2024-08-24 19:00:00+00:00,AC Goianiense,EC Juventude,2,1
+2024,2024-08-24 21:30:00+00:00,SE Palmeiras,Cuiabá EC,5,0
+2024,2024-08-25 00:00:00+00:00,CA Mineiro,Fluminense FC,0,2
+2024,2024-08-25 19:00:00+00:00,Criciúma EC,Grêmio FBPA,0,1
+2024,2024-08-25 19:00:00+00:00,Fortaleza EC,SC Corinthians Paulista,1,0
+2024,2024-08-25 19:00:00+00:00,EC Bahia,Botafogo FR,0,0
+2024,2024-08-25 21:30:00+00:00,São Paulo FC,EC Vitória,2,1
+2024,2024-08-25 22:00:00+00:00,SC Internacional,Cruzeiro EC,1,0
+2024,2024-08-25 23:00:00+00:00,CR Flamengo,RB Bragantino,2,1
+2024,2024-08-27 00:00:00+00:00,CR Vasco da Gama,CA Paranaense,2,1
+2024,2024-08-28 22:30:00+00:00,Criciúma EC,RB Bragantino,1,0
+2024,2024-08-28 22:30:00+00:00,Cruzeiro EC,SC Internacional,0,0
+2024,2024-08-31 21:30:00+00:00,Cuiabá EC,Criciúma EC,2,1
+2024,2024-09-01 00:00:00+00:00,Botafogo FR,Fortaleza EC,2,0
+2024,2024-09-01 14:00:00+00:00,Cruzeiro EC,AC Goianiense,3,1
+2024,2024-09-01 14:00:00+00:00,Grêmio FBPA,CA Mineiro,2,3
+2024,2024-09-01 19:00:00+00:00,SC Corinthians Paulista,CR Flamengo,2,1
+2024,2024-09-01 21:30:00+00:00,CA Paranaense,SE Palmeiras,0,2
+2024,2024-09-01 21:30:00+00:00,RB Bragantino,EC Bahia,2,1
+2024,2024-09-01 21:30:00+00:00,Fluminense FC,São Paulo FC,2,0
+2024,2024-09-01 21:30:00+00:00,EC Juventude,SC Internacional,1,3
+2024,2024-09-01 21:30:00+00:00,EC Vitória,CR Vasco da Gama,0,1
+2024,2024-09-05 23:00:00+00:00,Cuiabá EC,EC Juventude,0,0
+2024,2024-09-11 22:30:00+00:00,SC Internacional,Fortaleza EC,2,1
+2024,2024-09-14 19:00:00+00:00,AC Goianiense,EC Vitória,0,2
+2024,2024-09-14 21:30:00+00:00,CA Paranaense,Fortaleza EC,1,1
+2024,2024-09-15 00:00:00+00:00,Botafogo FR,SC Corinthians Paulista,2,1
+2024,2024-09-15 19:00:00+00:00,RB Bragantino,Grêmio FBPA,2,2
+2024,2024-09-15 19:00:00+00:00,EC Juventude,Fluminense FC,2,1
+2024,2024-09-15 19:00:00+00:00,SE Palmeiras,Criciúma EC,5,0
+2024,2024-09-15 21:30:00+00:00,EC Bahia,CA Mineiro,3,0
+2024,2024-09-15 21:30:00+00:00,Cruzeiro EC,São Paulo FC,0,1
+2024,2024-09-15 21:30:00+00:00,CR Flamengo,CR Vasco da Gama,1,1
+2024,2024-09-16 23:00:00+00:00,SC Internacional,Cuiabá EC,3,0
+2024,2024-09-21 19:00:00+00:00,SC Corinthians Paulista,AC Goianiense,3,0
+2024,2024-09-21 19:00:00+00:00,EC Vitória,EC Juventude,1,0
+2024,2024-09-21 21:30:00+00:00,Fluminense FC,Botafogo FR,0,1
+2024,2024-09-22 00:00:00+00:00,Fortaleza EC,EC Bahia,4,1
+2024,2024-09-22 19:00:00+00:00,CR Vasco da Gama,SE Palmeiras,0,1
+2024,2024-09-22 19:00:00+00:00,CA Mineiro,RB Bragantino,3,0
+2024,2024-09-22 21:30:00+00:00,São Paulo FC,SC Internacional,1,3
+2024,2024-09-22 21:30:00+00:00,Grêmio FBPA,CR Flamengo,3,2
+2024,2024-09-22 21:30:00+00:00,Cuiabá EC,Cruzeiro EC,0,0
+2024,2024-09-22 23:00:00+00:00,Criciúma EC,CA Paranaense,0,0
+2024,2024-09-25 22:00:00+00:00,RB Bragantino,SC Internacional,2,2
+2024,2024-09-25 22:00:00+00:00,Grêmio FBPA,Criciúma EC,1,2
+2024,2024-09-28 21:30:00+00:00,SE Palmeiras,CA Mineiro,2,1
+2024,2024-09-29 00:00:00+00:00,Botafogo FR,Grêmio FBPA,0,0
+2024,2024-09-29 14:00:00+00:00,EC Juventude,RB Bragantino,1,1
+2024,2024-09-29 19:00:00+00:00,São Paulo FC,SC Corinthians Paulista,3,1
+2024,2024-09-29 19:00:00+00:00,Fortaleza EC,Cuiabá EC,1,0
+2024,2024-09-29 19:00:00+00:00,AC Goianiense,Fluminense FC,1,0
+2024,2024-09-29 21:30:00+00:00,EC Bahia,Criciúma EC,1,0
+2024,2024-09-29 21:30:00+00:00,Cruzeiro EC,CR Vasco da Gama,1,1
+2024,2024-09-29 21:30:00+00:00,SC Internacional,EC Vitória,3,1
+2024,2024-09-29 23:00:00+00:00,CR Flamengo,CA Paranaense,1,0
+2024,2024-10-03 22:00:00+00:00,Criciúma EC,AC Goianiense,2,0
+2024,2024-10-04 00:30:00+00:00,Fluminense FC,Cruzeiro EC,1,0
+2024,2024-10-05 00:30:00+00:00,Grêmio FBPA,Fortaleza EC,3,1
+2024,2024-10-05 19:30:00+00:00,RB Bragantino,SE Palmeiras,0,0
+2024,2024-10-05 19:30:00+00:00,CA Paranaense,Botafogo FR,0,1
+2024,2024-10-05 19:30:00+00:00,CA Mineiro,EC Vitória,2,2
+2024,2024-10-05 22:00:00+00:00,EC Bahia,CR Flamengo,0,2
+2024,2024-10-05 22:00:00+00:00,SC Corinthians Paulista,SC Internacional,2,2
+2024,2024-10-05 22:00:00+00:00,Cuiabá EC,São Paulo FC,2,0
+2024,2024-10-06 00:00:00+00:00,CR Vasco da Gama,EC Juventude,1,1
+2024,2024-10-09 22:30:00+00:00,CA Mineiro,Grêmio FBPA,2,1
+2024,2024-10-17 00:45:00+00:00,Fortaleza EC,CA Mineiro,1,1
+2024,2024-10-17 00:45:00+00:00,São Paulo FC,CR Vasco da Gama,3,0
+2024,2024-10-17 23:00:00+00:00,SC Corinthians Paulista,CA Paranaense,5,2
+2024,2024-10-17 23:00:00+00:00,CR Flamengo,Fluminense FC,0,2
+2024,2024-10-18 22:00:00+00:00,AC Goianiense,Cuiabá EC,0,0
+2024,2024-10-18 23:00:00+00:00,Botafogo FR,Criciúma EC,1,1
+2024,2024-10-19 00:30:00+00:00,Cruzeiro EC,EC Bahia,1,1
+2024,2024-10-19 19:00:00+00:00,EC Vitória,RB Bragantino,1,0
+2024,2024-10-19 19:00:00+00:00,SC Internacional,Grêmio FBPA,1,0
+2024,2024-10-20 23:00:00+00:00,EC Juventude,SE Palmeiras,3,5
+2024,2024-10-22 22:30:00+00:00,Fluminense FC,CA Paranaense,1,0
+2024,2024-10-24 22:00:00+00:00,CR Vasco da Gama,Cuiabá EC,1,0
+2024,2024-10-26 19:30:00+00:00,CR Flamengo,EC Juventude,4,2
+2024,2024-10-26 19:30:00+00:00,Grêmio FBPA,AC Goianiense,3,1
+2024,2024-10-26 19:30:00+00:00,SE Palmeiras,Fortaleza EC,2,2
+2024,2024-10-26 19:30:00+00:00,EC Vitória,Fluminense FC,2,1
+2024,2024-10-26 21:30:00+00:00,CA Paranaense,Cruzeiro EC,3,0
+2024,2024-10-26 22:00:00+00:00,CA Mineiro,SC Internacional,1,3
+2024,2024-10-26 22:00:00+00:00,RB Bragantino,Botafogo FR,0,1
+2024,2024-10-27 01:00:00+00:00,Criciúma EC,São Paulo FC,1,1
+2024,2024-10-28 22:00:00+00:00,Cuiabá EC,SC Corinthians Paulista,0,1
+2024,2024-10-29 00:00:00+00:00,CR Vasco da Gama,EC Bahia,3,2
+2024,2024-10-30 22:00:00+00:00,SC Internacional,CR Flamengo,1,1
+2024,2024-11-02 00:00:00+00:00,Fluminense FC,Grêmio FBPA,2,2
+2024,2024-11-02 19:00:00+00:00,RB Bragantino,Cuiabá EC,0,0
+2024,2024-11-02 21:30:00+00:00,CA Paranaense,EC Vitória,1,2
+2024,2024-11-02 21:30:00+00:00,EC Juventude,Fortaleza EC,0,3
+2024,2024-11-04 23:00:00+00:00,SC Corinthians Paulista,SE Palmeiras,2,0
+2024,2024-11-06 00:30:00+00:00,SC Internacional,Criciúma EC,2,0
+2024,2024-11-06 00:30:00+00:00,EC Bahia,São Paulo FC,0,3
+2024,2024-11-06 00:30:00+00:00,Botafogo FR,CR Vasco da Gama,3,0
+2024,2024-11-07 00:00:00+00:00,AC Goianiense,CA Mineiro,1,0
+2024,2024-11-07 00:00:00+00:00,Cruzeiro EC,CR Flamengo,0,1
+2024,2024-11-08 22:00:00+00:00,SC Internacional,Fluminense FC,2,0
+2024,2024-11-09 00:30:00+00:00,SE Palmeiras,Grêmio FBPA,1,0
+2024,2024-11-09 19:30:00+00:00,EC Vitória,SC Corinthians Paulista,1,2
+2024,2024-11-09 19:30:00+00:00,Botafogo FR,Cuiabá EC,0,0
+2024,2024-11-09 22:00:00+00:00,AC Goianiense,RB Bragantino,0,0
+2024,2024-11-09 22:00:00+00:00,Cruzeiro EC,Criciúma EC,2,1
+2024,2024-11-09 22:00:00+00:00,Fortaleza EC,CR Vasco da Gama,3,0
+2024,2024-11-09 22:00:00+00:00,EC Juventude,EC Bahia,2,1
+2024,2024-11-10 00:00:00+00:00,São Paulo FC,CA Paranaense,2,1
+2024,2024-11-13 23:00:00+00:00,CR Flamengo,CA Mineiro,0,0
+2024,2024-11-16 21:30:00+00:00,CA Paranaense,CA Mineiro,1,0
+2024,2024-11-20 14:00:00+00:00,SC Corinthians Paulista,Cruzeiro EC,2,1
+2024,2024-11-20 19:30:00+00:00,Criciúma EC,EC Vitória,0,1
+2024,2024-11-20 19:30:00+00:00,RB Bragantino,São Paulo FC,1,1
+2024,2024-11-20 19:30:00+00:00,CA Paranaense,AC Goianiense,2,0
+2024,2024-11-20 21:00:00+00:00,EC Bahia,SE Palmeiras,1,2
+2024,2024-11-20 22:00:00+00:00,Cuiabá EC,CR Flamengo,1,2
+2024,2024-11-20 22:00:00+00:00,Grêmio FBPA,EC Juventude,2,2
+2024,2024-11-21 00:30:00+00:00,CA Mineiro,Botafogo FR,0,0
+2024,2024-11-21 23:00:00+00:00,CR Vasco da Gama,SC Internacional,0,1
+2024,2024-11-23 00:30:00+00:00,Fluminense FC,Fortaleza EC,2,2
+2024,2024-11-23 22:30:00+00:00,EC Juventude,Cuiabá EC,1,1
+2024,2024-11-23 22:30:00+00:00,Botafogo FR,EC Vitória,1,1
+2024,2024-11-23 22:30:00+00:00,AC Goianiense,SE Palmeiras,0,1
+2024,2024-11-24 00:30:00+00:00,São Paulo FC,CA Mineiro,2,2
+2024,2024-11-24 19:00:00+00:00,EC Bahia,CA Paranaense,1,1
+2024,2024-11-24 19:00:00+00:00,SC Corinthians Paulista,CR Vasco da Gama,3,1
+2024,2024-11-24 19:00:00+00:00,SC Internacional,RB Bragantino,4,1
+2024,2024-11-26 22:00:00+00:00,Fluminense FC,Criciúma EC,0,0
+2024,2024-11-26 23:00:00+00:00,Fortaleza EC,CR Flamengo,0,0
+2024,2024-11-27 00:30:00+00:00,SE Palmeiras,Botafogo FR,1,3
+2024,2024-11-27 00:30:00+00:00,CA Mineiro,EC Juventude,2,3
+2024,2024-11-28 00:00:00+00:00,Cruzeiro EC,Grêmio FBPA,1,1
+2024,2024-11-30 22:30:00+00:00,Criciúma EC,SC Corinthians Paulista,2,4
+2024,2024-11-30 22:30:00+00:00,Cuiabá EC,EC Bahia,1,2
+2024,2024-12-01 00:30:00+00:00,CR Vasco da Gama,AC Goianiense,2,2
+2024,2024-12-01 19:00:00+00:00,CR Flamengo,SC Internacional,3,2
+2024,2024-12-01 19:00:00+00:00,Grêmio FBPA,São Paulo FC,2,1
+2024,2024-12-01 21:30:00+00:00,CA Paranaense,Fluminense FC,1,1
+2024,2024-12-01 21:30:00+00:00,RB Bragantino,Cruzeiro EC,1,1
+2024,2024-12-01 21:30:00+00:00,EC Vitória,Fortaleza EC,2,0
+2024,2024-12-03 23:00:00+00:00,SC Corinthians Paulista,EC Bahia,3,0
+2024,2024-12-04 22:00:00+00:00,CR Vasco da Gama,CA Mineiro,2,0
+2024,2024-12-04 23:00:00+00:00,Criciúma EC,CR Flamengo,0,3
+2024,2024-12-04 23:00:00+00:00,São Paulo FC,EC Juventude,1,2
+2024,2024-12-04 23:00:00+00:00,EC Vitória,Grêmio FBPA,1,1
+2024,2024-12-05 00:30:00+00:00,Cruzeiro EC,SE Palmeiras,1,2
+2024,2024-12-05 00:30:00+00:00,SC Internacional,Botafogo FR,0,1
+2024,2024-12-05 00:30:00+00:00,AC Goianiense,Fortaleza EC,3,1
+2024,2024-12-05 23:00:00+00:00,CA Paranaense,RB Bragantino,1,2
+2024,2024-12-05 23:00:00+00:00,Fluminense FC,Cuiabá EC,1,0
+2024,2024-12-08 19:00:00+00:00,CA Mineiro,CA Paranaense,1,0
+2024,2024-12-08 19:00:00+00:00,EC Bahia,AC Goianiense,2,0
+2024,2024-12-08 19:00:00+00:00,Botafogo FR,São Paulo FC,2,1
+2024,2024-12-08 19:00:00+00:00,RB Bragantino,Criciúma EC,5,1
+2024,2024-12-08 19:00:00+00:00,Cuiabá EC,CR Vasco da Gama,1,2
+2024,2024-12-08 19:00:00+00:00,CR Flamengo,EC Vitória,2,2
+2024,2024-12-08 19:00:00+00:00,Fortaleza EC,SC Internacional,3,0
+2024,2024-12-08 19:00:00+00:00,Grêmio FBPA,SC Corinthians Paulista,0,3
+2024,2024-12-08 19:00:00+00:00,EC Juventude,Cruzeiro EC,0,1
+2024,2024-12-08 19:00:00+00:00,SE Palmeiras,Fluminense FC,0,1
+2025,2025-03-29 21:30:00+00:00,EC Juventude,EC Vitória,2,0
+2025,2025-03-29 21:30:00+00:00,Grêmio FBPA,CA Mineiro,2,1
+2025,2025-03-29 21:30:00+00:00,Fortaleza EC,Fluminense FC,2,0
+2025,2025-03-29 21:30:00+00:00,São Paulo FC,SC Recife,0,0
+2025,2025-03-29 21:30:00+00:00,Cruzeiro EC,Mirassol FC,2,1
+2025,2025-03-30 00:00:00+00:00,CR Flamengo,SC Internacional,1,1
+2025,2025-03-30 19:00:00+00:00,SE Palmeiras,Botafogo FR,0,0
+2025,2025-03-30 21:30:00+00:00,CR Vasco da Gama,Santos FC,2,1
+2025,2025-03-30 23:00:00+00:00,EC Bahia,SC Corinthians Paulista,1,1
+2025,2025-03-31 23:00:00+00:00,RB Bragantino,Ceará SC,2,2
+2025,2025-04-05 21:30:00+00:00,Ceará SC,Grêmio FBPA,2,0
+2025,2025-04-05 21:30:00+00:00,SC Corinthians Paulista,CR Vasco da Gama,3,0
+2025,2025-04-06 00:00:00+00:00,Botafogo FR,EC Juventude,2,0
+2025,2025-04-06 19:00:00+00:00,Fluminense FC,RB Bragantino,2,1
+2025,2025-04-06 19:00:00+00:00,CA Mineiro,São Paulo FC,0,0
+2025,2025-04-06 21:30:00+00:00,EC Vitória,CR Flamengo,1,2
+2025,2025-04-06 21:30:00+00:00,SC Recife,SE Palmeiras,1,2
+2025,2025-04-06 21:30:00+00:00,Mirassol FC,Fortaleza EC,1,1
+2025,2025-04-06 21:30:00+00:00,SC Internacional,Cruzeiro EC,3,0
+2025,2025-04-06 23:30:00+00:00,Santos FC,EC Bahia,2,2
+2025,2025-04-12 19:00:00+00:00,EC Juventude,Ceará SC,2,1
+2025,2025-04-12 19:00:00+00:00,RB Bragantino,Botafogo FR,1,0
+2025,2025-04-12 21:30:00+00:00,SE Palmeiras,SC Corinthians Paulista,2,0
+2025,2025-04-13 00:00:00+00:00,CR Vasco da Gama,SC Recife,3,1
+2025,2025-04-13 19:00:00+00:00,EC Bahia,Mirassol FC,1,1
+2025,2025-04-13 20:30:00+00:00,São Paulo FC,Cruzeiro EC,1,1
+2025,2025-04-13 20:30:00+00:00,Grêmio FBPA,CR Flamengo,0,2
+2025,2025-04-13 22:30:00+00:00,Fluminense FC,Santos FC,1,0
+2025,2025-04-13 23:00:00+00:00,Fortaleza EC,SC Internacional,0,0
+2025,2025-04-13 23:30:00+00:00,CA Mineiro,EC Vitória,2,2
+2025,2025-04-16 00:30:00+00:00,Ceará SC,CR Vasco da Gama,2,1
+2025,2025-04-16 21:30:00+00:00,Botafogo FR,São Paulo FC,2,2
+2025,2025-04-16 22:00:00+00:00,SC Recife,RB Bragantino,0,1
+2025,2025-04-16 22:00:00+00:00,Mirassol FC,Grêmio FBPA,4,1
+2025,2025-04-16 22:30:00+00:00,SC Corinthians Paulista,Fluminense FC,0,2
+2025,2025-04-16 22:30:00+00:00,SC Internacional,SE Palmeiras,0,1
+2025,2025-04-17 00:30:00+00:00,CR Flamengo,EC Juventude,6,0
+2025,2025-04-17 00:30:00+00:00,Santos FC,CA Mineiro,2,0
+2025,2025-04-17 00:30:00+00:00,EC Vitória,Fortaleza EC,2,1
+2025,2025-04-18 00:30:00+00:00,Cruzeiro EC,EC Bahia,3,0
+2025,2025-04-19 19:00:00+00:00,SC Corinthians Paulista,SC Recife,2,1
+2025,2025-04-19 21:30:00+00:00,CR Vasco da Gama,CR Flamengo,0,0
+2025,2025-04-20 00:00:00+00:00,Grêmio FBPA,SC Internacional,1,1
+2025,2025-04-20 14:00:00+00:00,EC Juventude,Mirassol FC,2,2
+2025,2025-04-20 19:00:00+00:00,São Paulo FC,Santos FC,2,1
+2025,2025-04-20 19:00:00+00:00,CA Mineiro,Botafogo FR,1,0
+2025,2025-04-20 21:30:00+00:00,Fluminense FC,EC Vitória,1,1
+2025,2025-04-20 21:30:00+00:00,Fortaleza EC,SE Palmeiras,1,2
+2025,2025-04-20 23:30:00+00:00,RB Bragantino,Cruzeiro EC,1,0
+2025,2025-04-21 23:00:00+00:00,EC Bahia,Ceará SC,1,0
+2025,2025-04-26 19:00:00+00:00,SC Internacional,EC Juventude,3,1
+2025,2025-04-26 21:30:00+00:00,Mirassol FC,CA Mineiro,2,2
+2025,2025-04-26 21:30:00+00:00,Ceará SC,São Paulo FC,1,1
+2025,2025-04-26 23:00:00+00:00,SC Recife,Fortaleza EC,0,0
+2025,2025-04-27 00:00:00+00:00,Botafogo FR,Fluminense FC,2,0
+2025,2025-04-27 19:00:00+00:00,CR Flamengo,SC Corinthians Paulista,4,0
+2025,2025-04-27 21:30:00+00:00,SE Palmeiras,EC Bahia,0,1
+2025,2025-04-27 21:30:00+00:00,Cruzeiro EC,CR Vasco da Gama,1,0
+2025,2025-04-27 21:30:00+00:00,EC Vitória,Grêmio FBPA,1,1
+2025,2025-04-27 23:30:00+00:00,Santos FC,RB Bragantino,1,2
+2025,2025-05-03 00:30:00+00:00,São Paulo FC,Fortaleza EC,0,0
+2025,2025-05-03 21:30:00+00:00,Fluminense FC,SC Recife,2,1
+2025,2025-05-03 21:30:00+00:00,SC Corinthians Paulista,SC Internacional,4,2
+2025,2025-05-03 21:30:00+00:00,Ceará SC,EC Vitória,1,0
+2025,2025-05-04 00:00:00+00:00,EC Bahia,Botafogo FR,1,0
+2025,2025-05-04 19:00:00+00:00,CR Vasco da Gama,SE Palmeiras,0,1
+2025,2025-05-04 19:00:00+00:00,Grêmio FBPA,Santos FC,1,0
+2025,2025-05-04 21:30:00+00:00,Cruzeiro EC,CR Flamengo,2,1
+2025,2025-05-05 22:00:00+00:00,RB Bragantino,Mirassol FC,1,0
+2025,2025-05-05 23:00:00+00:00,EC Juventude,CA Mineiro,0,1
+2025,2025-05-10 19:00:00+00:00,Fortaleza EC,EC Juventude,5,0
+2025,2025-05-10 21:30:00+00:00,Mirassol FC,SC Corinthians Paulista,2,1
+2025,2025-05-10 21:30:00+00:00,Grêmio FBPA,RB Bragantino,1,1
+2025,2025-05-10 21:30:00+00:00,EC Vitória,CR Vasco da Gama,2,1
+2025,2025-05-11 00:00:00+00:00,CR Flamengo,EC Bahia,1,0
+2025,2025-05-11 19:00:00+00:00,SC Recife,Cruzeiro EC,0,4
+2025,2025-05-11 20:30:00+00:00,CA Mineiro,Fluminense FC,3,2
+2025,2025-05-11 20:30:00+00:00,SE Palmeiras,São Paulo FC,1,0
+2025,2025-05-11 23:00:00+00:00,Botafogo FR,SC Internacional,4,0
+2025,2025-05-12 23:00:00+00:00,Santos FC,Ceará SC,0,0
+2025,2025-05-17 19:00:00+00:00,Ceará SC,SC Recife,2,0
+2025,2025-05-17 21:30:00+00:00,CR Vasco da Gama,Fortaleza EC,3,0
+2025,2025-05-18 00:00:00+00:00,São Paulo FC,Grêmio FBPA,2,1
+2025,2025-05-18 19:00:00+00:00,EC Juventude,Fluminense FC,1,1
+2025,2025-05-18 19:00:00+00:00,SC Corinthians Paulista,Santos FC,1,0
+2025,2025-05-18 19:00:00+00:00,EC Bahia,EC Vitória,2,1
+2025,2025-05-18 21:30:00+00:00,CR Flamengo,Botafogo FR,0,0
+2025,2025-05-18 21:30:00+00:00,RB Bragantino,SE Palmeiras,1,2
+2025,2025-05-18 23:30:00+00:00,Cruzeiro EC,CA Mineiro,0,0
+2025,2025-05-18 23:30:00+00:00,SC Internacional,Mirassol FC,1,1
+2025,2025-05-24 21:30:00+00:00,Fluminense FC,CR Vasco da Gama,2,1
+2025,2025-05-24 21:30:00+00:00,São Paulo FC,Mirassol FC,0,2
+2025,2025-05-25 00:00:00+00:00,CA Mineiro,SC Corinthians Paulista,0,0
+2025,2025-05-25 14:00:00+00:00,Grêmio FBPA,EC Bahia,1,0
+2025,2025-05-25 19:00:00+00:00,SC Recife,SC Internacional,1,1
+2025,2025-05-25 19:00:00+00:00,SE Palmeiras,CR Flamengo,0,2
+2025,2025-05-25 21:30:00+00:00,EC Vitória,Santos FC,0,1
+2025,2025-05-25 23:30:00+00:00,Fortaleza EC,Cruzeiro EC,0,2
+2025,2025-05-26 23:00:00+00:00,RB Bragantino,EC Juventude,1,0
+2025,2025-05-31 21:30:00+00:00,EC Bahia,São Paulo FC,2,1
+2025,2025-06-01 00:00:00+00:00,CR Vasco da Gama,RB Bragantino,0,2
+2025,2025-06-01 14:00:00+00:00,Mirassol FC,SC Recife,1,0
+2025,2025-06-01 19:00:00+00:00,EC Juventude,Grêmio FBPA,0,2
+2025,2025-06-01 19:00:00+00:00,Santos FC,Botafogo FR,0,1
+2025,2025-06-01 21:30:00+00:00,Ceará SC,CA Mineiro,0,1
+2025,2025-06-01 21:30:00+00:00,CR Flamengo,Fortaleza EC,5,0
+2025,2025-06-01 21:30:00+00:00,SC Corinthians Paulista,EC Vitória,0,0
+2025,2025-06-01 22:30:00+00:00,Cruzeiro EC,SE Palmeiras,2,1
+2025,2025-06-01 23:30:00+00:00,SC Internacional,Fluminense FC,0,2
+2025,2025-06-04 23:00:00+00:00,Botafogo FR,Ceará SC,3,2
+2025,2025-06-12 22:00:00+00:00,RB Bragantino,EC Bahia,0,3
+2025,2025-06-12 22:00:00+00:00,EC Vitória,Cruzeiro EC,0,0
+2025,2025-06-12 22:30:00+00:00,Fortaleza EC,Santos FC,2,3
+2025,2025-06-12 23:00:00+00:00,Grêmio FBPA,SC Corinthians Paulista,1,1
+2025,2025-06-13 00:30:00+00:00,São Paulo FC,CR Vasco da Gama,1,3
+2025,2025-06-13 00:30:00+00:00,CA Mineiro,SC Internacional,2,0
+2025,2025-07-12 19:30:00+00:00,CR Flamengo,São Paulo FC,2,0
+2025,2025-07-12 19:30:00+00:00,SC Internacional,EC Vitória,1,0
+2025,2025-07-12 21:30:00+00:00,CR Vasco da Gama,Botafogo FR,0,2
+2025,2025-07-13 00:00:00+00:00,EC Bahia,CA Mineiro,2,1
+2025,2025-07-13 22:00:00+00:00,SC Corinthians Paulista,RB Bragantino,1,2
+2025,2025-07-13 23:30:00+00:00,Fortaleza EC,Ceará SC,0,1
+2025,2025-07-13 23:30:00+00:00,Cruzeiro EC,Grêmio FBPA,4,1
+2025,2025-07-14 23:00:00+00:00,EC Juventude,SC Recife,2,0
+2025,2025-07-16 22:00:00+00:00,SE Palmeiras,Mirassol FC,1,1
+2025,2025-07-16 22:30:00+00:00,Ceará SC,SC Corinthians Paulista,0,1
+2025,2025-07-16 23:00:00+00:00,Santos FC,CR Flamengo,1,0
+2025,2025-07-17 00:30:00+00:00,Botafogo FR,EC Vitória,0,0
+2025,2025-07-17 00:30:00+00:00,RB Bragantino,São Paulo FC,2,2
+2025,2025-07-17 22:30:00+00:00,Fluminense FC,Cruzeiro EC,0,2
+2025,2025-07-19 19:00:00+00:00,Fortaleza EC,EC Bahia,1,1
+2025,2025-07-19 20:30:00+00:00,CR Vasco da Gama,Grêmio FBPA,1,1
+2025,2025-07-19 21:30:00+00:00,Mirassol FC,Santos FC,3,0
+2025,2025-07-20 00:00:00+00:00,São Paulo FC,SC Corinthians Paulista,2,0
+2025,2025-07-20 14:00:00+00:00,SC Internacional,Ceará SC,1,0
+2025,2025-07-20 19:00:00+00:00,Cruzeiro EC,EC Juventude,4,0
+2025,2025-07-20 19:00:00+00:00,EC Vitória,RB Bragantino,1,0
+2025,2025-07-20 20:30:00+00:00,SE Palmeiras,CA Mineiro,3,2
+2025,2025-07-20 20:30:00+00:00,SC Recife,Botafogo FR,0,1
+2025,2025-07-20 22:30:00+00:00,CR Flamengo,Fluminense FC,1,0
+2025,2025-07-23 22:00:00+00:00,Fluminense FC,SE Palmeiras,1,2
+2025,2025-07-23 22:00:00+00:00,Ceará SC,Mirassol FC,0,2
+2025,2025-07-23 22:30:00+00:00,SC Corinthians Paulista,Cruzeiro EC,0,0
+2025,2025-07-24 00:30:00+00:00,Santos FC,SC Internacional,1,2
+2025,2025-07-24 00:30:00+00:00,RB Bragantino,CR Flamengo,1,2
+2025,2025-07-24 00:30:00+00:00,EC Vitória,SC Recife,2,2
+2025,2025-07-24 22:00:00+00:00,EC Juventude,São Paulo FC,0,1
+2025,2025-07-26 21:30:00+00:00,SC Recife,Santos FC,2,2
+2025,2025-07-26 21:30:00+00:00,Fortaleza EC,RB Bragantino,3,1
+2025,2025-07-26 21:30:00+00:00,Mirassol FC,EC Vitória,1,1
+2025,2025-07-26 21:30:00+00:00,Botafogo FR,SC Corinthians Paulista,1,1
+2025,2025-07-27 00:00:00+00:00,SE Palmeiras,Grêmio FBPA,1,0
+2025,2025-07-27 19:00:00+00:00,São Paulo FC,Fluminense FC,3,1
+2025,2025-07-27 19:00:00+00:00,Cruzeiro EC,Ceará SC,1,2
+2025,2025-07-27 21:30:00+00:00,SC Internacional,CR Vasco da Gama,1,1
+2025,2025-07-27 21:30:00+00:00,EC Bahia,EC Juventude,3,0
+2025,2025-07-27 23:30:00+00:00,CR Flamengo,CA Mineiro,1,0
+2025,2025-07-29 23:30:00+00:00,Grêmio FBPA,Fortaleza EC,2,1
+2025,2025-08-02 19:00:00+00:00,SC Recife,EC Bahia,0,0
+2025,2025-08-02 21:30:00+00:00,Mirassol FC,CR Vasco da Gama,3,2
+2025,2025-08-03 00:00:00+00:00,Fluminense FC,Grêmio FBPA,1,0
+2025,2025-08-03 19:00:00+00:00,Botafogo FR,Cruzeiro EC,0,2
+2025,2025-08-03 19:00:00+00:00,SC Corinthians Paulista,Fortaleza EC,1,1
+2025,2025-08-03 21:30:00+00:00,CA Mineiro,RB Bragantino,2,1
+2025,2025-08-03 21:30:00+00:00,Ceará SC,CR Flamengo,1,1
+2025,2025-08-03 22:30:00+00:00,EC Vitória,SE Palmeiras,2,2
+2025,2025-08-03 23:30:00+00:00,SC Internacional,São Paulo FC,1,2
+2025,2025-08-04 23:00:00+00:00,Santos FC,EC Juventude,3,1
+2025,2025-08-09 21:30:00+00:00,CR Flamengo,Mirassol FC,2,1
+2025,2025-08-09 21:30:00+00:00,São Paulo FC,EC Vitória,2,0
+2025,2025-08-09 21:30:00+00:00,RB Bragantino,SC Internacional,1,3
+2025,2025-08-09 23:30:00+00:00,Fortaleza EC,Botafogo FR,0,5
+2025,2025-08-10 00:00:00+00:00,EC Bahia,Fluminense FC,3,3
+2025,2025-08-10 19:00:00+00:00,CR Vasco da Gama,CA Mineiro,1,1
+2025,2025-08-10 19:00:00+00:00,SE Palmeiras,Ceará SC,2,1
+2025,2025-08-10 21:30:00+00:00,Cruzeiro EC,Santos FC,1,2
+2025,2025-08-10 23:30:00+00:00,Grêmio FBPA,SC Recife,0,1
+2025,2025-08-11 23:00:00+00:00,EC Juventude,SC Corinthians Paulista,2,1
+2025,2025-08-16 19:00:00+00:00,Fluminense FC,Fortaleza EC,2,1
+2025,2025-08-16 19:00:00+00:00,Ceará SC,RB Bragantino,1,0
+2025,2025-08-16 21:30:00+00:00,EC Vitória,EC Juventude,2,2
+2025,2025-08-16 21:30:00+00:00,SC Recife,São Paulo FC,2,2
+2025,2025-08-17 00:00:00+00:00,SC Corinthians Paulista,EC Bahia,1,2
+2025,2025-08-17 19:00:00+00:00,CA Mineiro,Grêmio FBPA,1,3
+2025,2025-08-17 19:00:00+00:00,Santos FC,CR Vasco da Gama,0,6
+2025,2025-08-17 21:30:00+00:00,SC Internacional,CR Flamengo,1,3
+2025,2025-08-17 23:30:00+00:00,Botafogo FR,SE Palmeiras,0,1
+2025,2025-08-18 23:00:00+00:00,Mirassol FC,Cruzeiro EC,1,1
+2025,2025-08-20 22:00:00+00:00,EC Juventude,CR Vasco da Gama,2,0
+2025,2025-08-23 19:00:00+00:00,RB Bragantino,Fluminense FC,4,2
+2025,2025-08-23 21:30:00+00:00,Cruzeiro EC,SC Internacional,2,1
+2025,2025-08-24 00:00:00+00:00,Grêmio FBPA,Ceará SC,0,0
+2025,2025-08-24 19:00:00+00:00,EC Bahia,Santos FC,2,0
+2025,2025-08-24 19:00:00+00:00,CR Vasco da Gama,SC Corinthians Paulista,2,3
+2025,2025-08-24 21:30:00+00:00,Fortaleza EC,Mirassol FC,0,1
+2025,2025-08-24 21:30:00+00:00,EC Juventude,Botafogo FR,1,3
+2025,2025-08-24 23:30:00+00:00,São Paulo FC,CA Mineiro,2,0
+2025,2025-08-25 22:00:00+00:00,SE Palmeiras,SC Recife,3,0
+2025,2025-08-26 00:00:00+00:00,CR Flamengo,EC Vitória,8,0
+2025,2025-08-30 19:00:00+00:00,Ceará SC,EC Juventude,0,1
+2025,2025-08-30 21:30:00+00:00,Botafogo FR,RB Bragantino,4,1
+2025,2025-08-31 00:00:00+00:00,Cruzeiro EC,São Paulo FC,1,0
+2025,2025-08-31 19:00:00+00:00,Santos FC,Fluminense FC,0,0
+2025,2025-08-31 19:00:00+00:00,CR Flamengo,Grêmio FBPA,1,1
+2025,2025-08-31 21:30:00+00:00,SC Corinthians Paulista,SE Palmeiras,1,1
+2025,2025-08-31 21:30:00+00:00,Mirassol FC,EC Bahia,5,1
+2025,2025-08-31 21:30:00+00:00,EC Vitória,CA Mineiro,1,0
+2025,2025-08-31 23:30:00+00:00,SC Internacional,Fortaleza EC,2,1
+2025,2025-08-31 23:30:00+00:00,SC Recife,CR Vasco da Gama,2,3
+2025,2025-09-13 19:00:00+00:00,Grêmio FBPA,Mirassol FC,0,1
+2025,2025-09-13 19:00:00+00:00,Fortaleza EC,EC Vitória,2,0
+2025,2025-09-13 21:30:00+00:00,SE Palmeiras,SC Internacional,4,1
+2025,2025-09-14 00:00:00+00:00,Fluminense FC,SC Corinthians Paulista,0,1
+2025,2025-09-14 14:00:00+00:00,RB Bragantino,SC Recife,1,1
+2025,2025-09-14 19:00:00+00:00,CA Mineiro,Santos FC,1,1
+2025,2025-09-14 19:00:00+00:00,EC Juventude,CR Flamengo,0,2
+2025,2025-09-14 20:30:00+00:00,São Paulo FC,Botafogo FR,1,0
+2025,2025-09-14 23:30:00+00:00,CR Vasco da Gama,Ceará SC,2,2
+2025,2025-09-15 23:00:00+00:00,EC Bahia,Cruzeiro EC,1,2
+2025,2025-09-17 22:30:00+00:00,Botafogo FR,Mirassol FC,3,3
+2025,2025-09-20 19:00:00+00:00,EC Vitória,Fluminense FC,0,1
+2025,2025-09-20 21:30:00+00:00,Botafogo FR,CA Mineiro,1,0
+2025,2025-09-20 21:30:00+00:00,Ceará SC,EC Bahia,1,1
+2025,2025-09-21 00:00:00+00:00,SE Palmeiras,Fortaleza EC,4,1
+2025,2025-09-21 19:00:00+00:00,Mirassol FC,EC Juventude,2,0
+2025,2025-09-21 20:30:00+00:00,CR Flamengo,CR Vasco da Gama,1,1
+2025,2025-09-21 20:30:00+00:00,SC Internacional,Grêmio FBPA,2,3
+2025,2025-09-21 20:30:00+00:00,SC Recife,SC Corinthians Paulista,1,0
+2025,2025-09-21 23:30:00+00:00,Cruzeiro EC,RB Bragantino,2,1
+2025,2025-09-21 23:30:00+00:00,Santos FC,São Paulo FC,1,0
+2025,2025-09-24 22:30:00+00:00,CR Vasco da Gama,EC Bahia,3,1
+2025,2025-09-24 22:30:00+00:00,Grêmio FBPA,Botafogo FR,1,1
+2025,2025-09-27 19:00:00+00:00,Fortaleza EC,SC Recife,1,0
+2025,2025-09-27 21:30:00+00:00,CR Vasco da Gama,Cruzeiro EC,2,0
+2025,2025-09-27 21:30:00+00:00,EC Juventude,SC Internacional,1,1
+2025,2025-09-28 00:00:00+00:00,CA Mineiro,Mirassol FC,1,0
+2025,2025-09-28 14:00:00+00:00,Grêmio FBPA,EC Vitória,3,1
+2025,2025-09-28 19:00:00+00:00,EC Bahia,SE Palmeiras,1,0
+2025,2025-09-28 19:00:00+00:00,Fluminense FC,Botafogo FR,2,0
+2025,2025-09-28 21:30:00+00:00,RB Bragantino,Santos FC,2,2
+2025,2025-09-28 23:30:00+00:00,SC Corinthians Paulista,CR Flamengo,1,2
+2025,2025-09-29 23:00:00+00:00,São Paulo FC,Ceará SC,0,1
+2025,2025-10-01 00:30:00+00:00,CA Mineiro,EC Juventude,0,0
+2025,2025-10-01 22:00:00+00:00,SE Palmeiras,CR Vasco da Gama,3,0
+2025,2025-10-01 22:00:00+00:00,Mirassol FC,RB Bragantino,1,1
+2025,2025-10-01 22:00:00+00:00,SC Recife,Fluminense FC,2,2
+2025,2025-10-01 22:30:00+00:00,SC Internacional,SC Corinthians Paulista,1,1
+2025,2025-10-02 00:30:00+00:00,Santos FC,Grêmio FBPA,1,1
+2025,2025-10-02 00:30:00+00:00,Botafogo FR,EC Bahia,2,1
+2025,2025-10-02 22:00:00+00:00,EC Vitória,Ceará SC,1,0
+2025,2025-10-02 22:30:00+00:00,Fortaleza EC,São Paulo FC,0,2
+2025,2025-10-02 23:30:00+00:00,CR Flamengo,Cruzeiro EC,0,0
+2025,2025-10-04 21:30:00+00:00,Fluminense FC,CA Mineiro,3,0
+2025,2025-10-04 21:30:00+00:00,RB Bragantino,Grêmio FBPA,1,0
+2025,2025-10-04 21:30:00+00:00,SC Internacional,Botafogo FR,2,0
+2025,2025-10-05 00:00:00+00:00,SC Corinthians Paulista,Mirassol FC,3,0
+2025,2025-10-05 19:00:00+00:00,São Paulo FC,SE Palmeiras,2,3
+2025,2025-10-05 19:00:00+00:00,CR Vasco da Gama,EC Vitória,4,3
+2025,2025-10-05 21:30:00+00:00,EC Bahia,CR Flamengo,1,0
+2025,2025-10-05 21:30:00+00:00,EC Juventude,Fortaleza EC,1,2
+2025,2025-10-05 23:30:00+00:00,Cruzeiro EC,SC Recife,1,1
+2025,2025-10-05 23:30:00+00:00,Ceará SC,Santos FC,3,0
+2025,2025-10-08 22:00:00+00:00,CA Mineiro,SC Recife,3,1
+2025,2025-10-09 00:00:00+00:00,Mirassol FC,Fluminense FC,2,1
+2025,2025-10-11 22:00:00+00:00,SE Palmeiras,EC Juventude,4,1
+2025,2025-10-15 22:00:00+00:00,SE Palmeiras,RB Bragantino,5,1
+2025,2025-10-15 22:30:00+00:00,Botafogo FR,CR Flamengo,0,3
+2025,2025-10-15 23:00:00+00:00,Mirassol FC,SC Internacional,3,1
+2025,2025-10-15 23:00:00+00:00,SC Recife,Ceará SC,1,1
+2025,2025-10-16 00:30:00+00:00,Santos FC,SC Corinthians Paulista,3,1
+2025,2025-10-16 00:30:00+00:00,CA Mineiro,Cruzeiro EC,1,1
+2025,2025-10-16 00:30:00+00:00,Fortaleza EC,CR Vasco da Gama,0,2
+2025,2025-10-16 22:00:00+00:00,Grêmio FBPA,São Paulo FC,2,0
+2025,2025-10-17 00:30:00+00:00,EC Vitória,EC Bahia,2,1
+2025,2025-10-17 00:30:00+00:00,Fluminense FC,EC Juventude,1,0
+2025,2025-10-18 21:30:00+00:00,SC Corinthians Paulista,CA Mineiro,1,0
+2025,2025-10-19 00:00:00+00:00,Cruzeiro EC,Fortaleza EC,1,0
+2025,2025-10-19 19:00:00+00:00,CR Flamengo,SE Palmeiras,3,2
+2025,2025-10-19 21:30:00+00:00,Mirassol FC,São Paulo FC,3,0
+2025,2025-10-19 21:30:00+00:00,SC Internacional,SC Recife,2,0
+2025,2025-10-19 21:30:00+00:00,Ceará SC,Botafogo FR,0,2
+2025,2025-10-19 23:30:00+00:00,EC Bahia,Grêmio FBPA,4,0
+2025,2025-10-20 22:00:00+00:00,EC Juventude,RB Bragantino,1,0
+2025,2025-10-20 22:30:00+00:00,CR Vasco da Gama,Fluminense FC,2,0
+2025,2025-10-21 00:30:00+00:00,Santos FC,EC Vitória,0,1
+2025,2025-10-22 22:00:00+00:00,EC Bahia,SC Internacional,1,0
+2025,2025-10-25 19:00:00+00:00,CA Mineiro,Ceará SC,1,0
+2025,2025-10-25 19:00:00+00:00,EC Vitória,SC Corinthians Paulista,0,1
+2025,2025-10-25 20:30:00+00:00,Fluminense FC,SC Internacional,1,0
+2025,2025-10-25 21:30:00+00:00,SC Recife,Mirassol FC,1,2
+2025,2025-10-25 22:30:00+00:00,Fortaleza EC,CR Flamengo,1,0
+2025,2025-10-26 01:30:00+00:00,São Paulo FC,EC Bahia,2,0
+2025,2025-10-26 19:00:00+00:00,Botafogo FR,Santos FC,2,2
+2025,2025-10-26 19:00:00+00:00,Grêmio FBPA,EC Juventude,3,1
+2025,2025-10-26 21:30:00+00:00,RB Bragantino,CR Vasco da Gama,0,3
+2025,2025-10-26 23:30:00+00:00,SE Palmeiras,Cruzeiro EC,0,0
+2025,2025-10-29 22:00:00+00:00,Fluminense FC,Ceará SC,1,0
+2025,2025-11-01 19:00:00+00:00,Santos FC,Fortaleza EC,1,1
+2025,2025-11-01 19:00:00+00:00,Cruzeiro EC,EC Vitória,3,1
+2025,2025-11-01 21:00:00+00:00,Mirassol FC,Botafogo FR,0,0
+2025,2025-11-02 00:00:00+00:00,CR Flamengo,SC Recife,3,0
+2025,2025-11-02 19:00:00+00:00,SC Corinthians Paulista,Grêmio FBPA,2,0
+2025,2025-11-02 19:00:00+00:00,EC Bahia,RB Bragantino,2,1
+2025,2025-11-02 19:00:00+00:00,Ceará SC,Fluminense FC,2,0
+2025,2025-11-02 21:30:00+00:00,SC Internacional,CA Mineiro,0,0
+2025,2025-11-02 21:30:00+00:00,EC Juventude,SE Palmeiras,0,2
+2025,2025-11-02 23:30:00+00:00,CR Vasco da Gama,São Paulo FC,0,2
+2025,2025-11-05 22:00:00+00:00,EC Vitória,SC Internacional,1,0
+2025,2025-11-05 22:00:00+00:00,SC Recife,EC Juventude,0,2
+2025,2025-11-05 22:00:00+00:00,RB Bragantino,SC Corinthians Paulista,2,1
+2025,2025-11-05 22:30:00+00:00,Botafogo FR,CR Vasco da Gama,3,0
+2025,2025-11-05 23:00:00+00:00,CA Mineiro,EC Bahia,3,0
+2025,2025-11-05 23:00:00+00:00,Grêmio FBPA,Cruzeiro EC,0,1
+2025,2025-11-06 00:30:00+00:00,São Paulo FC,CR Flamengo,2,2
+2025,2025-11-06 22:30:00+00:00,Fluminense FC,Mirassol FC,1,0
+2025,2025-11-06 23:00:00+00:00,Ceará SC,Fortaleza EC,1,1
+2025,2025-11-07 00:30:00+00:00,SE Palmeiras,Santos FC,2,0
+2025,2025-11-08 19:00:00+00:00,SC Recife,CA Mineiro,2,4
+2025,2025-11-08 21:00:00+00:00,CR Vasco da Gama,EC Juventude,1,3
+2025,2025-11-08 21:30:00+00:00,SC Internacional,EC Bahia,2,2
+2025,2025-11-09 00:00:00+00:00,São Paulo FC,RB Bragantino,0,1
+2025,2025-11-09 19:00:00+00:00,SC Corinthians Paulista,Ceará SC,0,1
+2025,2025-11-09 19:00:00+00:00,Cruzeiro EC,Fluminense FC,0,0
+2025,2025-11-09 19:00:00+00:00,EC Vitória,Botafogo FR,0,0
+2025,2025-11-09 21:30:00+00:00,CR Flamengo,Santos FC,3,2
+2025,2025-11-09 23:30:00+00:00,Fortaleza EC,Grêmio FBPA,2,2
+2025,2025-11-09 23:30:00+00:00,Mirassol FC,SE Palmeiras,2,1
+2025,2025-11-12 23:30:00+00:00,CA Mineiro,Fortaleza EC,3,3
+2025,2025-11-15 21:30:00+00:00,SC Recife,CR Flamengo,1,5
+2025,2025-11-16 00:00:00+00:00,Santos FC,SE Palmeiras,1,0
+2025,2025-11-16 22:00:00+00:00,RB Bragantino,CA Mineiro,2,0
+2025,2025-11-18 23:30:00+00:00,Botafogo FR,SC Recife,3,2
+2025,2025-11-19 22:30:00+00:00,SE Palmeiras,EC Vitória,0,0
+2025,2025-11-20 00:30:00+00:00,Fluminense FC,CR Flamengo,2,1
+2025,2025-11-20 00:30:00+00:00,Santos FC,Mirassol FC,1,1
+2025,2025-11-20 00:30:00+00:00,Grêmio FBPA,CR Vasco da Gama,2,0
+2025,2025-11-20 19:00:00+00:00,EC Juventude,Cruzeiro EC,3,3
+2025,2025-11-20 21:00:00+00:00,EC Bahia,Fortaleza EC,2,3
+2025,2025-11-20 22:30:00+00:00,SC Corinthians Paulista,São Paulo FC,3,1
+2025,2025-11-21 00:30:00+00:00,Ceará SC,SC Internacional,1,2
+2025,2025-11-22 22:30:00+00:00,Botafogo FR,Grêmio FBPA,3,2
+2025,2025-11-23 00:30:00+00:00,CR Flamengo,RB Bragantino,3,0
+2025,2025-11-23 00:30:00+00:00,SE Palmeiras,Fluminense FC,0,0
+2025,2025-11-23 19:00:00+00:00,EC Bahia,CR Vasco da Gama,1,0
+2025,2025-11-23 19:00:00+00:00,São Paulo FC,EC Juventude,2,1
+2025,2025-11-23 21:30:00+00:00,SC Recife,EC Vitória,1,3
+2025,2025-11-23 23:30:00+00:00,Cruzeiro EC,SC Corinthians Paulista,3,0
+2025,2025-11-24 22:00:00+00:00,Mirassol FC,Ceará SC,3,0
+2025,2025-11-25 00:00:00+00:00,SC Internacional,Santos FC,1,1
+2025,2025-11-26 00:30:00+00:00,CA Mineiro,CR Flamengo,1,1
+2025,2025-11-26 00:30:00+00:00,Grêmio FBPA,SE Palmeiras,3,2
+2025,2025-11-26 22:00:00+00:00,RB Bragantino,Fortaleza EC,0,1
+2025,2025-11-27 23:30:00+00:00,Fluminense FC,São Paulo FC,6,0
+2025,2025-11-28 22:00:00+00:00,EC Juventude,EC Bahia,1,1
+2025,2025-11-28 22:30:00+00:00,CR Vasco da Gama,SC Internacional,5,1
+2025,2025-11-29 00:30:00+00:00,Santos FC,SC Recife,3,0
+2025,2025-11-29 19:00:00+00:00,EC Vitória,Mirassol FC,2,0
+2025,2025-11-30 00:00:00+00:00,Ceará SC,Cruzeiro EC,1,1
+2025,2025-11-30 19:00:00+00:00,SC Corinthians Paulista,Botafogo FR,2,2
+2025,2025-11-30 21:30:00+00:00,Fortaleza EC,CA Mineiro,1,0
+2025,2025-12-02 22:00:00+00:00,CR Vasco da Gama,Mirassol FC,0,2
+2025,2025-12-03 00:30:00+00:00,Grêmio FBPA,Fluminense FC,1,2
+2025,2025-12-03 22:00:00+00:00,Fortaleza EC,SC Corinthians Paulista,2,1
+2025,2025-12-03 22:00:00+00:00,RB Bragantino,EC Vitória,4,0
+2025,2025-12-03 22:30:00+00:00,EC Juventude,Santos FC,0,3
+2025,2025-12-03 23:00:00+00:00,São Paulo FC,SC Internacional,3,0
+2025,2025-12-03 23:00:00+00:00,EC Bahia,SC Recife,2,0
+2025,2025-12-04 00:30:00+00:00,CA Mineiro,SE Palmeiras,0,3
+2025,2025-12-04 00:30:00+00:00,CR Flamengo,Ceará SC,1,0
+2025,2025-12-04 22:30:00+00:00,Cruzeiro EC,Botafogo FR,2,2
+2025,2025-12-06 21:30:00+00:00,Mirassol FC,CR Flamengo,3,3
+2025,2025-12-07 19:00:00+00:00,SC Internacional,RB Bragantino,3,1
+2025,2025-12-07 19:00:00+00:00,EC Vitória,São Paulo FC,1,0
+2025,2025-12-07 19:00:00+00:00,CA Mineiro,CR Vasco da Gama,5,0
+2025,2025-12-07 19:00:00+00:00,Ceará SC,SE Palmeiras,1,3
+2025,2025-12-07 19:00:00+00:00,SC Corinthians Paulista,EC Juventude,1,1
+2025,2025-12-07 19:00:00+00:00,Botafogo FR,Fortaleza EC,4,2
+2025,2025-12-07 19:00:00+00:00,Fluminense FC,EC Bahia,2,0
+2025,2025-12-07 19:00:00+00:00,Santos FC,Cruzeiro EC,3,0
+2025,2025-12-07 19:00:00+00:00,SC Recife,Grêmio FBPA,0,4
