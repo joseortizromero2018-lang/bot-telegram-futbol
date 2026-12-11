@@ -1,0 +1,919 @@
+season,utcDate,home,away,h_g,a_g
+2023,2023-08-11 18:00:00+00:00,FC Volendam,SBV Vitesse,1,2
+2023,2023-08-12 14:30:00+00:00,PSV,FC Utrecht,2,0
+2023,2023-08-12 16:45:00+00:00,SC Heerenveen,RKC Waalwijk,3,1
+2023,2023-08-12 18:00:00+00:00,AFC Ajax,Heracles Almelo,4,1
+2023,2023-08-12 19:00:00+00:00,PEC Zwolle,Sparta Rotterdam,1,2
+2023,2023-08-13 10:15:00+00:00,NEC,SBV Excelsior,3,4
+2023,2023-08-13 12:30:00+00:00,Feyenoord Rotterdam,Fortuna Sittard,0,0
+2023,2023-08-13 12:30:00+00:00,AZ,Go Ahead Eagles,5,1
+2023,2023-08-13 14:45:00+00:00,Almere City FC,FC Twente '65,1,4
+2023,2023-08-18 18:00:00+00:00,Heracles Almelo,NEC,2,1
+2023,2023-08-19 14:30:00+00:00,SBV Excelsior,AFC Ajax,2,2
+2023,2023-08-19 16:45:00+00:00,SBV Vitesse,PSV,1,3
+2023,2023-08-19 18:00:00+00:00,Fortuna Sittard,Almere City FC,2,1
+2023,2023-08-19 19:00:00+00:00,Go Ahead Eagles,FC Volendam,4,1
+2023,2023-08-20 10:15:00+00:00,FC Utrecht,SC Heerenveen,0,2
+2023,2023-08-20 12:30:00+00:00,Sparta Rotterdam,Feyenoord Rotterdam,2,2
+2023,2023-08-20 12:30:00+00:00,FC Twente '65,PEC Zwolle,3,1
+2023,2023-08-20 14:45:00+00:00,RKC Waalwijk,AZ,1,3
+2023,2023-08-26 16:45:00+00:00,NEC,RKC Waalwijk,3,0
+2023,2023-08-26 19:00:00+00:00,SBV Excelsior,Fortuna Sittard,2,2
+2023,2023-08-27 10:15:00+00:00,PEC Zwolle,FC Utrecht,1,0
+2023,2023-08-27 12:30:00+00:00,Feyenoord Rotterdam,Almere City FC,6,1
+2023,2023-08-27 14:45:00+00:00,SC Heerenveen,Sparta Rotterdam,1,3
+2023,2023-09-01 18:00:00+00:00,Sparta Rotterdam,NEC,1,1
+2023,2023-09-02 14:30:00+00:00,Almere City FC,PEC Zwolle,1,2
+2023,2023-09-02 16:45:00+00:00,Go Ahead Eagles,SC Heerenveen,3,2
+2023,2023-09-02 18:00:00+00:00,RKC Waalwijk,PSV,0,4
+2023,2023-09-02 19:00:00+00:00,Heracles Almelo,SBV Excelsior,3,1
+2023,2023-09-03 10:15:00+00:00,FC Utrecht,Feyenoord Rotterdam,1,5
+2023,2023-09-03 12:30:00+00:00,Fortuna Sittard,AFC Ajax,0,0
+2023,2023-09-03 12:30:00+00:00,FC Volendam,FC Twente '65,0,2
+2023,2023-09-03 14:45:00+00:00,SBV Vitesse,AZ,0,2
+2023,2023-09-16 14:30:00+00:00,Feyenoord Rotterdam,SC Heerenveen,6,1
+2023,2023-09-16 16:45:00+00:00,SBV Vitesse,RKC Waalwijk,0,2
+2023,2023-09-16 18:00:00+00:00,PSV,NEC,4,0
+2023,2023-09-16 18:00:00+00:00,Fortuna Sittard,FC Volendam,3,1
+2023,2023-09-16 19:00:00+00:00,Heracles Almelo,FC Utrecht,1,3
+2023,2023-09-17 10:15:00+00:00,PEC Zwolle,Go Ahead Eagles,1,1
+2023,2023-09-17 12:30:00+00:00,FC Twente '65,AFC Ajax,3,1
+2023,2023-09-17 12:30:00+00:00,SBV Excelsior,Almere City FC,0,0
+2023,2023-09-17 14:45:00+00:00,AZ,Sparta Rotterdam,2,0
+2023,2023-09-22 18:00:00+00:00,Go Ahead Eagles,Fortuna Sittard,3,0
+2023,2023-09-23 14:30:00+00:00,FC Volendam,Heracles Almelo,2,2
+2023,2023-09-23 16:45:00+00:00,NEC,FC Utrecht,3,0
+2023,2023-09-23 18:00:00+00:00,Almere City FC,PSV,0,4
+2023,2023-09-23 19:00:00+00:00,SC Heerenveen,SBV Excelsior,0,3
+2023,2023-09-24 10:15:00+00:00,Sparta Rotterdam,SBV Vitesse,1,0
+2023,2023-09-24 14:45:00+00:00,RKC Waalwijk,FC Twente '65,1,0
+2023,2023-09-24 14:45:00+00:00,PEC Zwolle,AZ,0,3
+2023,2023-09-27 12:00:00+00:00,AFC Ajax,Feyenoord Rotterdam,0,4
+2023,2023-09-27 16:45:00+00:00,PSV,Go Ahead Eagles,3,0
+2023,2023-09-27 18:00:00+00:00,FC Twente '65,SBV Vitesse,1,0
+2023,2023-09-28 18:00:00+00:00,AZ,Heracles Almelo,1,1
+2023,2023-09-30 14:30:00+00:00,Feyenoord Rotterdam,Go Ahead Eagles,3,1
+2023,2023-09-30 16:45:00+00:00,PSV,FC Volendam,3,1
+2023,2023-09-30 16:45:00+00:00,FC Utrecht,Almere City FC,0,2
+2023,2023-09-30 19:00:00+00:00,FC Twente '65,SC Heerenveen,1,0
+2023,2023-10-01 10:15:00+00:00,NEC,SBV Vitesse,1,2
+2023,2023-10-01 12:30:00+00:00,SBV Excelsior,Sparta Rotterdam,2,1
+2023,2023-10-01 12:30:00+00:00,Heracles Almelo,PEC Zwolle,2,1
+2023,2023-10-01 14:45:00+00:00,AZ,Fortuna Sittard,4,0
+2023,2023-10-06 18:00:00+00:00,FC Volendam,FC Utrecht,1,0
+2023,2023-10-07 14:30:00+00:00,SC Heerenveen,NEC,1,1
+2023,2023-10-07 16:45:00+00:00,Almere City FC,RKC Waalwijk,1,0
+2023,2023-10-07 18:00:00+00:00,Go Ahead Eagles,Heracles Almelo,4,0
+2023,2023-10-07 19:00:00+00:00,SBV Vitesse,SBV Excelsior,0,0
+2023,2023-10-08 10:15:00+00:00,PEC Zwolle,Feyenoord Rotterdam,0,2
+2023,2023-10-08 12:30:00+00:00,AFC Ajax,AZ,1,2
+2023,2023-10-08 12:30:00+00:00,Fortuna Sittard,FC Twente '65,0,3
+2023,2023-10-08 14:45:00+00:00,Sparta Rotterdam,PSV,0,4
+2023,2023-10-21 16:45:00+00:00,RKC Waalwijk,FC Volendam,2,1
+2023,2023-10-21 16:45:00+00:00,PSV,Fortuna Sittard,3,1
+2023,2023-10-21 18:00:00+00:00,NEC,Almere City FC,1,1
+2023,2023-10-21 19:00:00+00:00,Feyenoord Rotterdam,SBV Vitesse,4,0
+2023,2023-10-21 19:00:00+00:00,AZ,SC Heerenveen,3,0
+2023,2023-10-22 10:15:00+00:00,FC Utrecht,AFC Ajax,4,3
+2023,2023-10-22 12:30:00+00:00,Heracles Almelo,FC Twente '65,2,2
+2023,2023-10-22 12:30:00+00:00,SBV Excelsior,PEC Zwolle,2,4
+2023,2023-10-22 14:45:00+00:00,Go Ahead Eagles,Sparta Rotterdam,0,0
+2023,2023-10-27 18:00:00+00:00,SBV Vitesse,PEC Zwolle,1,1
+2023,2023-10-28 16:45:00+00:00,SC Heerenveen,Heracles Almelo,3,0
+2023,2023-10-28 18:00:00+00:00,Almere City FC,Go Ahead Eagles,0,0
+2023,2023-10-28 18:00:00+00:00,Sparta Rotterdam,RKC Waalwijk,2,0
+2023,2023-10-28 19:00:00+00:00,Fortuna Sittard,FC Utrecht,0,0
+2023,2023-10-29 11:15:00+00:00,FC Twente '65,Feyenoord Rotterdam,2,1
+2023,2023-10-29 13:30:00+00:00,FC Volendam,SBV Excelsior,3,1
+2023,2023-10-29 13:30:00+00:00,PSV,AFC Ajax,5,2
+2023,2023-11-02 19:00:00+00:00,AFC Ajax,FC Volendam,2,0
+2023,2023-11-04 15:30:00+00:00,Heracles Almelo,PSV,0,6
+2023,2023-11-04 17:45:00+00:00,RKC Waalwijk,Feyenoord Rotterdam,1,2
+2023,2023-11-04 17:45:00+00:00,SBV Excelsior,AZ,1,1
+2023,2023-11-04 20:00:00+00:00,Go Ahead Eagles,SBV Vitesse,5,1
+2023,2023-11-05 11:15:00+00:00,FC Utrecht,FC Twente '65,1,1
+2023,2023-11-05 13:30:00+00:00,PEC Zwolle,Fortuna Sittard,2,0
+2023,2023-11-05 13:30:00+00:00,NEC,FC Volendam,3,3
+2023,2023-11-05 15:45:00+00:00,Sparta Rotterdam,Almere City FC,1,2
+2023,2023-11-05 15:45:00+00:00,AFC Ajax,SC Heerenveen,4,1
+2023,2023-11-10 19:00:00+00:00,Fortuna Sittard,Heracles Almelo,4,1
+2023,2023-11-11 17:45:00+00:00,RKC Waalwijk,Go Ahead Eagles,0,1
+2023,2023-11-11 19:00:00+00:00,FC Twente '65,NEC,3,3
+2023,2023-11-11 20:00:00+00:00,SBV Vitesse,SC Heerenveen,1,3
+2023,2023-11-12 11:15:00+00:00,PSV,PEC Zwolle,4,0
+2023,2023-11-12 13:30:00+00:00,FC Volendam,Sparta Rotterdam,1,4
+2023,2023-11-12 13:30:00+00:00,Almere City FC,AFC Ajax,2,2
+2023,2023-11-12 15:45:00+00:00,Feyenoord Rotterdam,AZ,1,0
+2023,2023-11-12 19:00:00+00:00,FC Utrecht,SBV Excelsior,2,2
+2023,2023-11-25 15:30:00+00:00,SBV Excelsior,Feyenoord Rotterdam,2,4
+2023,2023-11-25 17:45:00+00:00,FC Twente '65,PSV,0,3
+2023,2023-11-25 17:45:00+00:00,SC Heerenveen,Fortuna Sittard,3,0
+2023,2023-11-25 20:00:00+00:00,AFC Ajax,SBV Vitesse,5,0
+2023,2023-11-25 20:00:00+00:00,PEC Zwolle,RKC Waalwijk,1,2
+2023,2023-11-26 11:15:00+00:00,Almere City FC,Heracles Almelo,0,5
+2023,2023-11-26 13:30:00+00:00,NEC,Go Ahead Eagles,1,1
+2023,2023-11-26 13:30:00+00:00,AZ,FC Volendam,3,0
+2023,2023-11-26 15:45:00+00:00,Sparta Rotterdam,FC Utrecht,1,2
+2023,2023-12-01 19:00:00+00:00,SC Heerenveen,Almere City FC,3,0
+2023,2023-12-02 17:45:00+00:00,FC Volendam,PEC Zwolle,0,5
+2023,2023-12-02 19:00:00+00:00,Fortuna Sittard,SBV Vitesse,3,1
+2023,2023-12-02 19:00:00+00:00,RKC Waalwijk,SBV Excelsior,2,2
+2023,2023-12-02 20:00:00+00:00,Heracles Almelo,Sparta Rotterdam,0,1
+2023,2023-12-03 11:15:00+00:00,Feyenoord Rotterdam,PSV,1,2
+2023,2023-12-03 13:30:00+00:00,NEC,AFC Ajax,1,2
+2023,2023-12-03 13:30:00+00:00,Go Ahead Eagles,FC Twente '65,1,3
+2023,2023-12-03 15:45:00+00:00,FC Utrecht,AZ,1,1
+2023,2023-12-06 18:00:00+00:00,AZ,NEC,1,2
+2023,2023-12-06 19:00:00+00:00,RKC Waalwijk,AFC Ajax,2,3
+2023,2023-12-07 17:45:00+00:00,PSV,SC Heerenveen,2,0
+2023,2023-12-07 20:00:00+00:00,Feyenoord Rotterdam,FC Volendam,3,1
+2023,2023-12-08 19:00:00+00:00,FC Twente '65,SBV Excelsior,4,2
+2023,2023-12-09 17:45:00+00:00,AFC Ajax,Sparta Rotterdam,2,1
+2023,2023-12-09 19:00:00+00:00,PEC Zwolle,NEC,1,3
+2023,2023-12-09 20:00:00+00:00,AZ,Almere City FC,4,1
+2023,2023-12-10 11:15:00+00:00,Go Ahead Eagles,FC Utrecht,0,2
+2023,2023-12-10 13:30:00+00:00,Fortuna Sittard,RKC Waalwijk,1,0
+2023,2023-12-10 15:45:00+00:00,SBV Vitesse,Heracles Almelo,2,0
+2023,2023-12-15 19:00:00+00:00,NEC,Fortuna Sittard,4,1
+2023,2023-12-16 15:30:00+00:00,FC Utrecht,RKC Waalwijk,1,1
+2023,2023-12-16 17:45:00+00:00,SBV Excelsior,Go Ahead Eagles,1,1
+2023,2023-12-16 20:00:00+00:00,SC Heerenveen,FC Volendam,1,2
+2023,2023-12-17 11:15:00+00:00,Almere City FC,SBV Vitesse,5,0
+2023,2023-12-17 13:30:00+00:00,Heracles Almelo,Feyenoord Rotterdam,0,4
+2023,2023-12-17 13:30:00+00:00,Sparta Rotterdam,FC Twente '65,2,2
+2023,2023-12-17 15:45:00+00:00,AFC Ajax,PEC Zwolle,2,2
+2023,2023-12-17 19:00:00+00:00,AZ,PSV,0,4
+2023,2024-01-12 19:00:00+00:00,RKC Waalwijk,Heracles Almelo,1,2
+2023,2024-01-13 15:30:00+00:00,Fortuna Sittard,Sparta Rotterdam,0,2
+2023,2024-01-13 17:45:00+00:00,FC Twente '65,AZ,2,1
+2023,2024-01-13 19:00:00+00:00,PEC Zwolle,SC Heerenveen,2,2
+2023,2024-01-13 20:00:00+00:00,PSV,SBV Excelsior,3,1
+2023,2024-01-14 11:15:00+00:00,FC Volendam,Almere City FC,0,1
+2023,2024-01-14 13:30:00+00:00,Go Ahead Eagles,AFC Ajax,2,3
+2023,2024-01-14 13:30:00+00:00,SBV Vitesse,FC Utrecht,0,0
+2023,2024-01-14 15:45:00+00:00,Feyenoord Rotterdam,NEC,2,2
+2023,2024-01-19 19:00:00+00:00,SBV Excelsior,SC Heerenveen,3,0
+2023,2024-01-20 15:30:00+00:00,NEC,FC Twente '65,1,0
+2023,2024-01-20 17:45:00+00:00,Heracles Almelo,FC Volendam,1,1
+2023,2024-01-20 19:00:00+00:00,AZ,PEC Zwolle,2,2
+2023,2024-01-21 11:15:00+00:00,FC Utrecht,PSV,1,1
+2023,2024-01-21 13:30:00+00:00,SBV Vitesse,Feyenoord Rotterdam,1,2
+2023,2024-01-21 13:30:00+00:00,Sparta Rotterdam,Go Ahead Eagles,0,2
+2023,2024-01-21 15:45:00+00:00,AFC Ajax,RKC Waalwijk,4,1
+2023,2024-01-24 17:45:00+00:00,Almere City FC,Fortuna Sittard,0,0
+2023,2024-01-26 19:00:00+00:00,PEC Zwolle,SBV Vitesse,1,0
+2023,2024-01-27 17:45:00+00:00,RKC Waalwijk,Sparta Rotterdam,1,1
+2023,2024-01-27 17:45:00+00:00,PSV,Almere City FC,2,0
+2023,2024-01-27 20:00:00+00:00,SBV Excelsior,FC Utrecht,1,1
+2023,2024-01-27 20:00:00+00:00,Heracles Almelo,AFC Ajax,2,4
+2023,2024-01-28 11:15:00+00:00,SC Heerenveen,AZ,2,2
+2023,2024-01-28 13:30:00+00:00,Go Ahead Eagles,NEC,2,2
+2023,2024-01-28 13:30:00+00:00,Feyenoord Rotterdam,FC Twente '65,0,0
+2023,2024-01-28 15:45:00+00:00,FC Volendam,Fortuna Sittard,0,1
+2023,2024-02-02 19:00:00+00:00,Almere City FC,SBV Excelsior,2,1
+2023,2024-02-03 15:30:00+00:00,FC Twente '65,RKC Waalwijk,3,0
+2023,2024-02-03 17:45:00+00:00,Fortuna Sittard,SC Heerenveen,3,3
+2023,2024-02-03 19:00:00+00:00,AFC Ajax,PSV,1,1
+2023,2024-02-03 20:00:00+00:00,NEC,Heracles Almelo,3,1
+2023,2024-02-04 11:15:00+00:00,SBV Vitesse,Go Ahead Eagles,0,2
+2023,2024-02-04 13:30:00+00:00,AZ,Feyenoord Rotterdam,0,1
+2023,2024-02-04 13:30:00+00:00,FC Utrecht,FC Volendam,4,2
+2023,2024-02-04 15:45:00+00:00,Sparta Rotterdam,PEC Zwolle,0,2
+2023,2024-02-09 19:00:00+00:00,RKC Waalwijk,NEC,2,0
+2023,2024-02-10 17:45:00+00:00,SBV Excelsior,FC Twente '65,0,3
+2023,2024-02-10 19:00:00+00:00,Almere City FC,AZ,0,0
+2023,2024-02-10 20:00:00+00:00,Heracles Almelo,SBV Vitesse,3,2
+2023,2024-02-11 11:15:00+00:00,Go Ahead Eagles,PEC Zwolle,1,1
+2023,2024-02-11 13:30:00+00:00,FC Utrecht,Fortuna Sittard,4,0
+2023,2024-02-11 13:30:00+00:00,SC Heerenveen,AFC Ajax,3,2
+2023,2024-02-11 15:45:00+00:00,FC Volendam,PSV,1,5
+2023,2024-02-11 19:00:00+00:00,Feyenoord Rotterdam,Sparta Rotterdam,2,0
+2023,2024-02-16 19:00:00+00:00,PSV,Heracles Almelo,2,0
+2023,2024-02-17 17:45:00+00:00,Sparta Rotterdam,SBV Excelsior,4,2
+2023,2024-02-17 17:45:00+00:00,Fortuna Sittard,AZ,1,2
+2023,2024-02-17 20:00:00+00:00,SC Heerenveen,Go Ahead Eagles,0,2
+2023,2024-02-17 20:00:00+00:00,PEC Zwolle,Almere City FC,0,1
+2023,2024-02-18 11:15:00+00:00,FC Twente '65,FC Utrecht,0,1
+2023,2024-02-18 13:30:00+00:00,AFC Ajax,NEC,2,2
+2023,2024-02-18 13:30:00+00:00,SBV Vitesse,FC Volendam,1,1
+2023,2024-02-18 15:45:00+00:00,Feyenoord Rotterdam,RKC Waalwijk,1,0
+2023,2024-02-23 19:00:00+00:00,FC Utrecht,Heracles Almelo,1,0
+2023,2024-02-24 17:45:00+00:00,RKC Waalwijk,Fortuna Sittard,0,1
+2023,2024-02-24 19:00:00+00:00,PEC Zwolle,PSV,1,7
+2023,2024-02-24 20:00:00+00:00,NEC,Sparta Rotterdam,2,0
+2023,2024-02-25 11:15:00+00:00,SBV Excelsior,SBV Vitesse,1,2
+2023,2024-02-25 13:30:00+00:00,Almere City FC,Feyenoord Rotterdam,0,2
+2023,2024-02-25 13:30:00+00:00,FC Twente '65,Go Ahead Eagles,3,0
+2023,2024-02-25 15:45:00+00:00,AZ,AFC Ajax,2,0
+2023,2024-02-25 19:00:00+00:00,FC Volendam,SC Heerenveen,0,4
+2023,2024-03-01 19:00:00+00:00,FC Volendam,NEC,2,5
+2023,2024-03-02 17:45:00+00:00,Go Ahead Eagles,RKC Waalwijk,1,0
+2023,2024-03-02 19:00:00+00:00,SBV Vitesse,FC Twente '65,1,2
+2023,2024-03-02 20:00:00+00:00,Sparta Rotterdam,AZ,1,1
+2023,2024-03-03 11:15:00+00:00,AFC Ajax,FC Utrecht,2,0
+2023,2024-03-03 13:30:00+00:00,SC Heerenveen,PEC Zwolle,2,0
+2023,2024-03-03 13:30:00+00:00,PSV,Feyenoord Rotterdam,2,2
+2023,2024-03-03 15:45:00+00:00,Fortuna Sittard,SBV Excelsior,5,2
+2023,2024-03-03 19:00:00+00:00,Heracles Almelo,Almere City FC,2,2
+2023,2024-03-08 19:00:00+00:00,Go Ahead Eagles,PSV,0,1
+2023,2024-03-09 17:45:00+00:00,FC Twente '65,Sparta Rotterdam,2,1
+2023,2024-03-09 19:00:00+00:00,Almere City FC,FC Utrecht,1,1
+2023,2024-03-09 20:00:00+00:00,RKC Waalwijk,SBV Vitesse,3,1
+2023,2024-03-10 11:15:00+00:00,AZ,SBV Excelsior,4,0
+2023,2024-03-10 13:30:00+00:00,PEC Zwolle,FC Volendam,1,1
+2023,2024-03-10 13:30:00+00:00,AFC Ajax,Fortuna Sittard,2,2
+2023,2024-03-10 15:45:00+00:00,NEC,SC Heerenveen,2,0
+2023,2024-03-10 19:00:00+00:00,Feyenoord Rotterdam,Heracles Almelo,3,0
+2023,2024-03-15 19:00:00+00:00,Heracles Almelo,Go Ahead Eagles,2,0
+2023,2024-03-16 17:45:00+00:00,Fortuna Sittard,PEC Zwolle,3,1
+2023,2024-03-16 19:00:00+00:00,SBV Excelsior,RKC Waalwijk,1,1
+2023,2024-03-16 20:00:00+00:00,SBV Vitesse,Almere City FC,1,1
+2023,2024-03-17 11:15:00+00:00,FC Volendam,AZ,0,4
+2023,2024-03-17 13:30:00+00:00,FC Utrecht,NEC,1,0
+2023,2024-03-17 13:30:00+00:00,SC Heerenveen,Feyenoord Rotterdam,2,3
+2023,2024-03-17 15:45:00+00:00,Sparta Rotterdam,AFC Ajax,2,2
+2023,2024-03-17 19:00:00+00:00,PSV,FC Twente '65,1,0
+2023,2024-03-30 15:30:00+00:00,NEC,PSV,3,1
+2023,2024-03-30 17:45:00+00:00,Sparta Rotterdam,Fortuna Sittard,4,0
+2023,2024-03-30 19:00:00+00:00,Go Ahead Eagles,SBV Excelsior,3,0
+2023,2024-03-30 19:00:00+00:00,RKC Waalwijk,SC Heerenveen,1,1
+2023,2024-03-30 20:00:00+00:00,AZ,SBV Vitesse,2,0
+2023,2024-03-31 10:15:00+00:00,PEC Zwolle,AFC Ajax,1,3
+2023,2024-03-31 12:30:00+00:00,Feyenoord Rotterdam,FC Utrecht,4,2
+2023,2024-03-31 12:30:00+00:00,FC Twente '65,Heracles Almelo,1,0
+2023,2024-03-31 14:45:00+00:00,Almere City FC,FC Volendam,1,1
+2023,2024-04-02 16:45:00+00:00,SBV Vitesse,Sparta Rotterdam,1,4
+2023,2024-04-02 18:00:00+00:00,SBV Excelsior,PSV,0,2
+2023,2024-04-02 19:00:00+00:00,Fortuna Sittard,NEC,1,1
+2023,2024-04-03 16:45:00+00:00,Heracles Almelo,AZ,5,0
+2023,2024-04-03 18:00:00+00:00,FC Utrecht,PEC Zwolle,5,1
+2023,2024-04-03 19:00:00+00:00,SC Heerenveen,FC Twente '65,3,3
+2023,2024-04-04 16:45:00+00:00,FC Volendam,Feyenoord Rotterdam,0,0
+2023,2024-04-04 18:00:00+00:00,RKC Waalwijk,Almere City FC,0,0
+2023,2024-04-04 19:00:00+00:00,AFC Ajax,Go Ahead Eagles,1,1
+2023,2024-04-06 14:30:00+00:00,Sparta Rotterdam,Heracles Almelo,1,2
+2023,2024-04-06 16:45:00+00:00,PSV,AZ,5,1
+2023,2024-04-06 18:00:00+00:00,PEC Zwolle,SBV Excelsior,2,1
+2023,2024-04-06 19:00:00+00:00,FC Twente '65,Fortuna Sittard,2,0
+2023,2024-04-07 10:15:00+00:00,SBV Vitesse,NEC,0,3
+2023,2024-04-07 12:30:00+00:00,Feyenoord Rotterdam,AFC Ajax,6,0
+2023,2024-04-07 12:30:00+00:00,Go Ahead Eagles,Almere City FC,1,1
+2023,2024-04-07 14:45:00+00:00,FC Volendam,RKC Waalwijk,3,2
+2023,2024-04-07 18:00:00+00:00,SC Heerenveen,FC Utrecht,2,3
+2023,2024-04-12 18:00:00+00:00,SBV Excelsior,FC Volendam,4,0
+2023,2024-04-13 14:30:00+00:00,PSV,SBV Vitesse,6,0
+2023,2024-04-13 16:45:00+00:00,AZ,RKC Waalwijk,3,2
+2023,2024-04-13 19:00:00+00:00,Almere City FC,Sparta Rotterdam,2,3
+2023,2024-04-14 10:15:00+00:00,Heracles Almelo,SC Heerenveen,0,2
+2023,2024-04-14 12:30:00+00:00,Fortuna Sittard,Feyenoord Rotterdam,0,1
+2023,2024-04-14 12:30:00+00:00,FC Utrecht,Go Ahead Eagles,2,1
+2023,2024-04-14 14:45:00+00:00,AFC Ajax,FC Twente '65,2,1
+2023,2024-04-14 18:00:00+00:00,NEC,PEC Zwolle,2,2
+2023,2024-04-24 16:45:00+00:00,FC Twente '65,Almere City FC,3,1
+2023,2024-04-24 19:00:00+00:00,AFC Ajax,SBV Excelsior,2,2
+2023,2024-04-25 16:55:00+00:00,SC Heerenveen,PSV,0,8
+2023,2024-04-25 19:00:00+00:00,Go Ahead Eagles,Feyenoord Rotterdam,1,3
+2023,2024-04-28 10:15:00+00:00,NEC,AZ,0,3
+2023,2024-04-28 10:15:00+00:00,PEC Zwolle,Heracles Almelo,3,1
+2023,2024-04-28 12:30:00+00:00,Sparta Rotterdam,FC Volendam,1,0
+2023,2024-04-28 12:30:00+00:00,RKC Waalwijk,FC Utrecht,2,2
+2023,2024-04-28 14:45:00+00:00,SBV Vitesse,Fortuna Sittard,3,2
+2023,2024-05-03 18:00:00+00:00,Fortuna Sittard,Go Ahead Eagles,0,0
+2023,2024-05-03 18:00:00+00:00,Almere City FC,SC Heerenveen,1,1
+2023,2024-05-05 10:15:00+00:00,PSV,Sparta Rotterdam,4,2
+2023,2024-05-05 10:15:00+00:00,Heracles Almelo,RKC Waalwijk,0,5
+2023,2024-05-05 12:30:00+00:00,FC Utrecht,SBV Vitesse,1,0
+2023,2024-05-05 12:30:00+00:00,FC Volendam,AFC Ajax,1,4
+2023,2024-05-05 14:45:00+00:00,AZ,FC Twente '65,2,1
+2023,2024-05-05 18:00:00+00:00,Feyenoord Rotterdam,PEC Zwolle,5,0
+2023,2024-05-06 18:00:00+00:00,SBV Excelsior,NEC,0,3
+2023,2024-05-12 12:30:00+00:00,AFC Ajax,Almere City FC,3,0
+2023,2024-05-12 12:30:00+00:00,SBV Excelsior,Heracles Almelo,4,0
+2023,2024-05-12 12:30:00+00:00,FC Twente '65,FC Volendam,7,2
+2023,2024-05-12 12:30:00+00:00,FC Utrecht,Sparta Rotterdam,0,1
+2023,2024-05-12 12:30:00+00:00,Fortuna Sittard,PSV,1,1
+2023,2024-05-12 12:30:00+00:00,Go Ahead Eagles,AZ,0,3
+2023,2024-05-12 12:30:00+00:00,NEC,Feyenoord Rotterdam,2,3
+2023,2024-05-12 12:30:00+00:00,RKC Waalwijk,PEC Zwolle,1,1
+2023,2024-05-12 12:30:00+00:00,SC Heerenveen,SBV Vitesse,1,3
+2023,2024-05-19 12:30:00+00:00,SBV Vitesse,AFC Ajax,2,2
+2023,2024-05-19 12:30:00+00:00,Sparta Rotterdam,SC Heerenveen,2,1
+2023,2024-05-19 12:30:00+00:00,PSV,RKC Waalwijk,3,1
+2023,2024-05-19 12:30:00+00:00,PEC Zwolle,FC Twente '65,1,2
+2023,2024-05-19 12:30:00+00:00,FC Volendam,Go Ahead Eagles,1,2
+2023,2024-05-19 12:30:00+00:00,Feyenoord Rotterdam,SBV Excelsior,4,0
+2023,2024-05-19 12:30:00+00:00,AZ,FC Utrecht,3,3
+2023,2024-05-19 12:30:00+00:00,Almere City FC,NEC,1,4
+2023,2024-05-19 12:30:00+00:00,Heracles Almelo,Fortuna Sittard,0,0
+2024,2024-08-09 18:00:00+00:00,FC Groningen,NAC Breda,4,1
+2024,2024-08-10 14:30:00+00:00,Feyenoord Rotterdam,Willem II Tilburg,1,1
+2024,2024-08-10 16:45:00+00:00,NEC,FC Twente '65,1,2
+2024,2024-08-10 18:00:00+00:00,Almere City FC,AZ,0,1
+2024,2024-08-10 19:00:00+00:00,PSV,RKC Waalwijk,5,1
+2024,2024-08-11 10:15:00+00:00,Sparta Rotterdam,Heracles Almelo,0,0
+2024,2024-08-11 12:30:00+00:00,FC Utrecht,PEC Zwolle,1,0
+2024,2024-08-11 12:30:00+00:00,Go Ahead Eagles,Fortuna Sittard,0,2
+2024,2024-08-11 14:45:00+00:00,AFC Ajax,SC Heerenveen,1,0
+2024,2024-08-16 18:00:00+00:00,Fortuna Sittard,Almere City FC,3,0
+2024,2024-08-17 14:30:00+00:00,SC Heerenveen,FC Utrecht,1,1
+2024,2024-08-17 16:45:00+00:00,FC Twente '65,Sparta Rotterdam,1,1
+2024,2024-08-17 18:00:00+00:00,AZ,NEC,1,0
+2024,2024-08-17 19:00:00+00:00,RKC Waalwijk,FC Groningen,1,2
+2024,2024-08-18 10:15:00+00:00,Heracles Almelo,PSV,1,3
+2024,2024-08-18 12:30:00+00:00,PEC Zwolle,Feyenoord Rotterdam,1,5
+2024,2024-08-18 12:30:00+00:00,Willem II Tilburg,Go Ahead Eagles,2,0
+2024,2024-08-18 14:45:00+00:00,NAC Breda,AFC Ajax,2,1
+2024,2024-08-24 16:45:00+00:00,NEC,PEC Zwolle,1,0
+2024,2024-08-24 18:00:00+00:00,Almere City FC,PSV,1,7
+2024,2024-08-24 19:00:00+00:00,NAC Breda,FC Utrecht,1,2
+2024,2024-08-25 10:15:00+00:00,FC Groningen,AZ,0,0
+2024,2024-08-25 12:30:00+00:00,Sparta Rotterdam,Feyenoord Rotterdam,1,1
+2024,2024-08-25 12:30:00+00:00,Heracles Almelo,Willem II Tilburg,1,1
+2024,2024-08-25 14:45:00+00:00,Go Ahead Eagles,RKC Waalwijk,2,0
+2024,2024-08-30 18:00:00+00:00,RKC Waalwijk,AZ,0,3
+2024,2024-08-31 14:30:00+00:00,Almere City FC,FC Groningen,1,1
+2024,2024-08-31 16:45:00+00:00,Fortuna Sittard,NEC,0,3
+2024,2024-08-31 18:00:00+00:00,SC Heerenveen,NAC Breda,4,0
+2024,2024-08-31 19:00:00+00:00,Willem II Tilburg,Sparta Rotterdam,1,2
+2024,2024-09-01 10:15:00+00:00,FC Utrecht,FC Twente '65,2,1
+2024,2024-09-01 12:30:00+00:00,PEC Zwolle,Heracles Almelo,3,0
+2024,2024-09-01 14:45:00+00:00,PSV,Go Ahead Eagles,3,0
+2024,2024-09-14 14:30:00+00:00,FC Twente '65,PEC Zwolle,1,1
+2024,2024-09-14 14:30:00+00:00,PSV,NEC,2,0
+2024,2024-09-14 16:45:00+00:00,FC Groningen,Feyenoord Rotterdam,2,2
+2024,2024-09-14 18:00:00+00:00,NAC Breda,Fortuna Sittard,1,0
+2024,2024-09-14 19:00:00+00:00,AZ,SC Heerenveen,9,1
+2024,2024-09-15 10:15:00+00:00,Sparta Rotterdam,Go Ahead Eagles,1,2
+2024,2024-09-15 12:30:00+00:00,Willem II Tilburg,RKC Waalwijk,3,0
+2024,2024-09-15 14:45:00+00:00,Heracles Almelo,Almere City FC,0,0
+2024,2024-09-17 18:00:00+00:00,FC Twente '65,SC Heerenveen,2,0
+2024,2024-09-18 18:00:00+00:00,AFC Ajax,Fortuna Sittard,5,0
+2024,2024-09-20 18:00:00+00:00,PEC Zwolle,AZ,1,2
+2024,2024-09-21 14:30:00+00:00,FC Utrecht,Willem II Tilburg,3,2
+2024,2024-09-21 16:45:00+00:00,RKC Waalwijk,Sparta Rotterdam,1,2
+2024,2024-09-21 18:00:00+00:00,Go Ahead Eagles,AFC Ajax,1,1
+2024,2024-09-21 19:00:00+00:00,NEC,Heracles Almelo,1,2
+2024,2024-09-22 10:15:00+00:00,SC Heerenveen,FC Groningen,2,1
+2024,2024-09-22 12:30:00+00:00,Almere City FC,FC Twente '65,0,5
+2024,2024-09-22 12:30:00+00:00,Feyenoord Rotterdam,NAC Breda,2,0
+2024,2024-09-22 14:45:00+00:00,Fortuna Sittard,PSV,1,3
+2024,2024-09-27 18:00:00+00:00,Heracles Almelo,SC Heerenveen,2,1
+2024,2024-09-28 14:30:00+00:00,Willem II Tilburg,PSV,0,2
+2024,2024-09-28 16:45:00+00:00,NEC,Feyenoord Rotterdam,1,1
+2024,2024-09-28 19:00:00+00:00,Sparta Rotterdam,Fortuna Sittard,1,1
+2024,2024-09-29 10:15:00+00:00,PEC Zwolle,Almere City FC,1,0
+2024,2024-09-29 12:30:00+00:00,FC Twente '65,NAC Breda,1,0
+2024,2024-09-29 12:30:00+00:00,FC Groningen,Go Ahead Eagles,0,1
+2024,2024-09-29 14:45:00+00:00,RKC Waalwijk,AFC Ajax,0,2
+2024,2024-09-29 18:00:00+00:00,AZ,FC Utrecht,1,2
+2024,2024-10-04 18:00:00+00:00,Almere City FC,Willem II Tilburg,0,1
+2024,2024-10-05 16:45:00+00:00,NAC Breda,NEC,1,0
+2024,2024-10-05 18:00:00+00:00,PSV,Sparta Rotterdam,2,1
+2024,2024-10-05 19:00:00+00:00,FC Utrecht,RKC Waalwijk,3,2
+2024,2024-10-06 10:15:00+00:00,Go Ahead Eagles,Heracles Almelo,4,1
+2024,2024-10-06 12:30:00+00:00,SC Heerenveen,PEC Zwolle,1,1
+2024,2024-10-06 12:30:00+00:00,Feyenoord Rotterdam,FC Twente '65,2,1
+2024,2024-10-06 14:45:00+00:00,AFC Ajax,FC Groningen,3,1
+2024,2024-10-06 18:00:00+00:00,Fortuna Sittard,AZ,1,0
+2024,2024-10-19 14:30:00+00:00,Sparta Rotterdam,Almere City FC,2,2
+2024,2024-10-19 16:45:00+00:00,AZ,PSV,1,2
+2024,2024-10-19 18:00:00+00:00,NEC,SC Heerenveen,3,0
+2024,2024-10-19 18:00:00+00:00,RKC Waalwijk,FC Twente '65,2,2
+2024,2024-10-19 19:00:00+00:00,Go Ahead Eagles,Feyenoord Rotterdam,1,5
+2024,2024-10-20 10:15:00+00:00,Willem II Tilburg,Fortuna Sittard,0,0
+2024,2024-10-20 12:30:00+00:00,FC Groningen,FC Utrecht,0,1
+2024,2024-10-20 12:30:00+00:00,Heracles Almelo,AFC Ajax,3,4
+2024,2024-10-20 14:45:00+00:00,PEC Zwolle,NAC Breda,1,2
+2024,2024-10-25 18:00:00+00:00,Almere City FC,NEC,1,0
+2024,2024-10-26 14:30:00+00:00,Fortuna Sittard,FC Groningen,1,0
+2024,2024-10-26 16:45:00+00:00,PSV,PEC Zwolle,6,0
+2024,2024-10-26 18:00:00+00:00,NAC Breda,RKC Waalwijk,4,1
+2024,2024-10-26 19:00:00+00:00,SC Heerenveen,Sparta Rotterdam,2,0
+2024,2024-10-27 11:15:00+00:00,FC Utrecht,Feyenoord Rotterdam,0,2
+2024,2024-10-27 13:30:00+00:00,FC Twente '65,Heracles Almelo,5,0
+2024,2024-10-27 15:45:00+00:00,AFC Ajax,Willem II Tilburg,1,0
+2024,2024-10-27 19:00:00+00:00,AZ,Go Ahead Eagles,2,2
+2024,2024-10-30 17:00:00+00:00,Feyenoord Rotterdam,AFC Ajax,0,2
+2024,2024-11-02 15:30:00+00:00,Willem II Tilburg,FC Twente '65,0,1
+2024,2024-11-02 17:45:00+00:00,Heracles Almelo,NAC Breda,2,0
+2024,2024-11-02 17:45:00+00:00,AFC Ajax,PSV,3,2
+2024,2024-11-02 20:00:00+00:00,Feyenoord Rotterdam,AZ,3,2
+2024,2024-11-02 20:00:00+00:00,Fortuna Sittard,SC Heerenveen,3,0
+2024,2024-11-03 11:15:00+00:00,Go Ahead Eagles,PEC Zwolle,2,2
+2024,2024-11-03 13:30:00+00:00,NEC,FC Groningen,6,0
+2024,2024-11-03 13:30:00+00:00,Sparta Rotterdam,FC Utrecht,1,4
+2024,2024-11-03 15:45:00+00:00,RKC Waalwijk,Almere City FC,2,0
+2024,2024-11-08 19:00:00+00:00,FC Utrecht,Heracles Almelo,1,0
+2024,2024-11-09 15:30:00+00:00,FC Groningen,Sparta Rotterdam,1,0
+2024,2024-11-09 17:45:00+00:00,PEC Zwolle,Fortuna Sittard,3,1
+2024,2024-11-09 19:00:00+00:00,NAC Breda,PSV,0,3
+2024,2024-11-09 20:00:00+00:00,RKC Waalwijk,NEC,0,3
+2024,2024-11-10 11:15:00+00:00,Almere City FC,Feyenoord Rotterdam,1,4
+2024,2024-11-10 13:30:00+00:00,SC Heerenveen,Go Ahead Eagles,1,0
+2024,2024-11-10 13:30:00+00:00,FC Twente '65,AFC Ajax,2,2
+2024,2024-11-10 15:45:00+00:00,AZ,Willem II Tilburg,1,2
+2024,2024-11-23 15:30:00+00:00,Go Ahead Eagles,Almere City FC,3,0
+2024,2024-11-23 17:45:00+00:00,Heracles Almelo,RKC Waalwijk,2,2
+2024,2024-11-23 17:45:00+00:00,Feyenoord Rotterdam,SC Heerenveen,3,0
+2024,2024-11-23 20:00:00+00:00,PSV,FC Groningen,5,0
+2024,2024-11-23 20:00:00+00:00,Fortuna Sittard,FC Twente '65,1,2
+2024,2024-11-24 11:15:00+00:00,NEC,FC Utrecht,1,2
+2024,2024-11-24 13:30:00+00:00,Sparta Rotterdam,AZ,1,2
+2024,2024-11-24 13:30:00+00:00,Willem II Tilburg,NAC Breda,2,2
+2024,2024-11-24 15:45:00+00:00,AFC Ajax,PEC Zwolle,2,0
+2024,2024-11-29 19:00:00+00:00,SC Heerenveen,RKC Waalwijk,1,1
+2024,2024-11-30 15:30:00+00:00,NAC Breda,Almere City FC,1,0
+2024,2024-11-30 17:45:00+00:00,FC Groningen,Willem II Tilburg,2,0
+2024,2024-11-30 19:00:00+00:00,Feyenoord Rotterdam,Fortuna Sittard,1,1
+2024,2024-11-30 20:00:00+00:00,PEC Zwolle,Sparta Rotterdam,1,0
+2024,2024-12-01 11:15:00+00:00,FC Utrecht,PSV,2,5
+2024,2024-12-01 13:30:00+00:00,FC Twente '65,Go Ahead Eagles,3,2
+2024,2024-12-01 13:30:00+00:00,AZ,Heracles Almelo,1,0
+2024,2024-12-01 15:45:00+00:00,NEC,AFC Ajax,1,2
+2024,2024-12-04 19:00:00+00:00,AFC Ajax,FC Utrecht,2,2
+2024,2024-12-06 19:00:00+00:00,PSV,FC Twente '65,6,1
+2024,2024-12-07 15:30:00+00:00,Go Ahead Eagles,NEC,5,0
+2024,2024-12-07 17:45:00+00:00,Sparta Rotterdam,NAC Breda,0,2
+2024,2024-12-07 19:00:00+00:00,RKC Waalwijk,Feyenoord Rotterdam,2,3
+2024,2024-12-07 20:00:00+00:00,Heracles Almelo,Fortuna Sittard,2,2
+2024,2024-12-08 11:15:00+00:00,FC Groningen,PEC Zwolle,0,0
+2024,2024-12-08 13:30:00+00:00,AZ,AFC Ajax,2,1
+2024,2024-12-08 13:30:00+00:00,Willem II Tilburg,SC Heerenveen,1,2
+2024,2024-12-08 15:45:00+00:00,Almere City FC,FC Utrecht,1,3
+2024,2024-12-13 19:00:00+00:00,PEC Zwolle,Willem II Tilburg,0,1
+2024,2024-12-14 17:45:00+00:00,SC Heerenveen,PSV,1,0
+2024,2024-12-14 19:00:00+00:00,Fortuna Sittard,RKC Waalwijk,3,2
+2024,2024-12-14 20:00:00+00:00,Feyenoord Rotterdam,Heracles Almelo,5,2
+2024,2024-12-15 11:15:00+00:00,FC Utrecht,Go Ahead Eagles,3,3
+2024,2024-12-15 13:30:00+00:00,NEC,Sparta Rotterdam,1,1
+2024,2024-12-15 13:30:00+00:00,FC Twente '65,FC Groningen,2,0
+2024,2024-12-15 15:45:00+00:00,AFC Ajax,Almere City FC,3,0
+2024,2024-12-15 19:00:00+00:00,NAC Breda,AZ,1,2
+2024,2024-12-20 19:00:00+00:00,RKC Waalwijk,PEC Zwolle,1,1
+2024,2024-12-21 15:30:00+00:00,Go Ahead Eagles,NAC Breda,2,1
+2024,2024-12-21 17:45:00+00:00,Almere City FC,SC Heerenveen,3,0
+2024,2024-12-21 19:00:00+00:00,AZ,FC Twente '65,1,0
+2024,2024-12-22 11:15:00+00:00,Sparta Rotterdam,AFC Ajax,0,2
+2024,2024-12-22 13:30:00+00:00,PSV,Feyenoord Rotterdam,3,0
+2024,2024-12-22 13:30:00+00:00,FC Utrecht,Fortuna Sittard,2,5
+2024,2024-12-22 15:45:00+00:00,Willem II Tilburg,NEC,4,1
+2024,2025-01-10 19:00:00+00:00,Fortuna Sittard,Go Ahead Eagles,0,3
+2024,2025-01-11 15:30:00+00:00,Heracles Almelo,Sparta Rotterdam,1,1
+2024,2025-01-11 17:45:00+00:00,AFC Ajax,RKC Waalwijk,2,1
+2024,2025-01-11 19:00:00+00:00,PEC Zwolle,NEC,0,1
+2024,2025-01-11 20:00:00+00:00,PSV,AZ,2,2
+2024,2025-01-12 11:15:00+00:00,FC Twente '65,Willem II Tilburg,6,2
+2024,2025-01-12 13:30:00+00:00,FC Groningen,Almere City FC,0,0
+2024,2025-01-12 13:30:00+00:00,Feyenoord Rotterdam,FC Utrecht,1,2
+2024,2025-01-12 15:45:00+00:00,NAC Breda,SC Heerenveen,2,4
+2024,2025-01-18 15:30:00+00:00,PEC Zwolle,PSV,3,1
+2024,2025-01-18 17:45:00+00:00,FC Utrecht,AZ,0,0
+2024,2025-01-18 19:00:00+00:00,Willem II Tilburg,Feyenoord Rotterdam,1,1
+2024,2025-01-18 20:00:00+00:00,Go Ahead Eagles,FC Groningen,2,1
+2024,2025-01-19 11:15:00+00:00,NAC Breda,FC Twente '65,2,1
+2024,2025-01-19 13:30:00+00:00,SC Heerenveen,AFC Ajax,0,2
+2024,2025-01-19 13:30:00+00:00,Almere City FC,Heracles Almelo,0,2
+2024,2025-01-19 15:45:00+00:00,NEC,Fortuna Sittard,4,1
+2024,2025-01-19 19:00:00+00:00,Sparta Rotterdam,RKC Waalwijk,1,1
+2024,2025-01-24 19:00:00+00:00,Heracles Almelo,FC Utrecht,1,1
+2024,2025-01-25 17:45:00+00:00,PSV,NAC Breda,3,2
+2024,2025-01-25 20:15:00+00:00,FC Groningen,SC Heerenveen,1,0
+2024,2025-01-26 11:15:00+00:00,Fortuna Sittard,PEC Zwolle,1,4
+2024,2025-01-26 13:30:00+00:00,RKC Waalwijk,Willem II Tilburg,2,0
+2024,2025-01-26 15:45:00+00:00,AZ,Sparta Rotterdam,1,2
+2024,2025-01-28 19:00:00+00:00,Heracles Almelo,FC Groningen,1,1
+2024,2025-01-31 19:00:00+00:00,NAC Breda,Heracles Almelo,1,1
+2024,2025-02-01 17:45:00+00:00,PEC Zwolle,FC Utrecht,3,3
+2024,2025-02-01 19:00:00+00:00,SC Heerenveen,Fortuna Sittard,2,2
+2024,2025-02-01 20:00:00+00:00,NEC,PSV,3,3
+2024,2025-02-02 11:15:00+00:00,Almere City FC,RKC Waalwijk,1,4
+2024,2025-02-02 13:30:00+00:00,AFC Ajax,Feyenoord Rotterdam,2,1
+2024,2025-02-02 13:30:00+00:00,Go Ahead Eagles,FC Twente '65,2,2
+2024,2025-02-02 15:45:00+00:00,Sparta Rotterdam,FC Groningen,1,0
+2024,2025-02-02 19:00:00+00:00,Willem II Tilburg,AZ,0,2
+2024,2025-02-08 15:30:00+00:00,Heracles Almelo,Go Ahead Eagles,4,2
+2024,2025-02-08 17:45:00+00:00,PSV,Willem II Tilburg,1,1
+2024,2025-02-08 19:00:00+00:00,FC Groningen,NEC,2,1
+2024,2025-02-08 20:00:00+00:00,Feyenoord Rotterdam,Sparta Rotterdam,3,0
+2024,2025-02-09 11:15:00+00:00,FC Utrecht,Almere City FC,0,1
+2024,2025-02-09 13:30:00+00:00,Fortuna Sittard,AFC Ajax,0,2
+2024,2025-02-09 13:30:00+00:00,RKC Waalwijk,NAC Breda,5,0
+2024,2025-02-09 15:45:00+00:00,SC Heerenveen,FC Twente '65,3,3
+2024,2025-02-09 15:45:00+00:00,AZ,PEC Zwolle,2,0
+2024,2025-02-14 19:00:00+00:00,Go Ahead Eagles,Sparta Rotterdam,1,0
+2024,2025-02-15 15:30:00+00:00,PSV,FC Utrecht,2,2
+2024,2025-02-15 17:45:00+00:00,NAC Breda,Feyenoord Rotterdam,0,0
+2024,2025-02-15 20:00:00+00:00,Willem II Tilburg,FC Groningen,1,3
+2024,2025-02-16 11:15:00+00:00,NEC,Almere City FC,2,2
+2024,2025-02-16 13:30:00+00:00,PEC Zwolle,SC Heerenveen,1,1
+2024,2025-02-16 13:30:00+00:00,FC Twente '65,RKC Waalwijk,2,0
+2024,2025-02-16 15:45:00+00:00,AFC Ajax,Heracles Almelo,4,0
+2024,2025-02-22 19:00:00+00:00,Feyenoord Rotterdam,Almere City FC,2,1
+2024,2025-02-23 13:30:00+00:00,AFC Ajax,Go Ahead Eagles,2,0
+2024,2025-02-23 13:30:00+00:00,FC Twente '65,NEC,2,0
+2024,2025-02-23 15:45:00+00:00,AZ,Fortuna Sittard,1,0
+2024,2025-02-28 19:00:00+00:00,RKC Waalwijk,Fortuna Sittard,1,2
+2024,2025-03-01 15:30:00+00:00,FC Utrecht,NAC Breda,1,0
+2024,2025-03-01 17:45:00+00:00,Go Ahead Eagles,PSV,3,2
+2024,2025-03-01 19:00:00+00:00,FC Groningen,FC Twente '65,1,1
+2024,2025-03-01 20:00:00+00:00,Feyenoord Rotterdam,NEC,0,0
+2024,2025-03-02 11:15:00+00:00,SC Heerenveen,AZ,3,1
+2024,2025-03-02 13:30:00+00:00,Almere City FC,AFC Ajax,0,1
+2024,2025-03-02 13:30:00+00:00,Heracles Almelo,PEC Zwolle,4,2
+2024,2025-03-02 15:45:00+00:00,Sparta Rotterdam,Willem II Tilburg,4,0
+2024,2025-03-07 19:00:00+00:00,NAC Breda,Sparta Rotterdam,1,1
+2024,2025-03-08 15:30:00+00:00,Fortuna Sittard,Heracles Almelo,1,0
+2024,2025-03-08 19:00:00+00:00,PSV,SC Heerenveen,2,1
+2024,2025-03-09 11:15:00+00:00,Willem II Tilburg,FC Utrecht,2,3
+2024,2025-03-09 13:30:00+00:00,NEC,Go Ahead Eagles,2,3
+2024,2025-03-09 13:30:00+00:00,PEC Zwolle,AFC Ajax,0,1
+2024,2025-03-09 15:45:00+00:00,FC Twente '65,Almere City FC,1,0
+2024,2025-03-14 19:00:00+00:00,Almere City FC,NAC Breda,1,1
+2024,2025-03-15 15:30:00+00:00,FC Utrecht,NEC,0,1
+2024,2025-03-15 17:45:00+00:00,Sparta Rotterdam,PEC Zwolle,1,1
+2024,2025-03-15 19:00:00+00:00,RKC Waalwijk,PSV,0,3
+2024,2025-03-15 20:00:00+00:00,SC Heerenveen,Heracles Almelo,1,1
+2024,2025-03-16 11:15:00+00:00,Go Ahead Eagles,Willem II Tilburg,1,0
+2024,2025-03-16 13:30:00+00:00,FC Groningen,Fortuna Sittard,1,0
+2024,2025-03-16 13:30:00+00:00,FC Twente '65,Feyenoord Rotterdam,2,6
+2024,2025-03-16 15:45:00+00:00,AFC Ajax,AZ,2,2
+2024,2025-03-29 15:30:00+00:00,NAC Breda,FC Groningen,1,1
+2024,2025-03-29 17:45:00+00:00,Fortuna Sittard,Sparta Rotterdam,0,3
+2024,2025-03-29 17:45:00+00:00,Willem II Tilburg,Almere City FC,0,2
+2024,2025-03-29 20:00:00+00:00,NEC,AZ,3,3
+2024,2025-03-29 20:00:00+00:00,PEC Zwolle,RKC Waalwijk,2,0
+2024,2025-03-30 10:15:00+00:00,FC Utrecht,SC Heerenveen,2,0
+2024,2025-03-30 12:30:00+00:00,Heracles Almelo,FC Twente '65,2,1
+2024,2025-03-30 12:30:00+00:00,PSV,AFC Ajax,0,2
+2024,2025-03-30 14:45:00+00:00,Feyenoord Rotterdam,Go Ahead Eagles,3,2
+2024,2025-04-01 18:00:00+00:00,AZ,RKC Waalwijk,2,2
+2024,2025-04-02 18:00:00+00:00,Feyenoord Rotterdam,FC Groningen,4,1
+2024,2025-04-04 18:00:00+00:00,SC Heerenveen,Willem II Tilburg,3,1
+2024,2025-04-05 14:30:00+00:00,AZ,Feyenoord Rotterdam,0,1
+2024,2025-04-05 16:45:00+00:00,FC Twente '65,Fortuna Sittard,1,1
+2024,2025-04-05 18:00:00+00:00,FC Groningen,PSV,1,3
+2024,2025-04-05 19:00:00+00:00,Almere City FC,PEC Zwolle,2,2
+2024,2025-04-06 10:15:00+00:00,RKC Waalwijk,Heracles Almelo,0,0
+2024,2025-04-06 12:30:00+00:00,Go Ahead Eagles,FC Utrecht,2,2
+2024,2025-04-06 12:30:00+00:00,Sparta Rotterdam,NEC,2,0
+2024,2025-04-06 14:45:00+00:00,AFC Ajax,NAC Breda,3,1
+2024,2025-04-11 18:00:00+00:00,NEC,RKC Waalwijk,2,1
+2024,2025-04-12 14:30:00+00:00,Fortuna Sittard,Feyenoord Rotterdam,0,2
+2024,2025-04-12 16:45:00+00:00,Sparta Rotterdam,SC Heerenveen,3,1
+2024,2025-04-12 18:00:00+00:00,PSV,Almere City FC,5,0
+2024,2025-04-12 19:00:00+00:00,NAC Breda,Go Ahead Eagles,1,1
+2024,2025-04-13 10:15:00+00:00,FC Utrecht,FC Groningen,3,1
+2024,2025-04-13 12:30:00+00:00,Heracles Almelo,AZ,1,0
+2024,2025-04-13 12:30:00+00:00,PEC Zwolle,FC Twente '65,1,1
+2024,2025-04-13 14:45:00+00:00,Willem II Tilburg,AFC Ajax,1,2
+2024,2025-04-19 18:00:00+00:00,SC Heerenveen,Almere City FC,2,1
+2024,2025-04-20 10:15:00+00:00,FC Utrecht,AFC Ajax,4,0
+2024,2025-04-23 18:00:00+00:00,FC Groningen,Heracles Almelo,4,1
+2024,2025-04-24 16:45:00+00:00,AZ,NAC Breda,1,1
+2024,2025-04-24 19:00:00+00:00,FC Twente '65,PSV,1,3
+2024,2025-04-25 16:45:00+00:00,RKC Waalwijk,FC Utrecht,0,4
+2024,2025-04-25 19:00:00+00:00,Feyenoord Rotterdam,PEC Zwolle,4,0
+2024,2025-04-27 10:15:00+00:00,Fortuna Sittard,Willem II Tilburg,1,0
+2024,2025-04-27 12:30:00+00:00,AFC Ajax,Sparta Rotterdam,1,1
+2024,2025-04-27 12:30:00+00:00,SC Heerenveen,NEC,1,0
+2024,2025-04-27 14:45:00+00:00,Almere City FC,Go Ahead Eagles,0,0
+2024,2025-05-03 14:30:00+00:00,NEC,Willem II Tilburg,1,1
+2024,2025-05-03 16:45:00+00:00,Heracles Almelo,Feyenoord Rotterdam,1,4
+2024,2025-05-03 18:00:00+00:00,FC Groningen,RKC Waalwijk,6,1
+2024,2025-05-03 19:00:00+00:00,PSV,Fortuna Sittard,4,1
+2024,2025-05-04 10:15:00+00:00,NAC Breda,PEC Zwolle,1,3
+2024,2025-05-04 12:30:00+00:00,Go Ahead Eagles,AZ,0,3
+2024,2025-05-04 12:30:00+00:00,Sparta Rotterdam,FC Twente '65,0,2
+2024,2025-05-09 18:00:00+00:00,Willem II Tilburg,Heracles Almelo,1,2
+2024,2025-05-10 14:30:00+00:00,RKC Waalwijk,SC Heerenveen,3,1
+2024,2025-05-10 16:45:00+00:00,Fortuna Sittard,NAC Breda,1,0
+2024,2025-05-10 19:00:00+00:00,Almere City FC,Sparta Rotterdam,0,3
+2024,2025-05-11 10:15:00+00:00,PEC Zwolle,Go Ahead Eagles,1,1
+2024,2025-05-11 12:30:00+00:00,Feyenoord Rotterdam,PSV,2,3
+2024,2025-05-11 12:30:00+00:00,FC Twente '65,FC Utrecht,2,0
+2024,2025-05-11 14:45:00+00:00,AFC Ajax,NEC,0,3
+2024,2025-05-11 14:45:00+00:00,AZ,FC Groningen,3,0
+2024,2025-05-14 18:00:00+00:00,Willem II Tilburg,PEC Zwolle,1,2
+2024,2025-05-14 18:00:00+00:00,FC Twente '65,AZ,2,3
+2024,2025-05-14 18:00:00+00:00,NEC,NAC Breda,3,0
+2024,2025-05-14 18:00:00+00:00,Go Ahead Eagles,SC Heerenveen,1,0
+2024,2025-05-14 18:00:00+00:00,PSV,Heracles Almelo,4,1
+2024,2025-05-14 18:00:00+00:00,FC Utrecht,Sparta Rotterdam,1,1
+2024,2025-05-14 18:00:00+00:00,Feyenoord Rotterdam,RKC Waalwijk,2,0
+2024,2025-05-14 18:00:00+00:00,FC Groningen,AFC Ajax,2,2
+2024,2025-05-14 18:00:00+00:00,Almere City FC,Fortuna Sittard,1,1
+2024,2025-05-18 12:30:00+00:00,AFC Ajax,FC Twente '65,2,0
+2024,2025-05-18 12:30:00+00:00,AZ,Almere City FC,1,1
+2024,2025-05-18 12:30:00+00:00,Fortuna Sittard,FC Utrecht,0,0
+2024,2025-05-18 12:30:00+00:00,Heracles Almelo,NEC,1,2
+2024,2025-05-18 12:30:00+00:00,NAC Breda,Willem II Tilburg,1,1
+2024,2025-05-18 12:30:00+00:00,PEC Zwolle,FC Groningen,2,0
+2024,2025-05-18 12:30:00+00:00,RKC Waalwijk,Go Ahead Eagles,5,3
+2024,2025-05-18 12:30:00+00:00,SC Heerenveen,Feyenoord Rotterdam,2,0
+2024,2025-05-18 12:30:00+00:00,Sparta Rotterdam,PSV,1,3
+2025,2025-08-08 18:00:00+00:00,Fortuna Sittard,Go Ahead Eagles,2,2
+2025,2025-08-09 14:30:00+00:00,NEC,SBV Excelsior,5,0
+2025,2025-08-09 16:45:00+00:00,Feyenoord Rotterdam,NAC Breda,2,0
+2025,2025-08-09 18:00:00+00:00,SC Heerenveen,FC Volendam,1,1
+2025,2025-08-09 19:00:00+00:00,PSV,Sparta Rotterdam,6,1
+2025,2025-08-10 10:15:00+00:00,PEC Zwolle,FC Twente '65,1,0
+2025,2025-08-10 12:30:00+00:00,AFC Ajax,Telstar 1963,2,0
+2025,2025-08-10 12:30:00+00:00,AZ,FC Groningen,4,1
+2025,2025-08-10 14:45:00+00:00,FC Utrecht,Heracles Almelo,4,0
+2025,2025-08-15 18:00:00+00:00,Telstar 1963,PEC Zwolle,0,2
+2025,2025-08-16 16:45:00+00:00,SBV Excelsior,Feyenoord Rotterdam,1,2
+2025,2025-08-16 18:00:00+00:00,Heracles Almelo,NEC,1,4
+2025,2025-08-16 19:00:00+00:00,FC Groningen,SC Heerenveen,2,1
+2025,2025-08-17 10:15:00+00:00,Go Ahead Eagles,AFC Ajax,2,2
+2025,2025-08-17 12:30:00+00:00,Sparta Rotterdam,FC Utrecht,2,1
+2025,2025-08-17 12:30:00+00:00,FC Twente '65,PSV,0,2
+2025,2025-08-17 14:45:00+00:00,FC Volendam,AZ,2,2
+2025,2025-08-17 18:00:00+00:00,NAC Breda,Fortuna Sittard,2,1
+2025,2025-08-23 14:30:00+00:00,Go Ahead Eagles,Sparta Rotterdam,0,3
+2025,2025-08-23 16:45:00+00:00,PSV,FC Groningen,4,2
+2025,2025-08-23 19:00:00+00:00,Telstar 1963,FC Volendam,2,2
+2025,2025-08-24 10:15:00+00:00,SC Heerenveen,FC Twente '65,1,2
+2025,2025-08-24 12:30:00+00:00,FC Utrecht,SBV Excelsior,4,1
+2025,2025-08-24 12:30:00+00:00,NEC,NAC Breda,3,0
+2025,2025-08-24 14:45:00+00:00,AFC Ajax,Heracles Almelo,2,0
+2025,2025-08-29 18:00:00+00:00,FC Groningen,Heracles Almelo,4,0
+2025,2025-08-30 14:30:00+00:00,FC Volendam,AFC Ajax,1,1
+2025,2025-08-30 16:45:00+00:00,SC Heerenveen,Go Ahead Eagles,2,2
+2025,2025-08-30 18:00:00+00:00,PSV,Telstar 1963,0,2
+2025,2025-08-30 19:00:00+00:00,SBV Excelsior,FC Twente '65,1,0
+2025,2025-08-31 10:15:00+00:00,Fortuna Sittard,NEC,3,2
+2025,2025-08-31 12:30:00+00:00,Sparta Rotterdam,Feyenoord Rotterdam,0,4
+2025,2025-08-31 12:30:00+00:00,PEC Zwolle,FC Utrecht,0,2
+2025,2025-08-31 14:45:00+00:00,NAC Breda,AZ,0,1
+2025,2025-09-13 14:30:00+00:00,AFC Ajax,PEC Zwolle,3,1
+2025,2025-09-13 16:45:00+00:00,NEC,PSV,3,5
+2025,2025-09-13 17:10:00+00:00,Go Ahead Eagles,FC Volendam,3,0
+2025,2025-09-13 19:00:00+00:00,Feyenoord Rotterdam,SC Heerenveen,1,0
+2025,2025-09-13 19:00:00+00:00,FC Twente '65,NAC Breda,2,2
+2025,2025-09-14 10:15:00+00:00,SBV Excelsior,Sparta Rotterdam,0,1
+2025,2025-09-14 12:30:00+00:00,FC Utrecht,FC Groningen,0,1
+2025,2025-09-14 12:30:00+00:00,Heracles Almelo,AZ,1,2
+2025,2025-09-14 14:45:00+00:00,Telstar 1963,Fortuna Sittard,1,3
+2025,2025-09-17 18:00:00+00:00,Feyenoord Rotterdam,Fortuna Sittard,2,0
+2025,2025-09-19 18:00:00+00:00,Sparta Rotterdam,FC Twente '65,1,5
+2025,2025-09-20 14:30:00+00:00,FC Volendam,SBV Excelsior,1,2
+2025,2025-09-20 16:45:00+00:00,FC Groningen,Telstar 1963,2,0
+2025,2025-09-20 18:00:00+00:00,Fortuna Sittard,FC Utrecht,1,0
+2025,2025-09-20 19:00:00+00:00,NAC Breda,Heracles Almelo,2,1
+2025,2025-09-21 10:15:00+00:00,PEC Zwolle,Go Ahead Eagles,0,2
+2025,2025-09-21 12:30:00+00:00,PSV,AFC Ajax,2,2
+2025,2025-09-21 12:30:00+00:00,SC Heerenveen,NEC,3,2
+2025,2025-09-21 14:45:00+00:00,AZ,Feyenoord Rotterdam,3,3
+2025,2025-09-24 18:00:00+00:00,AZ,PEC Zwolle,2,2
+2025,2025-09-26 18:00:00+00:00,FC Twente '65,Fortuna Sittard,3,2
+2025,2025-09-27 14:30:00+00:00,AFC Ajax,NAC Breda,2,1
+2025,2025-09-27 16:45:00+00:00,FC Volendam,PEC Zwolle,2,1
+2025,2025-09-27 18:00:00+00:00,SBV Excelsior,PSV,1,2
+2025,2025-09-27 19:00:00+00:00,Heracles Almelo,Sparta Rotterdam,3,0
+2025,2025-09-28 10:15:00+00:00,NEC,AZ,2,1
+2025,2025-09-28 12:30:00+00:00,FC Utrecht,SC Heerenveen,2,2
+2025,2025-09-28 12:30:00+00:00,FC Groningen,Feyenoord Rotterdam,0,1
+2025,2025-09-28 14:45:00+00:00,Telstar 1963,Go Ahead Eagles,4,2
+2025,2025-10-03 18:00:00+00:00,NAC Breda,FC Groningen,1,2
+2025,2025-10-04 14:30:00+00:00,Sparta Rotterdam,AFC Ajax,3,3
+2025,2025-10-04 16:45:00+00:00,Fortuna Sittard,FC Volendam,1,0
+2025,2025-10-04 18:00:00+00:00,PEC Zwolle,PSV,0,4
+2025,2025-10-04 19:00:00+00:00,SC Heerenveen,SBV Excelsior,2,1
+2025,2025-10-05 10:15:00+00:00,FC Twente '65,Heracles Almelo,2,1
+2025,2025-10-05 12:30:00+00:00,Feyenoord Rotterdam,FC Utrecht,3,2
+2025,2025-10-05 14:45:00+00:00,AZ,Telstar 1963,2,1
+2025,2025-10-05 18:00:00+00:00,Go Ahead Eagles,NEC,1,1
+2025,2025-10-18 14:45:00+00:00,NEC,FC Twente '65,3,3
+2025,2025-10-18 16:45:00+00:00,FC Utrecht,FC Volendam,3,1
+2025,2025-10-18 16:45:00+00:00,PSV,Go Ahead Eagles,2,1
+2025,2025-10-18 19:00:00+00:00,NAC Breda,PEC Zwolle,2,2
+2025,2025-10-18 19:00:00+00:00,AFC Ajax,AZ,0,2
+2025,2025-10-19 10:15:00+00:00,Telstar 1963,SC Heerenveen,2,3
+2025,2025-10-19 12:30:00+00:00,FC Groningen,Sparta Rotterdam,0,2
+2025,2025-10-19 12:30:00+00:00,SBV Excelsior,Fortuna Sittard,1,0
+2025,2025-10-19 14:45:00+00:00,Heracles Almelo,Feyenoord Rotterdam,0,7
+2025,2025-10-24 18:00:00+00:00,SC Heerenveen,NAC Breda,3,3
+2025,2025-10-25 14:40:00+00:00,Fortuna Sittard,FC Groningen,1,2
+2025,2025-10-25 16:45:00+00:00,Sparta Rotterdam,Telstar 1963,1,0
+2025,2025-10-25 18:00:00+00:00,FC Volendam,Heracles Almelo,3,0
+2025,2025-10-25 19:00:00+00:00,PEC Zwolle,NEC,2,2
+2025,2025-10-26 11:15:00+00:00,FC Twente '65,AFC Ajax,2,3
+2025,2025-10-26 13:30:00+00:00,Feyenoord Rotterdam,PSV,2,3
+2025,2025-10-26 15:45:00+00:00,AZ,FC Utrecht,4,1
+2025,2025-10-26 19:00:00+00:00,Go Ahead Eagles,SBV Excelsior,2,0
+2025,2025-10-31 19:00:00+00:00,PSV,Fortuna Sittard,5,2
+2025,2025-11-01 15:30:00+00:00,AFC Ajax,SC Heerenveen,1,1
+2025,2025-11-01 17:45:00+00:00,NAC Breda,Go Ahead Eagles,1,0
+2025,2025-11-01 19:00:00+00:00,Feyenoord Rotterdam,FC Volendam,3,1
+2025,2025-11-01 20:00:00+00:00,Telstar 1963,SBV Excelsior,2,2
+2025,2025-11-02 11:15:00+00:00,Heracles Almelo,PEC Zwolle,8,2
+2025,2025-11-02 13:30:00+00:00,FC Groningen,FC Twente '65,1,1
+2025,2025-11-02 13:30:00+00:00,Sparta Rotterdam,AZ,0,1
+2025,2025-11-02 15:45:00+00:00,FC Utrecht,NEC,1,0
+2025,2025-11-07 19:00:00+00:00,FC Twente '65,Telstar 1963,0,0
+2025,2025-11-08 15:30:00+00:00,SBV Excelsior,Heracles Almelo,1,2
+2025,2025-11-08 17:45:00+00:00,FC Volendam,NAC Breda,2,1
+2025,2025-11-08 19:00:00+00:00,Fortuna Sittard,SC Heerenveen,2,0
+2025,2025-11-08 20:00:00+00:00,PEC Zwolle,Sparta Rotterdam,1,0
+2025,2025-11-09 11:15:00+00:00,FC Utrecht,AFC Ajax,2,1
+2025,2025-11-09 13:30:00+00:00,NEC,FC Groningen,2,0
+2025,2025-11-09 15:45:00+00:00,AZ,PSV,1,5
+2025,2025-11-09 19:00:00+00:00,Go Ahead Eagles,Feyenoord Rotterdam,2,1
+2025,2025-11-22 15:30:00+00:00,NAC Breda,PSV,0,1
+2025,2025-11-22 17:45:00+00:00,AFC Ajax,SBV Excelsior,1,2
+2025,2025-11-22 17:45:00+00:00,FC Volendam,FC Twente '65,1,1
+2025,2025-11-22 20:00:00+00:00,Heracles Almelo,Go Ahead Eagles,4,2
+2025,2025-11-22 20:00:00+00:00,Sparta Rotterdam,Fortuna Sittard,1,1
+2025,2025-11-23 11:15:00+00:00,SC Heerenveen,AZ,3,1
+2025,2025-11-23 13:30:00+00:00,Feyenoord Rotterdam,NEC,2,4
+2025,2025-11-23 13:30:00+00:00,Telstar 1963,FC Utrecht,1,1
+2025,2025-11-23 15:45:00+00:00,FC Groningen,PEC Zwolle,2,2
+2025,2025-11-28 19:00:00+00:00,PEC Zwolle,SC Heerenveen,2,1
+2025,2025-11-29 15:30:00+00:00,SBV Excelsior,NAC Breda,1,0
+2025,2025-11-29 17:45:00+00:00,Fortuna Sittard,Heracles Almelo,1,1
+2025,2025-11-29 20:00:00+00:00,NEC,Sparta Rotterdam,3,1
+2025,2025-11-30 11:15:00+00:00,PSV,FC Volendam,3,0
+2025,2025-11-30 13:30:00+00:00,Go Ahead Eagles,FC Utrecht,2,2
+2025,2025-11-30 13:30:00+00:00,Telstar 1963,Feyenoord Rotterdam,1,2
+2025,2025-11-30 15:45:00+00:00,FC Twente '65,AZ,1,0
+2025,2025-12-02 13:30:00+00:00,AFC Ajax,FC Groningen,2,0
+2025,2025-12-05 19:00:00+00:00,SBV Excelsior,FC Groningen,0,2
+2025,2025-12-06 15:30:00+00:00,SC Heerenveen,PSV,0,2
+2025,2025-12-06 17:45:00+00:00,Fortuna Sittard,AFC Ajax,1,3
+2025,2025-12-06 19:00:00+00:00,Heracles Almelo,Telstar 1963,1,1
+2025,2025-12-06 20:00:00+00:00,Feyenoord Rotterdam,PEC Zwolle,6,1
+2025,2025-12-07 11:15:00+00:00,FC Utrecht,FC Twente '65,1,1
+2025,2025-12-07 13:30:00+00:00,FC Volendam,NEC,2,3
+2025,2025-12-07 13:30:00+00:00,AZ,Go Ahead Eagles,2,2
+2025,2025-12-07 15:45:00+00:00,Sparta Rotterdam,NAC Breda,1,0
+2025,2025-12-13 15:30:00+00:00,Telstar 1963,NEC,2,2
+2025,2025-12-13 17:45:00+00:00,FC Groningen,FC Volendam,3,0
+2025,2025-12-13 19:00:00+00:00,PSV,Heracles Almelo,4,3
+2025,2025-12-13 20:00:00+00:00,PEC Zwolle,Fortuna Sittard,1,0
+2025,2025-12-14 11:15:00+00:00,Sparta Rotterdam,SC Heerenveen,0,3
+2025,2025-12-14 13:30:00+00:00,AFC Ajax,Feyenoord Rotterdam,2,0
+2025,2025-12-14 13:30:00+00:00,FC Twente '65,Go Ahead Eagles,2,0
+2025,2025-12-14 15:45:00+00:00,NAC Breda,FC Utrecht,1,1
+2025,2025-12-20 15:30:00+00:00,Heracles Almelo,SC Heerenveen,0,3
+2025,2025-12-20 17:45:00+00:00,SBV Excelsior,PEC Zwolle,2,1
+2025,2025-12-20 19:00:00+00:00,NEC,AFC Ajax,2,2
+2025,2025-12-20 20:00:00+00:00,NAC Breda,Telstar 1963,0,1
+2025,2025-12-21 11:15:00+00:00,FC Utrecht,PSV,1,2
+2025,2025-12-21 13:30:00+00:00,Feyenoord Rotterdam,FC Twente '65,1,1
+2025,2025-12-21 13:30:00+00:00,Go Ahead Eagles,FC Groningen,1,1
+2025,2025-12-21 15:45:00+00:00,FC Volendam,Sparta Rotterdam,0,1
+2025,2025-12-21 15:45:00+00:00,Fortuna Sittard,AZ,4,3
+2025,2026-01-10 15:30:00+00:00,AZ,FC Volendam,1,0
+2025,2026-01-10 17:45:00+00:00,FC Twente '65,PEC Zwolle,1,1
+2025,2026-01-10 19:00:00+00:00,PSV,SBV Excelsior,5,1
+2025,2026-01-10 20:00:00+00:00,FC Groningen,NAC Breda,0,0
+2025,2026-01-11 11:15:00+00:00,SC Heerenveen,Feyenoord Rotterdam,2,2
+2025,2026-01-11 13:30:00+00:00,Telstar 1963,AFC Ajax,2,3
+2025,2026-01-11 13:30:00+00:00,Go Ahead Eagles,Fortuna Sittard,2,2
+2025,2026-01-11 15:45:00+00:00,Sparta Rotterdam,Heracles Almelo,2,0
+2025,2026-01-17 15:30:00+00:00,AFC Ajax,Go Ahead Eagles,2,2
+2025,2026-01-17 17:45:00+00:00,PEC Zwolle,AZ,3,1
+2025,2026-01-17 19:00:00+00:00,SBV Excelsior,Telstar 1963,2,2
+2025,2026-01-17 19:00:00+00:00,Fortuna Sittard,PSV,1,2
+2025,2026-01-17 20:00:00+00:00,NAC Breda,NEC,3,4
+2025,2026-01-18 11:15:00+00:00,SC Heerenveen,FC Groningen,0,2
+2025,2026-01-18 13:30:00+00:00,FC Volendam,FC Utrecht,2,1
+2025,2026-01-18 13:30:00+00:00,Heracles Almelo,FC Twente '65,0,2
+2025,2026-01-18 15:45:00+00:00,Feyenoord Rotterdam,Sparta Rotterdam,3,4
+2025,2026-01-21 17:45:00+00:00,AZ,SBV Excelsior,1,1
+2025,2026-01-24 15:30:00+00:00,AFC Ajax,FC Volendam,2,0
+2025,2026-01-24 17:45:00+00:00,NEC,PEC Zwolle,2,1
+2025,2026-01-24 19:00:00+00:00,PSV,NAC Breda,2,2
+2025,2026-01-24 20:00:00+00:00,FC Twente '65,SBV Excelsior,0,0
+2025,2026-01-25 11:15:00+00:00,Telstar 1963,AZ,0,1
+2025,2026-01-25 13:30:00+00:00,FC Groningen,Fortuna Sittard,1,2
+2025,2026-01-25 15:45:00+00:00,FC Utrecht,Sparta Rotterdam,0,1
+2025,2026-01-25 15:45:00+00:00,Feyenoord Rotterdam,Heracles Almelo,4,2
+2025,2026-01-30 19:00:00+00:00,NAC Breda,FC Twente '65,2,2
+2025,2026-01-31 15:30:00+00:00,AZ,NEC,1,3
+2025,2026-01-31 17:45:00+00:00,PEC Zwolle,Telstar 1963,4,1
+2025,2026-01-31 20:00:00+00:00,Sparta Rotterdam,FC Groningen,2,0
+2025,2026-02-01 11:15:00+00:00,SBV Excelsior,AFC Ajax,2,2
+2025,2026-02-01 13:30:00+00:00,Heracles Almelo,Fortuna Sittard,2,1
+2025,2026-02-01 13:30:00+00:00,PSV,Feyenoord Rotterdam,3,0
+2025,2026-02-01 15:45:00+00:00,SC Heerenveen,FC Utrecht,1,1
+2025,2026-02-01 19:00:00+00:00,FC Volendam,Go Ahead Eagles,1,1
+2025,2026-02-06 19:00:00+00:00,NAC Breda,SBV Excelsior,0,2
+2025,2026-02-07 15:30:00+00:00,NEC,Heracles Almelo,4,1
+2025,2026-02-07 17:45:00+00:00,PEC Zwolle,FC Volendam,1,2
+2025,2026-02-07 19:00:00+00:00,FC Twente '65,SC Heerenveen,5,0
+2025,2026-02-07 20:00:00+00:00,Fortuna Sittard,Sparta Rotterdam,2,2
+2025,2026-02-08 11:15:00+00:00,FC Utrecht,Feyenoord Rotterdam,0,1
+2025,2026-02-08 13:30:00+00:00,AZ,AFC Ajax,1,1
+2025,2026-02-08 13:30:00+00:00,Go Ahead Eagles,Telstar 1963,1,1
+2025,2026-02-08 15:45:00+00:00,FC Groningen,PSV,1,2
+2025,2026-02-11 17:45:00+00:00,Go Ahead Eagles,SC Heerenveen,1,3
+2025,2026-02-11 20:00:00+00:00,NEC,FC Utrecht,1,3
+2025,2026-02-13 19:00:00+00:00,FC Volendam,PSV,2,1
+2025,2026-02-14 15:30:00+00:00,Heracles Almelo,NAC Breda,0,1
+2025,2026-02-14 17:45:00+00:00,SBV Excelsior,AZ,1,2
+2025,2026-02-14 19:00:00+00:00,AFC Ajax,Fortuna Sittard,4,1
+2025,2026-02-14 20:00:00+00:00,FC Groningen,FC Utrecht,1,2
+2025,2026-02-15 11:15:00+00:00,Feyenoord Rotterdam,Go Ahead Eagles,1,0
+2025,2026-02-15 13:30:00+00:00,SC Heerenveen,PEC Zwolle,4,2
+2025,2026-02-15 13:30:00+00:00,Telstar 1963,FC Twente '65,1,1
+2025,2026-02-17 19:00:00+00:00,Sparta Rotterdam,NEC,1,1
+2025,2026-02-20 19:00:00+00:00,Fortuna Sittard,SBV Excelsior,2,1
+2025,2026-02-21 17:45:00+00:00,PSV,SC Heerenveen,3,1
+2025,2026-02-21 19:00:00+00:00,NAC Breda,FC Volendam,1,0
+2025,2026-02-21 20:00:00+00:00,AFC Ajax,NEC,1,1
+2025,2026-02-22 11:15:00+00:00,FC Twente '65,FC Groningen,2,1
+2025,2026-02-22 13:30:00+00:00,FC Utrecht,PEC Zwolle,1,1
+2025,2026-02-22 13:30:00+00:00,Go Ahead Eagles,Heracles Almelo,4,0
+2025,2026-02-22 15:45:00+00:00,AZ,Sparta Rotterdam,3,1
+2025,2026-02-22 19:00:00+00:00,Feyenoord Rotterdam,Telstar 1963,2,1
+2025,2026-02-27 19:00:00+00:00,Telstar 1963,NAC Breda,3,0
+2025,2026-02-28 15:30:00+00:00,SC Heerenveen,Sparta Rotterdam,2,1
+2025,2026-02-28 17:45:00+00:00,Heracles Almelo,PSV,1,3
+2025,2026-02-28 20:00:00+00:00,NEC,Fortuna Sittard,2,3
+2025,2026-03-01 11:15:00+00:00,PEC Zwolle,AFC Ajax,0,0
+2025,2026-03-01 13:30:00+00:00,FC Volendam,FC Groningen,3,2
+2025,2026-03-01 13:30:00+00:00,FC Twente '65,Feyenoord Rotterdam,2,0
+2025,2026-03-01 15:45:00+00:00,FC Utrecht,AZ,2,0
+2025,2026-03-01 19:00:00+00:00,SBV Excelsior,Go Ahead Eagles,0,1
+2025,2026-03-06 19:00:00+00:00,Heracles Almelo,FC Utrecht,0,0
+2025,2026-03-07 15:30:00+00:00,FC Groningen,AFC Ajax,3,1
+2025,2026-03-07 19:00:00+00:00,PSV,AZ,2,1
+2025,2026-03-07 20:00:00+00:00,SBV Excelsior,SC Heerenveen,1,2
+2025,2026-03-08 11:15:00+00:00,Sparta Rotterdam,PEC Zwolle,1,1
+2025,2026-03-08 13:30:00+00:00,Go Ahead Eagles,FC Twente '65,1,4
+2025,2026-03-08 13:30:00+00:00,Fortuna Sittard,Telstar 1963,1,4
+2025,2026-03-08 15:45:00+00:00,NAC Breda,Feyenoord Rotterdam,3,3
+2025,2026-03-08 19:00:00+00:00,NEC,FC Volendam,3,0
+2025,2026-03-13 19:00:00+00:00,PEC Zwolle,FC Groningen,1,1
+2025,2026-03-14 15:30:00+00:00,FC Volendam,Fortuna Sittard,1,2
+2025,2026-03-14 17:45:00+00:00,PSV,NEC,2,3
+2025,2026-03-14 19:00:00+00:00,SC Heerenveen,Telstar 1963,3,0
+2025,2026-03-14 20:00:00+00:00,AFC Ajax,Sparta Rotterdam,4,0
+2025,2026-03-15 11:15:00+00:00,FC Twente '65,FC Utrecht,0,2
+2025,2026-03-15 13:30:00+00:00,AZ,Heracles Almelo,4,0
+2025,2026-03-15 13:30:00+00:00,Feyenoord Rotterdam,SBV Excelsior,2,1
+2025,2026-03-15 15:45:00+00:00,Go Ahead Eagles,NAC Breda,6,0
+2025,2026-03-20 19:00:00+00:00,Heracles Almelo,SBV Excelsior,1,1
+2025,2026-03-21 15:30:00+00:00,Fortuna Sittard,FC Twente '65,1,2
+2025,2026-03-21 17:45:00+00:00,Sparta Rotterdam,FC Volendam,2,0
+2025,2026-03-21 20:00:00+00:00,PEC Zwolle,NAC Breda,2,1
+2025,2026-03-22 11:15:00+00:00,NEC,SC Heerenveen,2,2
+2025,2026-03-22 13:30:00+00:00,FC Utrecht,Go Ahead Eagles,2,0
+2025,2026-03-22 13:30:00+00:00,Feyenoord Rotterdam,AFC Ajax,1,1
+2025,2026-03-22 15:45:00+00:00,FC Groningen,AZ,3,0
+2025,2026-03-22 15:45:00+00:00,Telstar 1963,PSV,3,1
+2025,2026-04-04 14:30:00+00:00,PSV,FC Utrecht,4,3
+2025,2026-04-04 16:45:00+00:00,Telstar 1963,FC Groningen,0,2
+2025,2026-04-04 17:00:00+00:00,AZ,Fortuna Sittard,2,0
+2025,2026-04-04 19:00:00+00:00,AFC Ajax,FC Twente '65,1,2
+2025,2026-04-04 19:00:00+00:00,SBV Excelsior,NEC,0,2
+2025,2026-04-05 10:15:00+00:00,Go Ahead Eagles,PEC Zwolle,5,0
+2025,2026-04-05 12:30:00+00:00,SC Heerenveen,Heracles Almelo,4,1
+2025,2026-04-05 12:30:00+00:00,FC Volendam,Feyenoord Rotterdam,0,0
+2025,2026-04-05 14:45:00+00:00,NAC Breda,Sparta Rotterdam,0,0
+2025,2026-04-10 18:00:00+00:00,FC Twente '65,FC Volendam,2,1
+2025,2026-04-11 14:30:00+00:00,FC Utrecht,Telstar 1963,4,1
+2025,2026-04-11 16:45:00+00:00,Sparta Rotterdam,PSV,0,2
+2025,2026-04-11 18:00:00+00:00,FC Groningen,Go Ahead Eagles,0,0
+2025,2026-04-11 19:00:00+00:00,Heracles Almelo,AFC Ajax,0,3
+2025,2026-04-12 10:15:00+00:00,Fortuna Sittard,NAC Breda,1,1
+2025,2026-04-12 12:30:00+00:00,NEC,Feyenoord Rotterdam,1,1
+2025,2026-04-12 12:30:00+00:00,PEC Zwolle,SBV Excelsior,2,2
+2025,2026-04-12 14:45:00+00:00,AZ,SC Heerenveen,3,0
+2025,2026-04-22 18:00:00+00:00,Telstar 1963,Sparta Rotterdam,4,1
+2025,2026-04-23 16:45:00+00:00,Go Ahead Eagles,AZ,0,0
+2025,2026-04-23 19:00:00+00:00,PSV,PEC Zwolle,6,1
+2025,2026-04-25 14:30:00+00:00,Feyenoord Rotterdam,FC Groningen,3,1
+2025,2026-04-25 16:45:00+00:00,SC Heerenveen,Fortuna Sittard,2,1
+2025,2026-04-25 18:00:00+00:00,NAC Breda,AFC Ajax,0,2
+2025,2026-04-25 19:00:00+00:00,FC Twente '65,NEC,1,1
+2025,2026-04-26 10:15:00+00:00,SBV Excelsior,FC Utrecht,5,0
+2025,2026-04-26 12:30:00+00:00,Heracles Almelo,FC Volendam,0,2
+2025,2026-05-02 14:30:00+00:00,FC Utrecht,NAC Breda,2,0
+2025,2026-05-02 16:45:00+00:00,FC Groningen,SBV Excelsior,2,3
+2025,2026-05-02 18:00:00+00:00,AFC Ajax,PSV,2,2
+2025,2026-05-02 19:00:00+00:00,NEC,Telstar 1963,1,1
+2025,2026-05-03 10:15:00+00:00,FC Volendam,SC Heerenveen,0,2
+2025,2026-05-03 12:30:00+00:00,Fortuna Sittard,Feyenoord Rotterdam,1,2
+2025,2026-05-03 12:30:00+00:00,PEC Zwolle,Heracles Almelo,1,0
+2025,2026-05-03 14:45:00+00:00,Sparta Rotterdam,Go Ahead Eagles,2,2
+2025,2026-05-03 14:45:00+00:00,AZ,FC Twente '65,2,2
+2025,2026-05-10 14:45:00+00:00,AFC Ajax,FC Utrecht,1,2
+2025,2026-05-10 14:45:00+00:00,SBV Excelsior,FC Volendam,1,1
+2025,2026-05-10 14:45:00+00:00,FC Groningen,NEC,2,1
+2025,2026-05-10 14:45:00+00:00,Feyenoord Rotterdam,AZ,1,1
+2025,2026-05-10 14:45:00+00:00,Fortuna Sittard,PEC Zwolle,3,2
+2025,2026-05-10 14:45:00+00:00,Go Ahead Eagles,PSV,1,4
+2025,2026-05-10 14:45:00+00:00,Telstar 1963,Heracles Almelo,3,0
+2025,2026-05-10 14:45:00+00:00,FC Twente '65,Sparta Rotterdam,4,0
+2025,2026-05-11 12:30:00+00:00,NAC Breda,SC Heerenveen,2,0
+2025,2026-05-17 12:30:00+00:00,PSV,FC Twente '65,5,1
+2025,2026-05-17 12:30:00+00:00,PEC Zwolle,Feyenoord Rotterdam,0,2
+2025,2026-05-17 12:30:00+00:00,NEC,Go Ahead Eagles,2,1
+2025,2026-05-17 12:30:00+00:00,SC Heerenveen,AFC Ajax,0,0
+2025,2026-05-17 12:30:00+00:00,FC Volendam,Telstar 1963,1,2
+2025,2026-05-17 12:30:00+00:00,FC Utrecht,Fortuna Sittard,2,0
+2025,2026-05-17 12:30:00+00:00,AZ,NAC Breda,3,3
+2025,2026-05-17 12:30:00+00:00,Heracles Almelo,FC Groningen,1,2
+2025,2026-05-17 12:30:00+00:00,Sparta Rotterdam,SBV Excelsior,2,3
