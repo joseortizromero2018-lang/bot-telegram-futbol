@@ -1,0 +1,504 @@
+season,utcDate,home,away,h_g,a_g
+2023,2023-09-19 16:45:00+00:00,AC Milan,Newcastle United FC,0,0
+2023,2023-09-19 16:45:00+00:00,BSC Young Boys,RB Leipzig,1,3
+2023,2023-09-19 19:00:00+00:00,SS Lazio,Club Atlético de Madrid,1,1
+2023,2023-09-19 19:00:00+00:00,Feyenoord Rotterdam,Celtic FC,2,0
+2023,2023-09-19 19:00:00+00:00,Paris Saint-Germain FC,Borussia Dortmund,2,0
+2023,2023-09-19 19:00:00+00:00,Manchester City FC,FK Crvena Zvezda,3,1
+2023,2023-09-19 19:00:00+00:00,FC Barcelona,Royal Antwerp FC,5,0
+2023,2023-09-19 19:00:00+00:00,FK Shakhtar Donetsk,FC Porto,1,3
+2023,2023-09-20 16:45:00+00:00,Real Madrid CF,1. FC Union Berlin,1,0
+2023,2023-09-20 16:45:00+00:00,Galatasaray SK,FC København,2,2
+2023,2023-09-20 19:00:00+00:00,Arsenal FC,PSV,4,0
+2023,2023-09-20 19:00:00+00:00,FC Bayern München,Manchester United FC,4,3
+2023,2023-09-20 19:00:00+00:00,Sport Lisboa e Benfica,FC Red Bull Salzburg,0,2
+2023,2023-09-20 19:00:00+00:00,Sporting Clube de Braga,SSC Napoli,1,2
+2023,2023-09-20 19:00:00+00:00,Sevilla FC,Racing Club de Lens,1,1
+2023,2023-09-20 19:00:00+00:00,Real Sociedad de Fútbol,FC Internazionale Milano,1,1
+2023,2023-10-03 16:45:00+00:00,1. FC Union Berlin,Sporting Clube de Braga,2,3
+2023,2023-10-03 16:45:00+00:00,FC Red Bull Salzburg,Real Sociedad de Fútbol,0,2
+2023,2023-10-03 19:00:00+00:00,SSC Napoli,Real Madrid CF,2,3
+2023,2023-10-03 19:00:00+00:00,FC Internazionale Milano,Sport Lisboa e Benfica,1,0
+2023,2023-10-03 19:00:00+00:00,FC København,FC Bayern München,1,2
+2023,2023-10-03 19:00:00+00:00,Manchester United FC,Galatasaray SK,2,3
+2023,2023-10-03 19:00:00+00:00,Racing Club de Lens,Arsenal FC,2,1
+2023,2023-10-03 19:00:00+00:00,PSV,Sevilla FC,2,2
+2023,2023-10-04 16:45:00+00:00,Club Atlético de Madrid,Feyenoord Rotterdam,3,2
+2023,2023-10-04 16:45:00+00:00,Royal Antwerp FC,FK Shakhtar Donetsk,2,3
+2023,2023-10-04 19:00:00+00:00,FC Porto,FC Barcelona,0,1
+2023,2023-10-04 19:00:00+00:00,RB Leipzig,Manchester City FC,1,3
+2023,2023-10-04 19:00:00+00:00,FK Crvena Zvezda,BSC Young Boys,2,2
+2023,2023-10-04 19:00:00+00:00,Borussia Dortmund,AC Milan,0,0
+2023,2023-10-04 19:00:00+00:00,Celtic FC,SS Lazio,1,2
+2023,2023-10-04 19:00:00+00:00,Newcastle United FC,Paris Saint-Germain FC,4,1
+2023,2023-10-24 16:45:00+00:00,FC Internazionale Milano,FC Red Bull Salzburg,2,1
+2023,2023-10-24 16:45:00+00:00,Galatasaray SK,FC Bayern München,1,3
+2023,2023-10-24 19:00:00+00:00,1. FC Union Berlin,SSC Napoli,0,1
+2023,2023-10-24 19:00:00+00:00,Sporting Clube de Braga,Real Madrid CF,1,2
+2023,2023-10-24 19:00:00+00:00,Sport Lisboa e Benfica,Real Sociedad de Fútbol,0,1
+2023,2023-10-24 19:00:00+00:00,Manchester United FC,FC København,1,0
+2023,2023-10-24 19:00:00+00:00,Sevilla FC,Arsenal FC,1,2
+2023,2023-10-24 19:00:00+00:00,Racing Club de Lens,PSV,1,1
+2023,2023-10-25 16:45:00+00:00,Feyenoord Rotterdam,SS Lazio,3,1
+2023,2023-10-25 16:45:00+00:00,FC Barcelona,FK Shakhtar Donetsk,2,1
+2023,2023-10-25 19:00:00+00:00,Newcastle United FC,Borussia Dortmund,0,1
+2023,2023-10-25 19:00:00+00:00,Royal Antwerp FC,FC Porto,1,4
+2023,2023-10-25 19:00:00+00:00,RB Leipzig,FK Crvena Zvezda,3,1
+2023,2023-10-25 19:00:00+00:00,Paris Saint-Germain FC,AC Milan,3,0
+2023,2023-10-25 19:00:00+00:00,Celtic FC,Club Atlético de Madrid,2,2
+2023,2023-10-25 19:00:00+00:00,BSC Young Boys,Manchester City FC,1,3
+2023,2023-11-07 17:45:00+00:00,Borussia Dortmund,Newcastle United FC,2,0
+2023,2023-11-07 17:45:00+00:00,FK Shakhtar Donetsk,FC Barcelona,1,0
+2023,2023-11-07 20:00:00+00:00,Club Atlético de Madrid,Celtic FC,6,0
+2023,2023-11-07 20:00:00+00:00,SS Lazio,Feyenoord Rotterdam,1,0
+2023,2023-11-07 20:00:00+00:00,AC Milan,Paris Saint-Germain FC,2,1
+2023,2023-11-07 20:00:00+00:00,Manchester City FC,BSC Young Boys,3,0
+2023,2023-11-07 20:00:00+00:00,FK Crvena Zvezda,RB Leipzig,1,2
+2023,2023-11-07 20:00:00+00:00,FC Porto,Royal Antwerp FC,2,0
+2023,2023-11-08 17:45:00+00:00,SSC Napoli,1. FC Union Berlin,1,1
+2023,2023-11-08 17:45:00+00:00,Real Sociedad de Fútbol,Sport Lisboa e Benfica,3,1
+2023,2023-11-08 20:00:00+00:00,Arsenal FC,Sevilla FC,2,0
+2023,2023-11-08 20:00:00+00:00,FC København,Manchester United FC,4,3
+2023,2023-11-08 20:00:00+00:00,PSV,Racing Club de Lens,1,0
+2023,2023-11-08 20:00:00+00:00,FC Red Bull Salzburg,FC Internazionale Milano,0,1
+2023,2023-11-08 20:00:00+00:00,Real Madrid CF,Sporting Clube de Braga,3,0
+2023,2023-11-08 20:00:00+00:00,FC Bayern München,Galatasaray SK,2,1
+2023,2023-11-28 17:45:00+00:00,SS Lazio,Celtic FC,2,0
+2023,2023-11-28 17:45:00+00:00,FK Shakhtar Donetsk,Royal Antwerp FC,1,0
+2023,2023-11-28 20:00:00+00:00,Feyenoord Rotterdam,Club Atlético de Madrid,1,3
+2023,2023-11-28 20:00:00+00:00,AC Milan,Borussia Dortmund,1,3
+2023,2023-11-28 20:00:00+00:00,Paris Saint-Germain FC,Newcastle United FC,1,1
+2023,2023-11-28 20:00:00+00:00,BSC Young Boys,FK Crvena Zvezda,2,0
+2023,2023-11-28 20:00:00+00:00,Manchester City FC,RB Leipzig,3,2
+2023,2023-11-28 20:00:00+00:00,FC Barcelona,FC Porto,2,1
+2023,2023-11-29 17:45:00+00:00,Galatasaray SK,Manchester United FC,3,3
+2023,2023-11-29 17:45:00+00:00,Sevilla FC,PSV,2,3
+2023,2023-11-29 20:00:00+00:00,Arsenal FC,Racing Club de Lens,6,0
+2023,2023-11-29 20:00:00+00:00,FC Bayern München,FC København,0,0
+2023,2023-11-29 20:00:00+00:00,Real Sociedad de Fútbol,FC Red Bull Salzburg,0,0
+2023,2023-11-29 20:00:00+00:00,Sport Lisboa e Benfica,FC Internazionale Milano,3,3
+2023,2023-11-29 20:00:00+00:00,Sporting Clube de Braga,1. FC Union Berlin,1,1
+2023,2023-11-29 20:00:00+00:00,Real Madrid CF,SSC Napoli,4,2
+2023,2023-12-12 17:45:00+00:00,PSV,Arsenal FC,1,1
+2023,2023-12-12 17:45:00+00:00,Racing Club de Lens,Sevilla FC,2,1
+2023,2023-12-12 20:00:00+00:00,1. FC Union Berlin,Real Madrid CF,2,3
+2023,2023-12-12 20:00:00+00:00,SSC Napoli,Sporting Clube de Braga,2,0
+2023,2023-12-12 20:00:00+00:00,FC Internazionale Milano,Real Sociedad de Fútbol,0,0
+2023,2023-12-12 20:00:00+00:00,FC Red Bull Salzburg,Sport Lisboa e Benfica,1,3
+2023,2023-12-12 20:00:00+00:00,Manchester United FC,FC Bayern München,0,1
+2023,2023-12-12 20:00:00+00:00,FC København,Galatasaray SK,1,0
+2023,2023-12-13 17:45:00+00:00,RB Leipzig,BSC Young Boys,2,1
+2023,2023-12-13 17:45:00+00:00,FK Crvena Zvezda,Manchester City FC,2,3
+2023,2023-12-13 20:00:00+00:00,FC Porto,FK Shakhtar Donetsk,5,3
+2023,2023-12-13 20:00:00+00:00,Borussia Dortmund,Paris Saint-Germain FC,1,1
+2023,2023-12-13 20:00:00+00:00,Royal Antwerp FC,FC Barcelona,3,2
+2023,2023-12-13 20:00:00+00:00,Celtic FC,Feyenoord Rotterdam,2,1
+2023,2023-12-13 20:00:00+00:00,Newcastle United FC,AC Milan,1,2
+2023,2023-12-13 20:00:00+00:00,Club Atlético de Madrid,SS Lazio,2,0
+2023,2024-02-13 20:00:00+00:00,FC København,Manchester City FC,1,3
+2023,2024-02-13 20:00:00+00:00,RB Leipzig,Real Madrid CF,0,1
+2023,2024-02-14 20:00:00+00:00,Paris Saint-Germain FC,Real Sociedad de Fútbol,2,0
+2023,2024-02-14 20:00:00+00:00,SS Lazio,FC Bayern München,1,0
+2023,2024-02-20 20:00:00+00:00,FC Internazionale Milano,Club Atlético de Madrid,1,0
+2023,2024-02-20 20:00:00+00:00,PSV,Borussia Dortmund,1,1
+2023,2024-02-21 20:00:00+00:00,FC Porto,Arsenal FC,1,0
+2023,2024-02-21 20:00:00+00:00,SSC Napoli,FC Barcelona,1,1
+2023,2024-03-05 20:00:00+00:00,Real Sociedad de Fútbol,Paris Saint-Germain FC,1,2
+2023,2024-03-05 20:00:00+00:00,FC Bayern München,SS Lazio,3,0
+2023,2024-03-06 20:00:00+00:00,Manchester City FC,FC København,3,1
+2023,2024-03-06 20:00:00+00:00,Real Madrid CF,RB Leipzig,1,1
+2023,2024-03-12 20:00:00+00:00,FC Barcelona,SSC Napoli,3,1
+2023,2024-03-12 20:00:00+00:00,Arsenal FC,FC Porto,5,2
+2023,2024-03-13 20:00:00+00:00,Borussia Dortmund,PSV,2,0
+2023,2024-03-13 20:00:00+00:00,Club Atlético de Madrid,FC Internazionale Milano,5,3
+2023,2024-04-09 19:00:00+00:00,Arsenal FC,FC Bayern München,2,2
+2023,2024-04-09 19:00:00+00:00,Real Madrid CF,Manchester City FC,3,3
+2023,2024-04-10 19:00:00+00:00,Club Atlético de Madrid,Borussia Dortmund,2,1
+2023,2024-04-10 19:00:00+00:00,Paris Saint-Germain FC,FC Barcelona,2,3
+2023,2024-04-16 19:00:00+00:00,Borussia Dortmund,Club Atlético de Madrid,4,2
+2023,2024-04-16 19:00:00+00:00,FC Barcelona,Paris Saint-Germain FC,1,4
+2023,2024-04-17 19:00:00+00:00,FC Bayern München,Arsenal FC,1,0
+2023,2024-04-17 19:00:00+00:00,Manchester City FC,Real Madrid CF,4,5
+2023,2024-04-30 19:00:00+00:00,FC Bayern München,Real Madrid CF,2,2
+2023,2024-05-01 19:00:00+00:00,Borussia Dortmund,Paris Saint-Germain FC,1,0
+2023,2024-05-07 19:00:00+00:00,Paris Saint-Germain FC,Borussia Dortmund,0,1
+2023,2024-05-08 19:00:00+00:00,Real Madrid CF,FC Bayern München,2,1
+2023,2024-06-01 19:00:00+00:00,Borussia Dortmund,Real Madrid CF,0,2
+2024,2024-09-17 16:45:00+00:00,BSC Young Boys,Aston Villa FC,0,3
+2024,2024-09-17 16:45:00+00:00,Juventus FC,PSV,3,1
+2024,2024-09-17 19:00:00+00:00,AC Milan,Liverpool FC,1,3
+2024,2024-09-17 19:00:00+00:00,Real Madrid CF,VfB Stuttgart,3,1
+2024,2024-09-17 19:00:00+00:00,Sporting Clube de Portugal,Lille OSC,2,0
+2024,2024-09-17 19:00:00+00:00,FC Bayern München,GNK Dinamo Zagreb,9,2
+2024,2024-09-18 16:45:00+00:00,Bologna FC 1909,FK Shakhtar Donetsk,0,0
+2024,2024-09-18 16:45:00+00:00,AC Sparta Praha,FC Red Bull Salzburg,3,0
+2024,2024-09-18 19:00:00+00:00,Manchester City FC,FC Internazionale Milano,0,0
+2024,2024-09-18 19:00:00+00:00,Paris Saint-Germain FC,Girona FC,1,0
+2024,2024-09-18 19:00:00+00:00,Club Brugge KV,Borussia Dortmund,0,3
+2024,2024-09-18 19:00:00+00:00,Celtic FC,ŠK Slovan Bratislava,5,1
+2024,2024-09-19 16:45:00+00:00,Feyenoord Rotterdam,Bayer 04 Leverkusen,0,4
+2024,2024-09-19 16:45:00+00:00,FK Crvena Zvezda,Sport Lisboa e Benfica,1,2
+2024,2024-09-19 19:00:00+00:00,Club Atlético de Madrid,RB Leipzig,2,1
+2024,2024-09-19 19:00:00+00:00,Atalanta BC,Arsenal FC,0,0
+2024,2024-09-19 19:00:00+00:00,AS Monaco FC,FC Barcelona,2,1
+2024,2024-09-19 19:00:00+00:00,Stade Brestois 29,SK Sturm Graz,2,1
+2024,2024-10-01 16:45:00+00:00,VfB Stuttgart,AC Sparta Praha,1,1
+2024,2024-10-01 16:45:00+00:00,FC Red Bull Salzburg,Stade Brestois 29,0,4
+2024,2024-10-01 19:00:00+00:00,ŠK Slovan Bratislava,Manchester City FC,0,4
+2024,2024-10-01 19:00:00+00:00,Borussia Dortmund,Celtic FC,7,1
+2024,2024-10-01 19:00:00+00:00,FC Barcelona,BSC Young Boys,5,0
+2024,2024-10-01 19:00:00+00:00,FC Internazionale Milano,FK Crvena Zvezda,4,0
+2024,2024-10-01 19:00:00+00:00,Bayer 04 Leverkusen,AC Milan,1,0
+2024,2024-10-01 19:00:00+00:00,Arsenal FC,Paris Saint-Germain FC,2,0
+2024,2024-10-01 19:00:00+00:00,PSV,Sporting Clube de Portugal,1,1
+2024,2024-10-02 16:45:00+00:00,Girona FC,Feyenoord Rotterdam,2,3
+2024,2024-10-02 16:45:00+00:00,FK Shakhtar Donetsk,Atalanta BC,0,3
+2024,2024-10-02 19:00:00+00:00,Lille OSC,Real Madrid CF,1,0
+2024,2024-10-02 19:00:00+00:00,Sport Lisboa e Benfica,Club Atlético de Madrid,4,0
+2024,2024-10-02 19:00:00+00:00,RB Leipzig,Juventus FC,2,3
+2024,2024-10-02 19:00:00+00:00,GNK Dinamo Zagreb,AS Monaco FC,2,2
+2024,2024-10-02 19:00:00+00:00,SK Sturm Graz,Club Brugge KV,0,1
+2024,2024-10-02 19:00:00+00:00,Aston Villa FC,FC Bayern München,1,0
+2024,2024-10-02 19:00:00+00:00,Liverpool FC,Bologna FC 1909,2,0
+2024,2024-10-22 16:45:00+00:00,AS Monaco FC,FK Crvena Zvezda,5,1
+2024,2024-10-22 16:45:00+00:00,AC Milan,Club Brugge KV,3,1
+2024,2024-10-22 19:00:00+00:00,Juventus FC,VfB Stuttgart,0,1
+2024,2024-10-22 19:00:00+00:00,Arsenal FC,FK Shakhtar Donetsk,1,0
+2024,2024-10-22 19:00:00+00:00,Real Madrid CF,Borussia Dortmund,5,2
+2024,2024-10-22 19:00:00+00:00,Paris Saint-Germain FC,PSV,1,1
+2024,2024-10-22 19:00:00+00:00,Girona FC,ŠK Slovan Bratislava,2,0
+2024,2024-10-22 19:00:00+00:00,Aston Villa FC,Bologna FC 1909,2,0
+2024,2024-10-22 19:00:00+00:00,SK Sturm Graz,Sporting Clube de Portugal,0,2
+2024,2024-10-23 16:45:00+00:00,Stade Brestois 29,Bayer 04 Leverkusen,1,1
+2024,2024-10-23 16:45:00+00:00,Atalanta BC,Celtic FC,0,0
+2024,2024-10-23 19:00:00+00:00,FC Red Bull Salzburg,GNK Dinamo Zagreb,0,2
+2024,2024-10-23 19:00:00+00:00,Sport Lisboa e Benfica,Feyenoord Rotterdam,1,3
+2024,2024-10-23 19:00:00+00:00,Club Atlético de Madrid,Lille OSC,1,3
+2024,2024-10-23 19:00:00+00:00,FC Barcelona,FC Bayern München,4,1
+2024,2024-10-23 19:00:00+00:00,Manchester City FC,AC Sparta Praha,5,0
+2024,2024-10-23 19:00:00+00:00,BSC Young Boys,FC Internazionale Milano,0,1
+2024,2024-10-23 19:00:00+00:00,RB Leipzig,Liverpool FC,0,1
+2024,2024-11-05 17:45:00+00:00,ŠK Slovan Bratislava,GNK Dinamo Zagreb,1,4
+2024,2024-11-05 17:45:00+00:00,PSV,Girona FC,4,0
+2024,2024-11-05 20:00:00+00:00,Sporting Clube de Portugal,Manchester City FC,4,1
+2024,2024-11-05 20:00:00+00:00,Bologna FC 1909,AS Monaco FC,0,1
+2024,2024-11-05 20:00:00+00:00,Borussia Dortmund,SK Sturm Graz,1,0
+2024,2024-11-05 20:00:00+00:00,Liverpool FC,Bayer 04 Leverkusen,4,0
+2024,2024-11-05 20:00:00+00:00,Real Madrid CF,AC Milan,1,3
+2024,2024-11-05 20:00:00+00:00,Celtic FC,RB Leipzig,3,1
+2024,2024-11-05 20:00:00+00:00,Lille OSC,Juventus FC,1,1
+2024,2024-11-06 17:45:00+00:00,Club Brugge KV,Aston Villa FC,1,0
+2024,2024-11-06 17:45:00+00:00,FK Shakhtar Donetsk,BSC Young Boys,2,1
+2024,2024-11-06 20:00:00+00:00,Feyenoord Rotterdam,FC Red Bull Salzburg,1,3
+2024,2024-11-06 20:00:00+00:00,FK Crvena Zvezda,FC Barcelona,2,5
+2024,2024-11-06 20:00:00+00:00,Paris Saint-Germain FC,Club Atlético de Madrid,1,2
+2024,2024-11-06 20:00:00+00:00,VfB Stuttgart,Atalanta BC,0,2
+2024,2024-11-06 20:00:00+00:00,AC Sparta Praha,Stade Brestois 29,1,2
+2024,2024-11-06 20:00:00+00:00,FC Internazionale Milano,Arsenal FC,1,0
+2024,2024-11-06 20:15:00+00:00,FC Bayern München,Sport Lisboa e Benfica,1,0
+2024,2024-11-26 17:45:00+00:00,ŠK Slovan Bratislava,AC Milan,2,3
+2024,2024-11-26 17:45:00+00:00,AC Sparta Praha,Club Atlético de Madrid,0,6
+2024,2024-11-26 20:00:00+00:00,Bayer 04 Leverkusen,FC Red Bull Salzburg,5,0
+2024,2024-11-26 20:00:00+00:00,Sporting Clube de Portugal,Arsenal FC,1,5
+2024,2024-11-26 20:00:00+00:00,BSC Young Boys,Atalanta BC,1,6
+2024,2024-11-26 20:00:00+00:00,FC Bayern München,Paris Saint-Germain FC,1,0
+2024,2024-11-26 20:00:00+00:00,FC Barcelona,Stade Brestois 29,3,0
+2024,2024-11-26 20:00:00+00:00,FC Internazionale Milano,RB Leipzig,1,0
+2024,2024-11-26 20:00:00+00:00,Manchester City FC,Feyenoord Rotterdam,3,3
+2024,2024-11-27 17:45:00+00:00,FK Crvena Zvezda,VfB Stuttgart,5,1
+2024,2024-11-27 17:45:00+00:00,SK Sturm Graz,Girona FC,1,0
+2024,2024-11-27 20:00:00+00:00,AS Monaco FC,Sport Lisboa e Benfica,2,3
+2024,2024-11-27 20:00:00+00:00,Aston Villa FC,Juventus FC,0,0
+2024,2024-11-27 20:00:00+00:00,Bologna FC 1909,Lille OSC,1,2
+2024,2024-11-27 20:00:00+00:00,Liverpool FC,Real Madrid CF,2,0
+2024,2024-11-27 20:00:00+00:00,Celtic FC,Club Brugge KV,1,1
+2024,2024-11-27 20:00:00+00:00,GNK Dinamo Zagreb,Borussia Dortmund,0,3
+2024,2024-11-27 20:00:00+00:00,PSV,FK Shakhtar Donetsk,3,2
+2024,2024-12-10 17:45:00+00:00,Girona FC,Liverpool FC,0,1
+2024,2024-12-10 17:45:00+00:00,GNK Dinamo Zagreb,Celtic FC,0,0
+2024,2024-12-10 20:00:00+00:00,FC Red Bull Salzburg,Paris Saint-Germain FC,0,3
+2024,2024-12-10 20:00:00+00:00,Club Brugge KV,Sporting Clube de Portugal,2,1
+2024,2024-12-10 20:00:00+00:00,Bayer 04 Leverkusen,FC Internazionale Milano,1,0
+2024,2024-12-10 20:00:00+00:00,FK Shakhtar Donetsk,FC Bayern München,1,5
+2024,2024-12-10 20:00:00+00:00,RB Leipzig,Aston Villa FC,2,3
+2024,2024-12-10 20:00:00+00:00,Atalanta BC,Real Madrid CF,2,3
+2024,2024-12-10 20:00:00+00:00,Stade Brestois 29,PSV,1,0
+2024,2024-12-11 17:45:00+00:00,Club Atlético de Madrid,ŠK Slovan Bratislava,3,1
+2024,2024-12-11 17:45:00+00:00,Lille OSC,SK Sturm Graz,3,2
+2024,2024-12-11 20:00:00+00:00,Feyenoord Rotterdam,AC Sparta Praha,4,2
+2024,2024-12-11 20:00:00+00:00,Juventus FC,Manchester City FC,2,0
+2024,2024-12-11 20:00:00+00:00,Arsenal FC,AS Monaco FC,3,0
+2024,2024-12-11 20:00:00+00:00,Sport Lisboa e Benfica,Bologna FC 1909,0,0
+2024,2024-12-11 20:00:00+00:00,AC Milan,FK Crvena Zvezda,2,1
+2024,2024-12-11 20:00:00+00:00,Borussia Dortmund,FC Barcelona,2,3
+2024,2024-12-11 20:00:00+00:00,VfB Stuttgart,BSC Young Boys,5,1
+2024,2025-01-21 17:45:00+00:00,AS Monaco FC,Aston Villa FC,1,0
+2024,2025-01-21 17:45:00+00:00,Atalanta BC,SK Sturm Graz,5,0
+2024,2025-01-21 20:00:00+00:00,FK Crvena Zvezda,PSV,2,3
+2024,2025-01-21 20:00:00+00:00,Club Brugge KV,Juventus FC,0,0
+2024,2025-01-21 20:00:00+00:00,Sport Lisboa e Benfica,FC Barcelona,4,5
+2024,2025-01-21 20:00:00+00:00,Bologna FC 1909,Borussia Dortmund,2,1
+2024,2025-01-21 20:00:00+00:00,Liverpool FC,Lille OSC,2,1
+2024,2025-01-21 20:00:00+00:00,ŠK Slovan Bratislava,VfB Stuttgart,1,3
+2024,2025-01-21 20:00:00+00:00,Club Atlético de Madrid,Bayer 04 Leverkusen,2,1
+2024,2025-01-22 17:45:00+00:00,RB Leipzig,Sporting Clube de Portugal,2,1
+2024,2025-01-22 17:45:00+00:00,FK Shakhtar Donetsk,Stade Brestois 29,2,0
+2024,2025-01-22 20:00:00+00:00,Celtic FC,BSC Young Boys,1,0
+2024,2025-01-22 20:00:00+00:00,AC Sparta Praha,FC Internazionale Milano,0,1
+2024,2025-01-22 20:00:00+00:00,Paris Saint-Germain FC,Manchester City FC,4,2
+2024,2025-01-22 20:00:00+00:00,Real Madrid CF,FC Red Bull Salzburg,5,1
+2024,2025-01-22 20:00:00+00:00,AC Milan,Girona FC,1,0
+2024,2025-01-22 20:00:00+00:00,Arsenal FC,GNK Dinamo Zagreb,3,0
+2024,2025-01-22 20:00:00+00:00,Feyenoord Rotterdam,FC Bayern München,3,0
+2024,2025-01-29 20:00:00+00:00,Bayer 04 Leverkusen,AC Sparta Praha,2,0
+2024,2025-01-29 20:00:00+00:00,Manchester City FC,Club Brugge KV,3,1
+2024,2025-01-29 20:00:00+00:00,Juventus FC,Sport Lisboa e Benfica,0,2
+2024,2025-01-29 20:00:00+00:00,FC Internazionale Milano,AS Monaco FC,3,0
+2024,2025-01-29 20:00:00+00:00,Lille OSC,Feyenoord Rotterdam,6,1
+2024,2025-01-29 20:00:00+00:00,PSV,Liverpool FC,3,2
+2024,2025-01-29 20:00:00+00:00,FC Red Bull Salzburg,Club Atlético de Madrid,1,4
+2024,2025-01-29 20:00:00+00:00,GNK Dinamo Zagreb,AC Milan,2,1
+2024,2025-01-29 20:00:00+00:00,FC Barcelona,Atalanta BC,2,2
+2024,2025-01-29 20:00:00+00:00,Sporting Clube de Portugal,Bologna FC 1909,1,1
+2024,2025-01-29 20:00:00+00:00,FC Bayern München,ŠK Slovan Bratislava,3,1
+2024,2025-01-29 20:00:00+00:00,BSC Young Boys,FK Crvena Zvezda,0,1
+2024,2025-01-29 20:00:00+00:00,Aston Villa FC,Celtic FC,4,2
+2024,2025-01-29 20:00:00+00:00,Girona FC,Arsenal FC,1,2
+2024,2025-01-29 20:00:00+00:00,Borussia Dortmund,FK Shakhtar Donetsk,3,1
+2024,2025-01-29 20:00:00+00:00,SK Sturm Graz,RB Leipzig,1,0
+2024,2025-01-29 20:00:00+00:00,VfB Stuttgart,Paris Saint-Germain FC,1,4
+2024,2025-01-29 20:00:00+00:00,Stade Brestois 29,Real Madrid CF,0,3
+2024,2025-02-11 17:45:00+00:00,Stade Brestois 29,Paris Saint-Germain FC,0,3
+2024,2025-02-11 20:00:00+00:00,Manchester City FC,Real Madrid CF,2,3
+2024,2025-02-11 20:00:00+00:00,Juventus FC,PSV,2,1
+2024,2025-02-11 20:00:00+00:00,Sporting Clube de Portugal,Borussia Dortmund,0,3
+2024,2025-02-12 17:45:00+00:00,Club Brugge KV,Atalanta BC,2,1
+2024,2025-02-12 20:00:00+00:00,AS Monaco FC,Sport Lisboa e Benfica,0,1
+2024,2025-02-12 20:00:00+00:00,Celtic FC,FC Bayern München,1,2
+2024,2025-02-12 20:00:00+00:00,Feyenoord Rotterdam,AC Milan,1,0
+2024,2025-02-18 17:45:00+00:00,AC Milan,Feyenoord Rotterdam,1,1
+2024,2025-02-18 20:00:00+00:00,Atalanta BC,Club Brugge KV,1,3
+2024,2025-02-18 20:00:00+00:00,Sport Lisboa e Benfica,AS Monaco FC,3,3
+2024,2025-02-18 20:00:00+00:00,FC Bayern München,Celtic FC,1,1
+2024,2025-02-19 17:45:00+00:00,Borussia Dortmund,Sporting Clube de Portugal,0,0
+2024,2025-02-19 20:00:00+00:00,Paris Saint-Germain FC,Stade Brestois 29,7,0
+2024,2025-02-19 20:00:00+00:00,Real Madrid CF,Manchester City FC,3,1
+2024,2025-02-19 20:00:00+00:00,PSV,Juventus FC,3,1
+2024,2025-03-04 17:45:00+00:00,Club Brugge KV,Aston Villa FC,1,3
+2024,2025-03-04 20:00:00+00:00,Real Madrid CF,Club Atlético de Madrid,2,1
+2024,2025-03-04 20:00:00+00:00,PSV,Arsenal FC,1,7
+2024,2025-03-04 20:00:00+00:00,Borussia Dortmund,Lille OSC,1,1
+2024,2025-03-05 17:45:00+00:00,Feyenoord Rotterdam,FC Internazionale Milano,0,2
+2024,2025-03-05 20:00:00+00:00,FC Bayern München,Bayer 04 Leverkusen,3,0
+2024,2025-03-05 20:00:00+00:00,Sport Lisboa e Benfica,FC Barcelona,0,1
+2024,2025-03-05 20:00:00+00:00,Paris Saint-Germain FC,Liverpool FC,0,1
+2024,2025-03-11 17:45:00+00:00,FC Barcelona,Sport Lisboa e Benfica,3,1
+2024,2025-03-11 20:00:00+00:00,Liverpool FC,Paris Saint-Germain FC,1,5
+2024,2025-03-11 20:00:00+00:00,FC Internazionale Milano,Feyenoord Rotterdam,2,1
+2024,2025-03-11 20:00:00+00:00,Bayer 04 Leverkusen,FC Bayern München,0,2
+2024,2025-03-12 17:45:00+00:00,Lille OSC,Borussia Dortmund,1,2
+2024,2025-03-12 20:00:00+00:00,Aston Villa FC,Club Brugge KV,3,0
+2024,2025-03-12 20:00:00+00:00,Club Atlético de Madrid,Real Madrid CF,3,4
+2024,2025-03-12 20:00:00+00:00,Arsenal FC,PSV,2,2
+2024,2025-04-08 19:00:00+00:00,Arsenal FC,Real Madrid CF,3,0
+2024,2025-04-08 19:00:00+00:00,FC Bayern München,FC Internazionale Milano,1,2
+2024,2025-04-09 19:00:00+00:00,FC Barcelona,Borussia Dortmund,4,0
+2024,2025-04-09 19:00:00+00:00,Paris Saint-Germain FC,Aston Villa FC,3,1
+2024,2025-04-15 19:00:00+00:00,Borussia Dortmund,FC Barcelona,3,1
+2024,2025-04-15 19:00:00+00:00,Aston Villa FC,Paris Saint-Germain FC,3,2
+2024,2025-04-16 19:00:00+00:00,Real Madrid CF,Arsenal FC,1,2
+2024,2025-04-16 19:00:00+00:00,FC Internazionale Milano,FC Bayern München,2,2
+2024,2025-04-29 19:00:00+00:00,Arsenal FC,Paris Saint-Germain FC,0,1
+2024,2025-04-30 19:00:00+00:00,FC Barcelona,FC Internazionale Milano,3,3
+2024,2025-05-06 19:00:00+00:00,FC Internazionale Milano,FC Barcelona,4,3
+2024,2025-05-07 19:00:00+00:00,Paris Saint-Germain FC,Arsenal FC,2,1
+2024,2025-05-31 19:00:00+00:00,Paris Saint-Germain FC,FC Internazionale Milano,5,0
+2025,2025-09-16 16:45:00+00:00,Athletic Club,Arsenal FC,0,2
+2025,2025-09-16 16:45:00+00:00,PSV,Royale Union Saint-Gilloise,1,3
+2025,2025-09-16 19:00:00+00:00,Sport Lisboa e Benfica,Qarabağ Ağdam FK,2,3
+2025,2025-09-16 19:00:00+00:00,Tottenham Hotspur FC,Villarreal CF,1,0
+2025,2025-09-16 19:00:00+00:00,Juventus FC,Borussia Dortmund,4,4
+2025,2025-09-16 19:00:00+00:00,Real Madrid CF,Olympique de Marseille,2,1
+2025,2025-09-17 16:45:00+00:00,PAE Olympiakos SFP,Paphos FC,0,0
+2025,2025-09-17 16:45:00+00:00,SK Slavia Praha,FK Bodø/Glimt,2,2
+2025,2025-09-17 19:00:00+00:00,Liverpool FC,Club Atlético de Madrid,3,2
+2025,2025-09-17 19:00:00+00:00,AFC Ajax,FC Internazionale Milano,0,2
+2025,2025-09-17 19:00:00+00:00,Paris Saint-Germain FC,Atalanta BC,4,0
+2025,2025-09-17 19:00:00+00:00,FC Bayern München,Chelsea FC,3,1
+2025,2025-09-18 16:45:00+00:00,FC København,Bayer 04 Leverkusen,2,2
+2025,2025-09-18 16:45:00+00:00,Club Brugge KV,AS Monaco FC,4,1
+2025,2025-09-18 19:00:00+00:00,Newcastle United FC,FC Barcelona,1,2
+2025,2025-09-18 19:00:00+00:00,Manchester City FC,SSC Napoli,2,0
+2025,2025-09-18 19:00:00+00:00,Eintracht Frankfurt,Galatasaray SK,5,1
+2025,2025-09-18 19:00:00+00:00,Sporting Clube de Portugal,FK Kairat,4,1
+2025,2025-09-30 16:45:00+00:00,Atalanta BC,Club Brugge KV,2,1
+2025,2025-09-30 16:45:00+00:00,FK Kairat,Real Madrid CF,0,5
+2025,2025-09-30 19:00:00+00:00,FC Internazionale Milano,SK Slavia Praha,3,0
+2025,2025-09-30 19:00:00+00:00,Chelsea FC,Sport Lisboa e Benfica,1,0
+2025,2025-09-30 19:00:00+00:00,Paphos FC,FC Bayern München,1,5
+2025,2025-09-30 19:00:00+00:00,Club Atlético de Madrid,Eintracht Frankfurt,5,1
+2025,2025-09-30 19:00:00+00:00,Olympique de Marseille,AFC Ajax,4,0
+2025,2025-09-30 19:00:00+00:00,Galatasaray SK,Liverpool FC,1,0
+2025,2025-09-30 19:00:00+00:00,FK Bodø/Glimt,Tottenham Hotspur FC,2,2
+2025,2025-10-01 16:45:00+00:00,Qarabağ Ağdam FK,FC København,2,0
+2025,2025-10-01 16:45:00+00:00,Royale Union Saint-Gilloise,Newcastle United FC,0,4
+2025,2025-10-01 19:00:00+00:00,Villarreal CF,Juventus FC,2,2
+2025,2025-10-01 19:00:00+00:00,Borussia Dortmund,Athletic Club,4,1
+2025,2025-10-01 19:00:00+00:00,FC Barcelona,Paris Saint-Germain FC,1,2
+2025,2025-10-01 19:00:00+00:00,AS Monaco FC,Manchester City FC,2,2
+2025,2025-10-01 19:00:00+00:00,Bayer 04 Leverkusen,PSV,1,1
+2025,2025-10-01 19:00:00+00:00,Arsenal FC,PAE Olympiakos SFP,2,0
+2025,2025-10-01 19:00:00+00:00,SSC Napoli,Sporting Clube de Portugal,2,1
+2025,2025-10-21 16:45:00+00:00,FK Kairat,Paphos FC,0,0
+2025,2025-10-21 16:45:00+00:00,FC Barcelona,PAE Olympiakos SFP,6,1
+2025,2025-10-21 19:00:00+00:00,Royale Union Saint-Gilloise,FC Internazionale Milano,0,4
+2025,2025-10-21 19:00:00+00:00,FC København,Borussia Dortmund,2,4
+2025,2025-10-21 19:00:00+00:00,Bayer 04 Leverkusen,Paris Saint-Germain FC,2,7
+2025,2025-10-21 19:00:00+00:00,Villarreal CF,Manchester City FC,0,2
+2025,2025-10-21 19:00:00+00:00,Arsenal FC,Club Atlético de Madrid,4,0
+2025,2025-10-21 19:00:00+00:00,Newcastle United FC,Sport Lisboa e Benfica,3,0
+2025,2025-10-21 19:00:00+00:00,PSV,SSC Napoli,6,2
+2025,2025-10-22 16:45:00+00:00,Galatasaray SK,FK Bodø/Glimt,3,1
+2025,2025-10-22 16:45:00+00:00,Athletic Club,Qarabağ Ağdam FK,3,1
+2025,2025-10-22 19:00:00+00:00,Chelsea FC,AFC Ajax,5,1
+2025,2025-10-22 19:00:00+00:00,Real Madrid CF,Juventus FC,1,0
+2025,2025-10-22 19:00:00+00:00,FC Bayern München,Club Brugge KV,4,0
+2025,2025-10-22 19:00:00+00:00,AS Monaco FC,Tottenham Hotspur FC,0,0
+2025,2025-10-22 19:00:00+00:00,Sporting Clube de Portugal,Olympique de Marseille,2,1
+2025,2025-10-22 19:00:00+00:00,Atalanta BC,SK Slavia Praha,0,0
+2025,2025-10-22 19:00:00+00:00,Eintracht Frankfurt,Liverpool FC,1,5
+2025,2025-11-04 17:45:00+00:00,SK Slavia Praha,Arsenal FC,0,3
+2025,2025-11-04 17:45:00+00:00,SSC Napoli,Eintracht Frankfurt,0,0
+2025,2025-11-04 20:00:00+00:00,Juventus FC,Sporting Clube de Portugal,1,1
+2025,2025-11-04 20:00:00+00:00,Club Atlético de Madrid,Royale Union Saint-Gilloise,3,1
+2025,2025-11-04 20:00:00+00:00,Tottenham Hotspur FC,FC København,4,0
+2025,2025-11-04 20:00:00+00:00,FK Bodø/Glimt,AS Monaco FC,0,1
+2025,2025-11-04 20:00:00+00:00,PAE Olympiakos SFP,PSV,1,1
+2025,2025-11-04 20:00:00+00:00,Paris Saint-Germain FC,FC Bayern München,1,2
+2025,2025-11-04 20:00:00+00:00,Liverpool FC,Real Madrid CF,1,0
+2025,2025-11-05 17:45:00+00:00,Paphos FC,Villarreal CF,1,0
+2025,2025-11-05 17:45:00+00:00,Qarabağ Ağdam FK,Chelsea FC,2,2
+2025,2025-11-05 20:00:00+00:00,Newcastle United FC,Athletic Club,2,0
+2025,2025-11-05 20:00:00+00:00,AFC Ajax,Galatasaray SK,0,3
+2025,2025-11-05 20:00:00+00:00,Olympique de Marseille,Atalanta BC,0,1
+2025,2025-11-05 20:00:00+00:00,Club Brugge KV,FC Barcelona,3,3
+2025,2025-11-05 20:00:00+00:00,Manchester City FC,Borussia Dortmund,4,1
+2025,2025-11-05 20:00:00+00:00,FC Internazionale Milano,FK Kairat,2,1
+2025,2025-11-05 20:00:00+00:00,Sport Lisboa e Benfica,Bayer 04 Leverkusen,0,1
+2025,2025-11-25 17:45:00+00:00,AFC Ajax,Sport Lisboa e Benfica,0,2
+2025,2025-11-25 17:45:00+00:00,Galatasaray SK,Royale Union Saint-Gilloise,0,1
+2025,2025-11-25 20:00:00+00:00,Chelsea FC,FC Barcelona,3,0
+2025,2025-11-25 20:00:00+00:00,SSC Napoli,Qarabağ Ağdam FK,2,0
+2025,2025-11-25 20:00:00+00:00,SK Slavia Praha,Athletic Club,0,0
+2025,2025-11-25 20:00:00+00:00,Olympique de Marseille,Newcastle United FC,2,1
+2025,2025-11-25 20:00:00+00:00,FK Bodø/Glimt,Juventus FC,2,3
+2025,2025-11-25 20:00:00+00:00,Manchester City FC,Bayer 04 Leverkusen,0,2
+2025,2025-11-25 20:00:00+00:00,Borussia Dortmund,Villarreal CF,4,0
+2025,2025-11-26 17:45:00+00:00,Paphos FC,AS Monaco FC,2,2
+2025,2025-11-26 17:45:00+00:00,FC København,FK Kairat,3,2
+2025,2025-11-26 20:00:00+00:00,Club Atlético de Madrid,FC Internazionale Milano,2,1
+2025,2025-11-26 20:00:00+00:00,PAE Olympiakos SFP,Real Madrid CF,3,4
+2025,2025-11-26 20:00:00+00:00,Arsenal FC,FC Bayern München,3,1
+2025,2025-11-26 20:00:00+00:00,Sporting Clube de Portugal,Club Brugge KV,3,0
+2025,2025-11-26 20:00:00+00:00,Eintracht Frankfurt,Atalanta BC,0,3
+2025,2025-11-26 20:00:00+00:00,Paris Saint-Germain FC,Tottenham Hotspur FC,5,3
+2025,2025-11-26 20:00:00+00:00,Liverpool FC,PSV,1,4
+2025,2025-12-09 15:30:00+00:00,FK Kairat,PAE Olympiakos SFP,0,1
+2025,2025-12-09 17:45:00+00:00,FC Bayern München,Sporting Clube de Portugal,3,1
+2025,2025-12-09 20:00:00+00:00,FC Internazionale Milano,Liverpool FC,0,1
+2025,2025-12-09 20:00:00+00:00,Atalanta BC,Chelsea FC,2,1
+2025,2025-12-09 20:00:00+00:00,AS Monaco FC,Galatasaray SK,1,0
+2025,2025-12-09 20:00:00+00:00,Tottenham Hotspur FC,SK Slavia Praha,3,0
+2025,2025-12-09 20:00:00+00:00,Royale Union Saint-Gilloise,Olympique de Marseille,2,3
+2025,2025-12-09 20:00:00+00:00,PSV,Club Atlético de Madrid,2,3
+2025,2025-12-09 20:00:00+00:00,FC Barcelona,Eintracht Frankfurt,2,1
+2025,2025-12-10 17:45:00+00:00,Villarreal CF,FC København,2,3
+2025,2025-12-10 17:45:00+00:00,Qarabağ Ağdam FK,AFC Ajax,2,4
+2025,2025-12-10 20:00:00+00:00,Real Madrid CF,Manchester City FC,1,2
+2025,2025-12-10 20:00:00+00:00,Juventus FC,Paphos FC,2,0
+2025,2025-12-10 20:00:00+00:00,Sport Lisboa e Benfica,SSC Napoli,2,0
+2025,2025-12-10 20:00:00+00:00,Borussia Dortmund,FK Bodø/Glimt,2,2
+2025,2025-12-10 20:00:00+00:00,Bayer 04 Leverkusen,Newcastle United FC,2,2
+2025,2025-12-10 20:00:00+00:00,Athletic Club,Paris Saint-Germain FC,0,0
+2025,2025-12-10 20:00:00+00:00,Club Brugge KV,Arsenal FC,0,3
+2025,2026-01-20 15:30:00+00:00,FK Kairat,Club Brugge KV,1,4
+2025,2026-01-20 17:45:00+00:00,FK Bodø/Glimt,Manchester City FC,3,1
+2025,2026-01-20 20:00:00+00:00,FC Internazionale Milano,Arsenal FC,1,3
+2025,2026-01-20 20:00:00+00:00,Real Madrid CF,AS Monaco FC,6,1
+2025,2026-01-20 20:00:00+00:00,FC København,SSC Napoli,1,1
+2025,2026-01-20 20:00:00+00:00,Villarreal CF,AFC Ajax,1,2
+2025,2026-01-20 20:00:00+00:00,PAE Olympiakos SFP,Bayer 04 Leverkusen,2,0
+2025,2026-01-20 20:00:00+00:00,Sporting Clube de Portugal,Paris Saint-Germain FC,2,1
+2025,2026-01-20 20:00:00+00:00,Tottenham Hotspur FC,Borussia Dortmund,2,0
+2025,2026-01-21 17:45:00+00:00,Qarabağ Ağdam FK,Eintracht Frankfurt,3,2
+2025,2026-01-21 17:45:00+00:00,Galatasaray SK,Club Atlético de Madrid,1,1
+2025,2026-01-21 20:00:00+00:00,Chelsea FC,Paphos FC,1,0
+2025,2026-01-21 20:00:00+00:00,FC Bayern München,Royale Union Saint-Gilloise,2,0
+2025,2026-01-21 20:00:00+00:00,Newcastle United FC,PSV,3,0
+2025,2026-01-21 20:00:00+00:00,Olympique de Marseille,Liverpool FC,0,3
+2025,2026-01-21 20:00:00+00:00,Atalanta BC,Athletic Club,2,3
+2025,2026-01-21 20:00:00+00:00,SK Slavia Praha,FC Barcelona,2,4
+2025,2026-01-21 20:00:00+00:00,Juventus FC,Sport Lisboa e Benfica,2,0
+2025,2026-01-28 20:00:00+00:00,Athletic Club,Sporting Clube de Portugal,2,3
+2025,2026-01-28 20:00:00+00:00,Sport Lisboa e Benfica,Real Madrid CF,4,2
+2025,2026-01-28 20:00:00+00:00,SSC Napoli,Chelsea FC,2,3
+2025,2026-01-28 20:00:00+00:00,Borussia Dortmund,FC Internazionale Milano,0,2
+2025,2026-01-28 20:00:00+00:00,PSV,FC Bayern München,1,2
+2025,2026-01-28 20:00:00+00:00,Paphos FC,SK Slavia Praha,4,1
+2025,2026-01-28 20:00:00+00:00,Paris Saint-Germain FC,Newcastle United FC,1,1
+2025,2026-01-28 20:00:00+00:00,AFC Ajax,PAE Olympiakos SFP,1,2
+2025,2026-01-28 20:00:00+00:00,Club Atlético de Madrid,FK Bodø/Glimt,1,2
+2025,2026-01-28 20:00:00+00:00,Manchester City FC,Galatasaray SK,2,0
+2025,2026-01-28 20:00:00+00:00,Eintracht Frankfurt,Tottenham Hotspur FC,0,2
+2025,2026-01-28 20:00:00+00:00,Liverpool FC,Qarabağ Ağdam FK,6,0
+2025,2026-01-28 20:00:00+00:00,FC Barcelona,FC København,4,1
+2025,2026-01-28 20:00:00+00:00,Bayer 04 Leverkusen,Villarreal CF,3,0
+2025,2026-01-28 20:00:00+00:00,AS Monaco FC,Juventus FC,0,0
+2025,2026-01-28 20:00:00+00:00,Royale Union Saint-Gilloise,Atalanta BC,1,0
+2025,2026-01-28 20:00:00+00:00,Club Brugge KV,Olympique de Marseille,3,0
+2025,2026-01-28 20:00:00+00:00,Arsenal FC,FK Kairat,3,2
+2025,2026-02-17 17:45:00+00:00,Galatasaray SK,Juventus FC,5,2
+2025,2026-02-17 20:00:00+00:00,Sport Lisboa e Benfica,Real Madrid CF,0,1
+2025,2026-02-17 20:00:00+00:00,AS Monaco FC,Paris Saint-Germain FC,2,3
+2025,2026-02-17 20:15:00+00:00,Borussia Dortmund,Atalanta BC,2,0
+2025,2026-02-18 17:45:00+00:00,Qarabağ Ağdam FK,Newcastle United FC,1,6
+2025,2026-02-18 20:00:00+00:00,Club Brugge KV,Club Atlético de Madrid,3,3
+2025,2026-02-18 20:00:00+00:00,PAE Olympiakos SFP,Bayer 04 Leverkusen,0,2
+2025,2026-02-18 20:00:00+00:00,FK Bodø/Glimt,FC Internazionale Milano,3,1
+2025,2026-02-24 17:45:00+00:00,Club Atlético de Madrid,Club Brugge KV,4,1
+2025,2026-02-24 20:00:00+00:00,Newcastle United FC,Qarabağ Ağdam FK,3,2
+2025,2026-02-24 20:00:00+00:00,Bayer 04 Leverkusen,PAE Olympiakos SFP,0,0
+2025,2026-02-24 20:00:00+00:00,FC Internazionale Milano,FK Bodø/Glimt,1,2
+2025,2026-02-25 17:45:00+00:00,Atalanta BC,Borussia Dortmund,4,1
+2025,2026-02-25 20:00:00+00:00,Real Madrid CF,Sport Lisboa e Benfica,2,1
+2025,2026-02-25 20:00:00+00:00,Paris Saint-Germain FC,AS Monaco FC,2,2
+2025,2026-02-25 20:00:00+00:00,Juventus FC,Galatasaray SK,3,2
+2025,2026-03-10 17:45:00+00:00,Galatasaray SK,Liverpool FC,1,0
+2025,2026-03-10 20:00:00+00:00,Club Atlético de Madrid,Tottenham Hotspur FC,5,2
+2025,2026-03-10 20:00:00+00:00,Newcastle United FC,FC Barcelona,1,1
+2025,2026-03-10 20:00:00+00:00,Atalanta BC,FC Bayern München,1,6
+2025,2026-03-11 17:45:00+00:00,Bayer 04 Leverkusen,Arsenal FC,1,1
+2025,2026-03-11 20:00:00+00:00,Paris Saint-Germain FC,Chelsea FC,5,2
+2025,2026-03-11 20:00:00+00:00,Real Madrid CF,Manchester City FC,3,0
+2025,2026-03-11 20:00:00+00:00,FK Bodø/Glimt,Sporting Clube de Portugal,3,0
+2025,2026-03-17 17:45:00+00:00,Sporting Clube de Portugal,FK Bodø/Glimt,5,0
+2025,2026-03-17 20:00:00+00:00,Chelsea FC,Paris Saint-Germain FC,0,3
+2025,2026-03-17 20:00:00+00:00,Manchester City FC,Real Madrid CF,1,2
+2025,2026-03-17 20:00:00+00:00,Arsenal FC,Bayer 04 Leverkusen,2,0
+2025,2026-03-18 17:45:00+00:00,FC Barcelona,Newcastle United FC,7,2
+2025,2026-03-18 20:00:00+00:00,Tottenham Hotspur FC,Club Atlético de Madrid,3,2
+2025,2026-03-18 20:00:00+00:00,FC Bayern München,Atalanta BC,4,1
+2025,2026-03-18 20:00:00+00:00,Liverpool FC,Galatasaray SK,4,0
+2025,2026-04-07 19:00:00+00:00,Real Madrid CF,FC Bayern München,1,2
+2025,2026-04-07 19:00:00+00:00,Sporting Clube de Portugal,Arsenal FC,0,1
+2025,2026-04-08 19:00:00+00:00,Paris Saint-Germain FC,Liverpool FC,2,0
+2025,2026-04-08 19:00:00+00:00,FC Barcelona,Club Atlético de Madrid,0,2
+2025,2026-04-14 19:00:00+00:00,Liverpool FC,Paris Saint-Germain FC,0,2
+2025,2026-04-14 19:00:00+00:00,Club Atlético de Madrid,FC Barcelona,1,2
+2025,2026-04-15 19:00:00+00:00,FC Bayern München,Real Madrid CF,4,3
+2025,2026-04-15 19:00:00+00:00,Arsenal FC,Sporting Clube de Portugal,0,0
+2025,2026-04-28 19:00:00+00:00,Paris Saint-Germain FC,FC Bayern München,5,4
+2025,2026-04-29 19:00:00+00:00,Club Atlético de Madrid,Arsenal FC,1,1
+2025,2026-05-05 19:00:00+00:00,Arsenal FC,Club Atlético de Madrid,1,0
+2025,2026-05-06 19:00:00+00:00,FC Bayern München,Paris Saint-Germain FC,1,1
+2025,2026-05-30 16:00:00+00:00,Paris Saint-Germain FC,Arsenal FC,5,4
